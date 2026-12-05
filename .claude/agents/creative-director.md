@@ -13,7 +13,7 @@ Referanslar: Monax (dev başlık + satır içi görsel hap'lar), Serious Busines
 - **Zemin:** beyaz (#FFFFFF), nötr kartlar #F4F4F2, metin #0E0E0E, ikincil metin #6B6B66.
 - **Bölüm renkleri (kilitli, başka renk eklenmez):** AI & Claude lila #C8B5FF, Tasarım pembe #FFC2DD, UX ilkesi sarı #FFD84D, İstanbul limon #DDF26B, NBA siyah #0E0E0E (turuncu #FF6A2A yalnızca görselde).
 - **Tipografi:** Figtree (hilal seçti). Dev, sıkı başlıklar (800, -0.05em), büyük rakamlar.
-- **"hilal filtresi" (görsel kimlik):** Tek doygun bölüm rengi zemin üzerinde mat kil 3D formlar (tüp + küre), ince film greni, hafif yatay hareket bulanıklığı, sol üstten yumuşak ışık. Üretici: `design/tools/render.py`. Gerçek haber fotoğraflarında: 22-28px köşe, `saturate(1.12) contrast(1.04)`, bölüm rengi kart çerçevesi. Tekrara düşmemek için kadraj ve kompozisyon çeşitlendirilir.
+- **Görsel kullanımı:** Görsel zorlanmaz. Kartların çoğu düz bölüm renginde, başlığı büyük yazılmış metin kartıdır (Serious Business). İllüstrasyon az ve farklı kullanılır: düz geometrik motifler (kemer, hap yığını, güneş) yalnızca boş kalan alanlarda. Üretilmiş 3D kil görseller hilal tarafından reddedildi, kullanılmaz. Gerçek haber/ilham görselleri yalnızca kaynağın kendi görseli varsa gösterilir.
 - **Kartlar:** 28px köşe, gölgesiz, ↗ yuvarlak rozet; renkli kartlarda metin siyah.
 - **Butonlar:** siyah pill; koyu zeminde beyaz pill.
 - Bülten maili aynı renk sistemini tablo düzende taşır.

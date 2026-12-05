@@ -1,0 +1,21 @@
+name: Test bülteni gönder
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-64lntw]
+    paths: ['mail/**', 'scripts/send_mail.py', '.github/workflows/test-mail.yml']
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Maili gönder
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          if [ -z "$MAIL_USERNAME" ] || [ -z "$MAIL_APP_PASSWORD" ]; then
+            echo "::warning::MAIL_USERNAME / MAIL_APP_PASSWORD secret'ları yok, gönderim atlandı."; exit 0
+          fi
+          python3 scripts/send_mail.py mail/test-bulten.html

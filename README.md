@@ -47,7 +47,7 @@ Referans: [Pinterest pini](https://tr.pinterest.com/pin/1145462486512009748/). K
 ## Durum
 
 - [x] Agent takımı
-- [ ] Tasarım (design system + ekranlar)
+- [ ] Tasarım (design system + ekranlar): v0.1 taslak `design/` altında, geri bildirim bekliyor
 - [ ] Site
 - [ ] Günlük içerik akışı
 - [ ] Sabah bülten maili ve otomasyon

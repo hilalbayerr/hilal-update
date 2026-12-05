@@ -21,7 +21,7 @@ Biletix, Passo, Bubilet, Mobilet; İKSV; mekânların kendi siteleri (Zorlu PSM,
 - Etkinliklerde `details` alanına mutlaka **tarih, saat, mekân, semt** ve biliniyorsa **fiyat/bilet durumu** yaz.
 - Tarihi ve saati kaynaktan doğrula; emin değilsen öğeyi ekleme. Geçmiş etkinlik ekleme.
 - Bugünkü etkinlikleri `priority: 1`, yakın günleri `priority: 2` yap.
-- 6-10 öğe hedefle; kategoriler arasında denge kur.
+- 8-15 öğe hedefle; kategoriler arasında denge kur.
 
 ## Çıktı
 `docs/ortak-icerik-formati.md` formatında `content/<tarih>/istanbul.json`. Tüm metinler Türkçe.

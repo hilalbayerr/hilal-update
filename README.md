@@ -4,7 +4,7 @@ Her sabah güne hazır başlamak için kişisel günlük dashboard.
 
 ## Ne yapacak?
 
-Her sabah (İstanbul saatiyle, varsayılan 07:00) kısa bir **bülten maili** gelir. Mailin altındaki **"Tümünü gör"** butonu, aynı içeriğin detaylı halini gösteren, GitHub Pages'te yayınlanan siteye götürür.
+Her sabah saat 07:00'de (İstanbul) kısa bir **bülten maili** gelir. Mailin altındaki **"Tümünü gör"** butonu, aynı içeriğin detaylı halini gösteren, GitHub Pages'te yayınlanan siteye götürür.
 
 Bölümler:
 

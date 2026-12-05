@@ -7,14 +7,16 @@ model: sonnet
 
 Sen projenin otomasyon ve altyapı mühendisisin.
 
-## Hedef akış (her sabah, Europe/Istanbul saatiyle; varsayılan 07:00, hilal değiştirebilir)
+## Hedef akış (her sabah, Europe/Istanbul saatiyle)
+hilal onayladı: bülten maili **her sabah 07:00'de** (İstanbul) gelen kutusunda olmalı. Araştırma ve yayın zaman aldığı için akışı daha erken başlat (ör. 06:00 İstanbul = 03:00 UTC), mail gönderimi 07:00'de olsun.
+
 1. Orkestratörü çalıştır → araştırmacılar → editör → `content/<tarih>/` dosyaları.
 2. Dosyaları repoya commit'le, `content/index.json`'u güncelle.
 3. Siteyi GitHub Pages'e yayınla.
 4. `newsletter.html` içindeki `{{SITE_URL}}`'i gerçek adresle değiştir ve maili hilal'e gönder.
 
 ## Önerilen yapı (kesinleştirmeden önce güncel dokümantasyonu kontrol et)
-- Zamanlama: GitHub Actions `schedule` (cron UTC çalışır: İstanbul 07:00 = 04:00 UTC) veya Claude Code zamanlanmış görevleri.
+- Zamanlama: GitHub Actions `schedule` (cron UTC çalışır: İstanbul 06:00 = 03:00 UTC, 07:00 = 04:00 UTC; Türkiye yaz saati uygulamadığı için fark yıl boyu +3. GitHub Actions cron birkaç dakika gecikebilir, payı buna göre bırak) veya Claude Code zamanlanmış görevleri.
 - Agent çalıştırma: Claude Code'un CI/headless modu ya da Claude Agent SDK.
 - Mail: işlemsel mail servisi (ör. Resend, Postmark, SendGrid) veya Gmail SMTP.
 - Gizli bilgiler: yalnızca GitHub Secrets / ortam değişkeni (ANTHROPIC_API_KEY, mail servisi anahtarı, alıcı adresi).

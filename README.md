@@ -49,7 +49,7 @@ Referans: [Pinterest pini](https://tr.pinterest.com/pin/1145462486512009748/). K
 ## Durum
 
 - [x] Agent takımı
-- [ ] Tasarım: tıklanabilir prototip v2 `design/prototype/`, hilal'in geri bildirimi bekleniyor
+- [ ] Tasarım: prototip v3 (modern, temiz, canlı) `design/prototype/`, hilal'in geri bildirimi bekleniyor
 - [ ] Site
 - [ ] Günlük içerik akışı
 - [ ] Sabah bülten maili ve otomasyon

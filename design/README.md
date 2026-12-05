@@ -39,3 +39,7 @@ Canlı önizleme (canvas): https://claude.ai/artifact/Xy8VTNCqqz4Es6sk8XsJw2
 ## v0.2 (güncel kaynak)
 
 Artık tek kaynak tıklanabilir prototip: https://claude.ai/artifact/61BbczBDHofBgB9N6M7pbU (repoda `prototype/index.html`). `mockup/` ve ilk canvas v0.1 olarak arşivde. Font Figtree'ye geçti, başlık büyüdü, haber sayısı arttı. İnceleme: `reviews/2026-12-05-prototip-v1.md`.
+
+## v3 (güncel kaynak, 5 Aralık akşam)
+
+Yeni yön: beyaz zemin, bölüm renkleri (lila AI, pembe Tasarım, sarı UX, limon İstanbul, siyah NBA), dev başlık içinde görsel hap'lar ve "hilal filtresi" görselleri. `prototype/index.html` masaüstü, mobil ve maili yan yana gösterir; `prototype/site.html` sitenin kendisi. Görseller `tools/render.py` ile üretildi. v2 `prototype-v2/` altında. İnceleme: `reviews/2026-12-05-prototip-v3.md`. `tokens.json` v3'e göre frontend aşamasında güncellenecek.

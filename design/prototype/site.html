@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hilal update</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: temiz, modern, kendinden emin; bir tasarım stüdyosunun sabah baskısı
+   IDEA: dev başlık + içine gömülü görsel hap'lar, renkli bento kartlar
+   PICTURE: "hilal filtresi": canlı tek renk zemin üstünde yumuşak 3D kil formlar, ince gren, hafif hareket bulanıklığı
+   COLOUR and TYPE: beyaz zemin; bölüm renkleri lila, pembe, sarı, limon, siyah; Figtree 800 dev başlık
+   LAYOUT: ortalanmış hero, bölüm görsel rayı, 12 kolon bento, 900px altında tek sütun */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFFFFF,#0E0E0E);--soft:light-dark(#F4F4F2,#1A1A1A);--soft2:light-dark(#ECECE8,#242424);--ink:light-dark(#0E0E0E,#F4F4F2);
+--muted:light-dark(#6B6B66,#A3A39E);--line:light-dark(#E6E6E2,#2A2A2A);
+--lilac:#C8B5FF;--pink:#FFC2DD;--yellow:#FFD84D;--lime:#DDF26B;--orange:#FF6A2A;--black:#0E0E0E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}img{display:block}
+.wrap{max-width:1360px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px) 40px}
+nav.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.03em}
+.orb{width:30px;height:30px;border-radius:50%;background:url(img/pill2.jpg) center/cover}
+.links{display:flex;gap:4px;font-size:15px;font-weight:500;color:var(--muted)}
+.links a{padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;transition:background .2s,color .2s}.links a:hover{color:var(--ink);background:var(--soft)}.links a.on{color:var(--ink);background:var(--soft);font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-size:15px;min-height:44px;cursor:pointer;transition:transform .15s;white-space:nowrap}
+.pill:hover{transform:translateY(-1px)}.pill.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}.pill.light{background:#fff;color:#0E0E0E}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:none;align-items:center;justify-content:center;cursor:pointer}
+:focus-visible{outline:2px solid #7A4DFF;outline-offset:3px}.c :focus-visible,.dark :focus-visible{outline-color:currentColor}
+.hit{outline:3px solid #7A4DFF;outline-offset:4px}
+.hero3{text-align:center;padding:clamp(40px,6vw,88px) 0 clamp(32px,4vw,56px)}
+.date{margin:0 0 20px;font-size:15px;font-weight:600;color:var(--muted)}
+.mega{margin:0;font-size:clamp(52px,9.2vw,148px);line-height:.98;font-weight:800;letter-spacing:-.055em;text-wrap:balance}
+.ipill{display:inline-block;vertical-align:middle;width:1.9em;height:.78em;border-radius:999px;overflow:hidden;margin:0 .06em .12em;position:relative;top:-.04em}
+.ipill img{width:100%;height:100%;object-fit:cover}
+.tpill{display:inline-flex;vertical-align:middle;align-items:center;gap:.25em;height:.78em;padding:0 .3em 0 .1em;border-radius:999px;background:var(--lime);color:#0E0E0E;font-size:1em;margin:0 .06em .12em;position:relative;top:-.04em}
+.tpill img{width:.6em;height:.6em;border-radius:50%;object-fit:cover}.tpill span{font-size:.17em;line-height:1.15;font-weight:700;letter-spacing:-.01em;text-align:left}
+.rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.sec{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:space-between;padding:18px;color:#fff;transition:transform .25s}
+.sec:hover{transform:translateY(-4px)}.sec:hover img{transform:scale(1.05)}
+.sec img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s;filter:saturate(1.12) contrast(1.04)}
+.sec::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.62))}
+.sec>*:not(img){position:relative;z-index:1}
+.sec .t{font-size:clamp(22px,2vw,30px);font-weight:800;letter-spacing:-.035em;line-height:1}
+.cnt{align-self:flex-start;white-space:nowrap;background:rgba(255,255,255,.88);color:#0E0E0E;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.ar{width:44px;height:44px;flex:none;border-radius:50%;background:#fff;color:#0E0E0E;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.ar.d{background:var(--ink);color:var(--bg)}.c .ar.d{background:#0E0E0E;color:#fff}
+a:hover>.top-r .ar,a:hover .ar,.ar:hover{transform:rotate(45deg)}
+.top-r{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s5{grid-column:span 5}.s6{grid-column:span 6}.s7{grid-column:span 7}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.card{border-radius:28px;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;gap:20px;background:var(--soft);position:relative;transition:transform .25s}
+a.card:hover{transform:translateY(-4px)}
+.c{color:#0E0E0E}.lil{background:var(--lilac)}.pnk{background:var(--pink)}.yel{background:var(--yellow)}.lim{background:var(--lime)}.dark,.inv{background:#0E0E0E;color:#fff}
+h1{margin:0;font-size:clamp(52px,8vw,120px);line-height:.95;font-weight:800;letter-spacing:-.05em}
+h2{margin:0;font-size:clamp(28px,3.2vw,46px);line-height:1;font-weight:800;letter-spacing:-.04em;text-wrap:balance}
+h3{margin:0;font-size:17px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+.big{font-size:clamp(64px,7.5vw,120px);font-weight:800;line-height:.9;letter-spacing:-.06em}
+.lab{font-size:13px;font-weight:600;color:var(--muted)}.c .lab{color:rgba(14,14,14,.68)}.dark .lab,.inv .lab{color:rgba(255,255,255,.68)}
+.tag{display:inline-block;background:#0E0E0E;color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600;cursor:pointer;min-height:44px}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.c .chip{background:rgba(255,255,255,.55);border-color:transparent;color:#0E0E0E}.c .chip.on{background:#0E0E0E;color:#fff}
+.ph{position:relative;border-radius:22px;overflow:hidden;background:var(--soft2)}
+.aig{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.item{display:flex;flex-direction:column;gap:10px}.item a h3:hover,.tbl a:hover h3{text-decoration:underline;text-underline-offset:3px}
+.li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid rgba(14,14,14,.12)}
+.li .dot{width:8px;height:8px;border-radius:50%;background:#0E0E0E;margin-top:8px;flex:none}
+.tbl{display:flex;flex-direction:column}
+.tr{display:grid;grid-template-columns:minmax(0,1fr) 150px 160px 44px;gap:16px;align-items:center;padding:18px 0;border-top:1px solid var(--line);position:relative}
+.tr h3{font-size:clamp(17px,1.6vw,22px);font-weight:700;letter-spacing:-.02em}
+.tr .prev{position:absolute;right:220px;top:50%;width:160px;height:110px;border-radius:16px;overflow:hidden;transform:translateY(-50%) rotate(-4deg) scale(.85);opacity:0;pointer-events:none;transition:.25s;z-index:2;box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.tr:hover .prev{opacity:1;transform:translateY(-50%) rotate(-4deg) scale(1)}
+.chip-s{justify-self:start;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--soft)}
+.ins{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.tile{border:0;padding:0;cursor:zoom-in;scroll-snap-align:start;aspect-ratio:4/5;border-radius:24px;overflow:hidden;position:relative}
+.tile:hover img{transform:scale(1.05)}.tile span{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(255,255,255,.9);color:#0E0E0E;font-size:13px;font-weight:700;padding:8px 12px;border-radius:14px;text-align:left}
+.row{display:grid;grid-template-columns:44px 76px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid rgba(14,14,14,.12)}
+.num{width:32px;height:32px;border-radius:50%;background:#0E0E0E;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.time{font-size:22px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.save{position:absolute;top:24px;right:24px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.save.on svg{fill:currentColor}.c .save{border-color:transparent;background:rgba(255,255,255,.6);color:#0E0E0E}
+.read{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;cursor:pointer;min-height:44px}
+.read.on{background:var(--lime);color:#0E0E0E;border-color:var(--lime)}.c .read{border-color:rgba(14,14,14,.25)}
+.why{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px}.c .why{background:rgba(255,255,255,.55)}
+.hero{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:48px 0 32px;flex-wrap:wrap}
+.eyebrow{margin:0 0 16px;font-size:15px;font-weight:600;color:var(--muted)}
+.cta{border-radius:32px;background:#0E0E0E;color:#fff;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:center;margin-top:16px;overflow:hidden}
+footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:32px;font-size:14px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:16px 0 0}
+dialog{border:0;border-radius:28px;padding:0;max-width:min(720px,92vw);background:var(--bg);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:rgba(14,14,14,.6)}
+.mail-bg{background:light-dark(#F1F1EE,#0B0B0B);min-height:100vh;padding:24px 12px 64px}
+.client{max-width:760px;margin:0 auto;background:var(--bg);border-radius:24px;overflow:hidden}
+.client-h{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card,.sec{animation:up .55s cubic-bezier(.2,.7,.2,1) both}.rail>*:nth-child(2){animation-delay:.04s}.rail>*:nth-child(3){animation-delay:.08s}.rail>*:nth-child(4){animation-delay:.12s}.rail>*:nth-child(5){animation-delay:.16s}
+@media(max-width:1100px){.rail{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,40%);overflow-x:auto;scroll-snap-type:x mandatory}.sec{scroll-snap-align:start}.tr{grid-template-columns:minmax(0,1fr) 140px 44px}.tr .src{display:none}.tr .prev{display:none}}
+@media(max-width:900px){.s3,.s4,.s5,.s6,.s7,.s8{grid-column:span 12}.links{display:none}.icon-btn{display:flex}.aig,.cta{grid-template-columns:minmax(0,1fr)}
+.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);padding:12px 16px 20px;border-bottom:1px solid var(--line);border-radius:0 0 24px 24px}}
+@media(max-width:600px){.mega{font-size:44px}.hero3{padding:28px 0 20px}.hero3>p:last-child{display:none}.sec{aspect-ratio:1/1}.split{grid-template-columns:minmax(0,1fr)}.rail{grid-auto-columns:44%}.tr{grid-template-columns:minmax(0,1fr) 44px}.tr .chip-s{display:none}.row{grid-template-columns:76px minmax(0,1fr)}.row .num,.row .ar{display:none}.save{top:18px;right:18px}.tpill span{font-size:.2em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dlg" aria-labelledby="dlgT"><div id="dlgBody"></div></dialog>
+<script>
+{
+const ARROW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+const BOOK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>';
+const IC={
+ai:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg>',
+ux:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg>',
+ds:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="2"/><rect x="13" y="3" width="8" height="7" rx="2"/><rect x="13" y="12" width="8" height="9" rx="2"/><rect x="3" y="16" width="8" height="5" rx="2"/></svg>',
+ist:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 20h16M6 20v-7a6 6 0 0 1 12 0v7M12 7V3M10 4h4"/></svg>',
+nba:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.5 3.5 3.5 9.3 0 12.8M18.4 5.6c-3.5 3.5-3.5 9.3 0 12.8"/></svg>'};
+const G=['radial-gradient(circle at 30% 35%,#FFFFFF 0%,#F3D9FF 18%,#B79BE0 42%,#6C8BE8 70%,#1D1D3A 100%)','radial-gradient(circle at 40% 30%,#FFE7C2 0%,#FF9EC7 35%,#9B7BFF 75%,#2B2350 100%)','radial-gradient(circle at 60% 60%,#E9FFF4 0%,#9EE6D0 40%,#4C8C9E 100%)','radial-gradient(circle at 30% 70%,#F6F0FF 0%,#C8B5FF 45%,#7E5EA8 100%)','radial-gradient(circle at 50% 40%,#FFF6D6 0%,#FFC36B 45%,#E0563B 100%)','radial-gradient(circle at 50% 50%,#DCEBFF 0%,#8FB4FF 45%,#2F3F8F 100%)'];
+
+// Örnek içerik: gerçek veri değil; günlük akış kurulunca agent'ların JSON'ları buraya gelecek.
+const AI=[
+{id:'a1',lab:'Claude',t:'Claude’da proje belleği: notlar artık sohbetler arasında taşınıyor',s:'Projeye özel tercihler ve kararlar bir sonraki konuşmada hazır geliyor. Ekip projelerinde ortak bellek de açılıyor.',w:'Uzun soluklu tasarım projelerinde bağlamı her seferinde yeniden anlatmana gerek kalmaz.',src:'Anthropic blog',top:1},
+{id:'a2',lab:'Claude',t:'Artifacts’e yorum ve paylaşım geldi',s:'Yayınlanan sayfalara doğrudan yorum bırakılabiliyor, bağlantıyla paylaşılabiliyor.',w:'Prototipleri ekibe Figma’ya geçmeden gösterebilirsin.',src:'Claude güncellemeleri'},
+{id:'a3',lab:'AI duyurusu',t:'Yeni açık kaynak görüntü modeli tipografide belirgin şekilde iyileşti',s:'Afiş ve arayüz görsellerinde metin hataları azalıyor.',w:'Moodboard ve hızlı görsel denemelerde daha az düzeltme demek.',src:'The Verge'},
+{id:'a4',lab:'AI duyurusu',t:'Tasarım araçlarında AI: otomatik layout önerileri yaygınlaşıyor',s:'Birden fazla araç, seçili bileşenler için düzen alternatifleri sunmaya başladı.',w:'Varyasyon üretimi hızlanır; karar yine senin gözünde.',src:'TechCrunch'},
+{id:'a5',lab:'Claude',t:'Claude Code’da tasarım dosyalarından bileşen üretimi kolaylaşıyor',s:'Ekran görüntüsü ve token dosyasından ilk bileşen taslağı çıkarılabiliyor.',w:'Tasarımdan koda geçişte ilk taslağı hızlandırır.',src:'Claude güncellemeleri'},
+{id:'a6',lab:'Claude',t:'Anthropic’ten AI ile tasarım iş akışları üzerine yeni rehber',s:'Prototipleme, araştırma sentezi ve UX yazımı için örnek akışlar.',w:'Kendi iş akışına uyarlanabilir hazır kalıplar.',src:'Anthropic blog'},
+{id:'a7',lab:'AI duyurusu',t:'Ses arayüzlerinde gerçek zamanlı çeviri yaygınlaşıyor',s:'Birkaç büyük ürün, konuşma çevirisini gecikmesiz sunmaya başladı.',w:'Sesli arayüz tasarımında yeni kalıplar doğuruyor.',src:'The Verge'},
+{id:'a8',lab:'AI duyurusu',t:'AI ajanlarında güven tasarımı: onay adımları standartlaşıyor',s:'Ürünler, geri alınamaz adımlar öncesinde açık onay ekranlarına yöneliyor.',w:'Ajan arayüzleri tasarlarken kullanılacak kalıplar.',src:'TechCrunch'}];
+const DS=[
+{id:'d1',lab:'Tasarım haberi',t:'Figma, değişken modlarına yeni tema kontrolleri ekledi',s:'Açık-koyu tema ve marka varyasyonları tek panelden yönetiliyor.',w:'Bu projedeki koyu tema iterasyonu için doğrudan işine yarar.',src:'Figma blog'},
+{id:'d2',lab:'Tasarım haberi',t:'Framer’da yeni CMS bileşenleri',s:'Koleksiyon verileri artık filtrelenebilir grid’lerde gösterilebiliyor.',w:'Kişisel site ve portfolyo için hızlı yayın yolu.',src:'Framer'},
+{id:'d3',lab:'Okumalık · 6 dk',t:'Bento grid neden bu kadar çok yerde? Kart düzenlerinin kısa tarihi',s:'Apple sunumlarından dashboard’lara uzanan bir düzen dilinin analizi.',w:'Bu sitenin düzen kararlarına doğrudan referans.',src:'UX Collective'},
+{id:'d4',lab:'Trend',t:'Arayüzlerde iridesan 3D formlar geri döndü',s:'Soyut, dokulu görseller düz illüstrasyonların yerini alıyor.',w:'Görsel yer tutucularımız bu trendi kullanıyor.',src:'Awwwards'},
+{id:'d5',lab:'Tasarım haberi',t:'Adobe, Illustrator’a parametrik şekil araçları ekledi',s:'Şekiller artık değişkenlerle kontrol edilebiliyor.',w:'İkon ve illüstrasyon sistemlerinde tutarlılık sağlar.',src:'Adobe blog'},
+{id:'d6',lab:'Tasarım haberi',t:'Spline’da gerçek zamanlı ortak çalışma',s:'3D sahneler ekip içinde aynı anda düzenlenebiliyor.',w:'İridesan 3D görselleri birlikte üretmek kolaylaşır.',src:'Spline'},
+{id:'d7',lab:'Okumalık · 8 dk',t:'Dashboard tasarımında bilgi yoğunluğu ve sakinlik dengesi',s:'Çok veriyi bunaltmadan göstermenin yolları.',w:'Bu projenin tam merkezindeki soru.',src:'Smashing Magazine'},
+{id:'d8',lab:'Okumalık · 5 dk',t:'Erişilebilir renk paletleri: lila ve pastel tonlarla kontrast',s:'Pastel vurgu renklerinde AA kontrastı yakalamanın pratik yolları.',w:'Lila vurgumuz için doğrudan uygulanabilir.',src:'Nielsen Norman Group'}];
+const UX=[
+{n:37,t:'Hick Yasası',d:'Seçenek sayısı arttıkça karar süresi de uzar. Kritik adımlarda seçenekleri azalt, gerisini kademeli göster.',tr:'Üzerinde çalıştığın bir ekranda birincil aksiyonu tek bir butona indir.'},
+{n:36,t:'Fitts Yasası',d:'Bir hedefe ulaşma süresi, hedefin uzaklığı ve boyutuna bağlıdır. Sık kullanılan aksiyonları büyük ve yakın tut.',tr:'Mobil ekranındaki ana butonu başparmak bölgesine taşı.'},
+{n:35,t:'Jakob Yasası',d:'Kullanıcılar zamanlarının çoğunu başka sitelerde geçirir; seninkinin de bildikleri gibi çalışmasını beklerler.',tr:'Alışılmadık bir etkileşimi, tanıdık bir kalıpla değiştirmeyi dene.'},
+{n:34,t:'Yakınlık ilkesi (Gestalt)',d:'Birbirine yakın öğeler bir grup olarak algılanır. Boşluk, çizgiden daha güçlü bir ayırıcıdır.',tr:'Bir formdaki ayırıcı çizgileri kaldırıp yalnızca boşlukla grupla.'}];
+const NBA={home:'HOU',away:'DAL',hs:118,as:109,star:'Maçın yıldızı 34 sayı, 9 ribaund',rec:'Sezon: 16 G – 7 M',games:[['BOS','LAL',112,104],['DEN','GSW',121,117],['NYK','MIA',99,101],['PHX','SAS',108,113],['MIL','CHI',125,118]]};
+const URLS={'Anthropic blog':'https://www.anthropic.com/news','Claude güncellemeleri':'https://www.anthropic.com/news','The Verge':'https://www.theverge.com/ai-artificial-intelligence','TechCrunch':'https://techcrunch.com/category/artificial-intelligence/','Figma blog':'https://www.figma.com/blog/','Framer':'https://www.framer.com/updates/','UX Collective':'https://uxdesign.cc/','Awwwards':'https://www.awwwards.com/','Adobe blog':'https://blog.adobe.com/','Spline':'https://spline.design/','Smashing Magazine':'https://www.smashingmagazine.com/','Nielsen Norman Group':'https://www.nngroup.com/articles/'};
+[...AI,...DS].forEach(x=>x.u=URLS[x.src]);
+const IST=[
+{k:'Konser',time:'20:30',t:'Caz gecesi: piyano üçlüsü',p:'Salon İKSV'},
+{k:'Sinema',time:'19:00',t:'Yeni Türk sineması seçkisi',p:'Atlas 1948'},
+{k:'Sergi',time:'10–19',t:'Işık ve renk üzerine çağdaş sanat sergisi',p:'Arter'},
+{k:'Konser',time:'21:00',t:'Elektronik canlı performans',p:'Zorlu PSM'},
+{k:'Etkinlik',time:'14:00',t:'Tipografi atölyesi',p:'Pera Müzesi'}];
+const INS=[['Portfolyo sitesi, büyük tipografi',4],['Mobil bankacılık ekranları',2],['Trend: koyu arayüzde lila',3],['Renk paleti: iridesan',2],['Motion: kart geçişleri',2],['Editoryal grid örneği',2]];
+
+let st={}; try{st=JSON.parse(localStorage.getItem('hu')||'{}')}catch(e){}
+st.saved=st.saved||[];st.read=st.read||[];st.ux=st.ux||0;st.f=st.f||'Hepsi';
+const keep=()=>{try{localStorage.setItem('hu',JSON.stringify(st))}catch(e){}};
+const total=AI.length+DS.length+IST.length+1+1;
+const d=new Date();
+const dateTR=d.toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const app=document.getElementById('app');
+
+const nav=(cur)=>`<nav class="top"><a href="#bugun" class="logo"><span class="orb"></span>hilal update</a>
+<div class="links" id="links">${[['bugun','Bugün'],['ai','AI & Claude'],['tasarim','Tasarım'],['ux','UX ilkesi'],['istanbul','İstanbul'],['nba','NBA'],['kaydedilenler','Kaydedilenler ('+st.saved.length+')']].map(([h,l])=>`<a href="#${h}" class="${cur==h?'on':''}">${l}</a>`).join('')}</div>
+<div style="display:flex;gap:10px;align-items:center"><a href="#bulten" class="pill">Sabah bülteni</a><button class="icon-btn" id="burger" aria-label="Menü" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div></nav>`;
+const saveBtn=(id)=>`<button class="save ${st.saved.includes(id)?'on':''}" data-save="${id}" aria-label="Kaydet" aria-pressed="${st.saved.includes(id)}">${BOOK}</button>`;
+const head=(ic,txt,href)=>`<div class="head"><span class="kicker">${ic}${txt}</span>${typeof href=='string'?`<a href="${href}" class="arrow" aria-label="${txt.replace(/<[^>]+>/g,'')} sayfası">${ARROW}</a>`:href?`<span class="arrow">${ARROW}</span>`:''}</div>`;
+const no=n=>String(n).padStart(3,'0');
+const foot=`<footer><span>Sonraki bülten yarın 07:00’de. Bu prototipteki içerikler örnektir.</span><span style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><a href="#durumlar" style="text-decoration:underline">Durum ekranları</a><a href="../prototype-v2/index.html" style="text-decoration:underline">Önceki sürüm (v2)</a><a href="#bulten" class="pill">Bugünkü maili gör ${ARROW}</a></span></footer>`;
+
+const SEC={ai:{n:'AI & Claude',cls:'lil',img:'img/ai.jpg'},tasarim:{n:'Tasarım',cls:'pnk',img:'img/tasarim.jpg'},ux:{n:'UX ilkesi',cls:'yel',img:'img/ux.jpg'},istanbul:{n:'İstanbul',cls:'lim',img:'img/istanbul.jpg'},nba:{n:'NBA',cls:'dark',img:'img/nba.jpg'}};
+const INSIMG=i=>`img/ins${i%6+1}.jpg`;
+const AR=(d)=>`<span class="ar ${d?'d':''}">${ARROW}</span>`;
+function home(){
+const top=AI[0],u=UX[st.ux%UX.length];
+const ist=IST.filter(e=>st.f=='Hepsi'||e.k==st.f).slice(0,4);
+const cnt={ai:AI.length,tasarim:DS.length+INS.length,ux:1,istanbul:IST.length,nba:NBA.games.length+1};
+return `<header class="hero3"><p class="date">${dateTR} · 07:00 baskısı</p>
+<h1 class="mega" tabindex="-1">Günaydın hilal, <span class="ipill"><img src="img/pill1.jpg" alt=""></span> bugün <span class="tpill"><img src="img/pill2.jpg" alt=""><span>${total} yeni<br>içerik</span></span> seni neler bekliyor?</h1>
+<p style="margin:28px auto 0;max-width:520px;color:var(--muted);font-size:17px">AI ve Claude haberleri, tasarım dünyası, günün UX ilkesi, İstanbul’da bu akşam ve dün gecenin maçları. ${st.read.length}/${total} okundu.</p></header>
+<section class="rail" aria-label="Bölümler">${Object.entries(SEC).map(([k,s])=>`<a href="#${k}" class="sec"><img src="${s.img}" alt="" loading="lazy"><div class="top-r"><span class="cnt">${cnt[k]} içerik</span>${AR()}</div><span class="t">${s.n}</span></a>`).join('')}</section>
+<main class="bento">
+<div class="card s8" style="background:var(--bg);border:1px solid var(--line)"><div class="top-r"><span class="lab">AI &amp; Claude · bugünün manşeti</span><a href="#ai" aria-label="AI & Claude sayfası">${AR(1)}</a></div>
+<div class="aig"><div style="display:flex;flex-direction:column;gap:12px"><span class="tag" style="align-self:flex-start">Senin için</span><h2 style="font-size:clamp(32px,3.4vw,48px)"><a href="#ai-${top.id}">${top.t}</a></h2><p style="margin:0;color:var(--muted)">${top.s}</p><p style="margin:0;font-size:15px"><b>Neden önemli:</b> ${top.w}</p></div>
+<a href="#ai-${top.id}" class="ph" style="min-height:240px" aria-label="${top.t}"><img src="img/ai.jpg" alt=""></a></div>
+<div class="split"><div class="item"><span class="lab">Claude haberleri</span>${AI.filter(a=>a.lab=='Claude'&&a!=top).slice(0,3).map(a=>`<a href="#ai-${a.id}"><h3>${a.t}</h3></a>`).join('')}</div>
+<div class="item"><span class="lab">Güncel AI duyuruları</span>${AI.filter(a=>a.lab!='Claude').slice(0,3).map(a=>`<a href="#ai-${a.id}"><h3>${a.t}</h3></a>`).join('')}</div></div>
+<a href="#ai" class="pill" style="align-self:flex-start">${AI.length} haberin tümü ${ARROW}</a></div>
+<a href="#ux" class="card c yel s4"><div class="top-r"><span class="lab">Günün UX ilkesi</span>${AR(1)}</div>
+<div class="big">#${no(u.n)}</div><h2 style="font-size:clamp(30px,3vw,40px)">${u.t}</h2><p style="margin:0">${u.d}</p>
+<div class="why" style="margin-top:auto"><span class="lab">Bugün dene</span><div style="margin-top:6px;font-weight:600">${u.tr}</div></div></a>
+<section class="card s12" style="background:var(--bg);padding-inline:0" aria-labelledby="tdh">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap"><h2 id="tdh" style="font-size:clamp(36px,4.6vw,64px)">Tasarım dünyasında bugün</h2><div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><p style="margin:0;max-width:300px;color:var(--muted)">Araç haberleri, okumalıklar ve trendler. Üzerine gel, önizlemeyi gör.</p><a href="#tasarim" class="pill">Tümünü gör ${ARROW}</a></div></div>
+<div class="tbl">${DS.slice(0,6).map((x,i)=>`<a href="#tasarim-${x.id}" class="tr"><h3>${x.t}</h3><span class="chip-s" style="background:var(--pink);color:#0E0E0E">${x.lab}</span><span class="lab src">${x.src}</span>${AR(1)}<span class="prev"><img src="${INSIMG(i)}" alt="" style="width:100%;height:100%;object-fit:cover"></span></a>`).join('')}</div>
+<div class="ins">${INS.map((x,i)=>`<button class="tile" data-ins="${i}" aria-label="İlham: ${x[0]}"><img src="${INSIMG(i)}" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s"><span>${x[0]}</span></button>`).join('')}</div></section>
+<div class="card c lim s8"><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><span class="lab">İstanbul · bugün</span><h2 style="font-size:clamp(36px,4.6vw,64px);margin-top:8px">Bu akşam şehirde</h2></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap">${['Hepsi','Konser','Sinema','Sergi'].map(c=>`<button class="chip ${st.f==c?'on':''}" data-f="${c}" aria-pressed="${st.f==c}">${c}</button>`).join('')}</div></div>
+<div>${ist.map((e,i)=>`<div class="row"><span class="num">${String(i+1).padStart(2,'0')}</span><div class="time">${e.time}</div><div><div class="lab">${e.k} · ${e.p}</div><h3 style="font-size:20px">${e.t}</h3></div><a href="#istanbul" aria-label="Etkinlik detayı">${AR()}</a></div>`).join('')||'<p>Bugün bu türde etkinlik yok. Başka bir filtre dene.</p>'}</div>
+<a href="#istanbul" class="pill" style="align-self:flex-start;background:#0E0E0E;color:#fff">Tüm etkinlikler ${ARROW}</a></div>
+<a href="#nba" class="card dark s4" style="padding:0;overflow:hidden;min-height:280px"><img src="img/nba.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.15) 40%,rgba(0,0,0,.75))"></span><div style="position:relative;display:flex;flex-direction:column;justify-content:space-between;height:100%;padding:clamp(22px,2.4vw,32px);gap:16px"><div class="top-r"><span class="lab">NBA · Dün gece · Houston Rockets</span>${AR()}</div><div><div class="big" style="font-size:clamp(48px,5vw,80px);white-space:nowrap">${NBA.hs}–${NBA.as}</div><p style="margin:8px 0 0;font-weight:600">${NBA.home} galibiyet, rakip ${NBA.away} · ${NBA.star}</p></div></div></a>
+</main>
+<section class="cta"><div><span class="lab" style="color:rgba(255,255,255,.7)">Sabah bülteni</span><h2 style="font-size:clamp(36px,4.6vw,64px);margin:8px 0 16px">Yarın 07:00’de gelen kutunda.</h2><p style="margin:0 0 24px;color:rgba(255,255,255,.72);max-width:440px">Öne çıkanlar mailde, tamamı burada. Bugünkü maili açıp “Tümünü gör” akışını deneyebilirsin.</p><a href="#bulten" class="pill light">Bugünkü maili gör ${ARROW}</a></div>
+<div class="ph" style="aspect-ratio:4/3"><img src="img/ux.jpg" alt=""></div></section>
+<p class="note">Örnek içerik: başlıklar ve skorlar prototip için yazıldı, gerçek haber değildir. Görseller “hilal filtresi” ile üretilmiş soyut 3D formlar.</p>${foot}`}
+
+const art=(x,i)=>`<article id="it-${x.id}" class="card ${i==0?'c '+(DS.includes(x)?'pnk':'lil')+' s12':'s6'}">${saveBtn(x.id)}<span class="lab" style="padding-right:56px">${x.lab} · ${x.src}</span>
+${i==0?`<div class="aig"><div style="display:flex;flex-direction:column;gap:14px"><span class="tag" style="align-self:flex-start">Senin için</span><h2>${x.t}</h2><p style="margin:0">${x.s}</p></div><div class="ph" style="min-height:220px"><img src="${DS.includes(x)?'img/tasarim.jpg':'img/ai.jpg'}" alt=""></div></div>`:`<h3 style="font-size:22px;padding-right:56px;letter-spacing:-.02em">${x.t}</h3><p style="margin:0;color:var(--muted)">${x.s}</p>`}
+<div class="why"><b>Senin için neden önemli:</b> ${x.w}</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="pill" href="${x.u}" target="_blank" rel="noopener" data-go="${x.id}" ${i==0?'style="background:#0E0E0E;color:#fff"':''}>Kaynağa git ${ARROW}</a><button class="read ${st.read.includes(x.id)?'on':''}" data-read="${x.id}" aria-pressed="${st.read.includes(x.id)}">${st.read.includes(x.id)?'Okundu ✓':'Okundu olarak işaretle'}</button></div></article>`;
+const page=(k,ttl,n,desc,body)=>{const s=SEC[k];return `<header class="hero"><div><p class="eyebrow"><a href="#bugun">← Bugün</a></p><h1 tabindex="-1">${ttl}</h1></div><div style="display:flex;gap:24px;align-items:center">${s?`<div class="ph" style="width:132px;height:88px;border-radius:999px"><img src="${s.img}" alt=""></div>`:''}<div><div class="big" style="font-size:clamp(48px,5vw,72px)">${n}</div><div style="font-size:14px;color:var(--muted)">içerik</div></div><p style="margin:0;max-width:260px;color:var(--muted)">${desc}</p></div></header><main class="bento">${body}</main><p class="note">Örnek içerik.</p>${foot}`};
+function ai(){return page('ai','AI &amp; Claude',AI.length,'Claude ve Anthropic güncellemeleri ile yapay zekâdaki günün duyuruları.',AI.map(art).join(''))}
+function ds(){return page('tasarim','Tasarım',DS.length+INS.length,'Tasarım haberleri, okumalıklar, trendler ve ilham panosu.',
+DS.map(art).join('')+`<div class="card s12" style="background:var(--bg);padding-inline:0"><h2>İlham panosu</h2><div class="ins">${INS.map((x,i)=>`<button class="tile" data-ins="${i}" aria-label="İlham: ${x[0]}"><img src="${INSIMG(i)}" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s"><span>${x[0]}</span></button>`).join('')}</div></div>`)}
+function ux(){const u=UX[st.ux%UX.length];return page('ux','Günün UX ilkesi',UX.length,'Her gün bir temel ilke, kısa tanımı ve bugün deneyebileceğin bir öneri.',
+`<div class="card c yel s8" style="min-height:460px"><div class="big" style="font-size:clamp(80px,12vw,180px)">#${no(u.n)}</div><h2 style="font-size:clamp(36px,5vw,64px)">${u.t}</h2><p style="margin:0;font-size:18px;max-width:60ch">${u.d}</p>
+<div class="why"><span class="lab">Bugün dene</span><div style="margin-top:6px;font-size:17px;font-weight:600">${u.tr}</div></div>
+<div style="display:flex;gap:10px;margin-top:auto;flex-wrap:wrap"><button class="pill" data-ux="1" style="background:#0E0E0E;color:#fff">← Önceki ilke</button><button class="pill ghost" data-ux="-1" style="color:#0E0E0E;border-color:rgba(14,14,14,.3)" ${st.ux==0?'disabled':''}>Sonraki →</button></div></div>
+<div class="card s4"><span class="lab">Arşiv</span>${UX.map((x,i)=>`<button data-uxi="${i}" class="row" style="grid-template-columns:64px minmax(0,1fr);background:none;border-left:0;border-right:0;border-bottom:0;border-color:var(--line);text-align:left;cursor:pointer;width:100%;min-height:44px;${i==st.ux%UX.length?'font-weight:800':''}"><span class="time" style="font-size:18px">#${no(x.n)}</span><span>${x.t}</span></button>`).join('')}</div>`)}
+function ist(){const L=IST.filter(e=>st.f=='Hepsi'||e.k==st.f);return page('istanbul','İstanbul',IST.length,'Bugünün konserleri, gösterimleri, sergileri ve etkinlikleri.',
+`<div class="card c lim s12"><div style="display:flex;gap:8px;flex-wrap:wrap">${['Hepsi','Konser','Sinema','Sergi','Etkinlik'].map(c=>`<button class="chip ${st.f==c?'on':''}" data-f="${c}" aria-pressed="${st.f==c}">${c}</button>`).join('')}</div>
+<div>${L.map((e,i)=>`<div class="row"><span class="num">${String(i+1).padStart(2,'0')}</span><div class="time" style="font-size:28px">${e.time}</div><div><div class="lab">${e.k} · ${e.p}</div><h3 style="font-size:22px">${e.t}</h3></div><span></span></div>`).join('')||'<p>Bugün bu türde etkinlik yok. Başka bir filtre dene.</p>'}</div></div>`)}
+function nba(){return page('nba','NBA',NBA.games.length+1,'Dün geceki maçlar. Houston Rockets her zaman en üstte.',
+`<div class="card dark s12" style="padding:0;overflow:hidden;min-height:380px"><img src="img/nba.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,.7))"></span><div style="position:relative;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:24px"><span class="lab">Houston Rockets · maç sonu · ${NBA.rec}</span><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><div style="font-weight:700">HOU · galibiyet</div><div class="big" style="font-size:clamp(80px,12vw,180px)">${NBA.hs}</div></div><div style="text-align:right"><div style="font-weight:700">${NBA.away}</div><div class="big" style="font-size:clamp(80px,12vw,180px);color:rgba(255,255,255,.55)">${NBA.as}</div></div></div><div>${NBA.star}</div></div></div>
+<div class="card s12">${NBA.games.map(g=>`<div class="row" style="grid-template-columns:minmax(0,1fr) auto;border-color:var(--line)"><span style="font-weight:600">${g[0]} – ${g[1]}</span><b style="white-space:nowrap;font-size:20px">${g[2]} – ${g[3]}</b></div>`).join('')}</div>`)}
+function saved(){const all=[...AI,...DS].filter(x=>st.saved.includes(x.id));return page('','Kaydedilenler',all.length,'Kartlardaki işaretle kaydettiğin içerikler. Bu tarayıcıda saklanır.',all.length?all.map((x,i)=>art(x,i+1)).join(''):`<div class="card s12"><h2>Henüz bir şey kaydetmedin.</h2><p style="color:var(--muted);margin:0">AI veya Tasarım sayfasındaki haberlerin köşesindeki işarete bas.</p><a href="#ai" class="pill" style="align-self:flex-start">AI haberlerine git</a></div>`)}
+
+function mail(){const u=UX[0],e='font-family:Figtree,Helvetica,Arial,sans-serif;',C='display:block;border-radius:24px;padding:24px;color:#0E0E0E;',L='font-size:13px;font-weight:600;color:rgba(14,14,14,.68)';return `<div class="mail-bg"><div class="client">
+<div class="client-h"><span class="orb"></span><div style="flex:1"><div style="font-weight:700">hilal update</div><div style="font-size:13px;color:var(--muted)">Bugün 07:00 · kime: hilal</div></div><a href="#bugun" class="pill ghost">Siteye dön</a></div>
+<div style="padding:12px 24px;border-bottom:1px solid var(--line)"><div style="font-weight:800;font-size:18px">Günaydın hilal: bugünün öne çıkanları</div><div style="font-size:14px;color:var(--muted)">Önizleme: ${AI[0].t} · Günün UX ilkesi: ${u.t}</div></div>
+<div style="background:#F4F4F2;padding:28px 12px"><div style="display:none;max-height:0;overflow:hidden">${AI[0].t} · Günün UX ilkesi: ${u.t}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;border-collapse:separate;background:#FFFFFF;color:#0E0E0E;border-radius:28px;${e}"><tbody>
+<tr><td style="padding:24px 24px 0"><table role="presentation" width="100%"><tbody><tr><td style="font-size:17px;font-weight:800;letter-spacing:-.02em"><img src="img/pill2.jpg" width="24" height="24" alt="" style="display:inline-block;vertical-align:middle;border-radius:12px;margin-right:8px">hilal update</td><td align="right" style="font-size:13px;color:#6B6B66">${d.toLocaleDateString('tr-TR',{day:'numeric',month:'long'})} · 07:00</td></tr></tbody></table></td></tr>
+<tr><td style="padding:32px 24px 8px" align="center"><div style="font-size:46px;line-height:1;font-weight:800;letter-spacing:-.05em">Günaydın hilal,<br><img src="img/pill1.jpg" width="96" height="38" alt="" style="display:inline-block;vertical-align:middle;border-radius:19px;object-fit:cover"> bugün ${total} içerik var.</div><div style="font-size:16px;color:#6B6B66;padding-top:16px">Öne çıkanlar aşağıda, tamamı sitede.</div></td></tr>
+<tr><td style="padding:24px 24px 0"><a href="#ai-${AI[0].id}" style="${C}background:#C8B5FF;padding:0;overflow:hidden"><img src="img/ai.jpg" width="552" alt="" style="width:100%;height:200px;object-fit:cover;display:block"><div style="padding:20px 24px 24px"><div style="${L}">AI &amp; Claude</div><div style="font-size:24px;line-height:1.1;font-weight:800;letter-spacing:-.03em;padding-top:8px">${AI[0].t}</div><div style="font-size:15px;padding-top:8px">${AI[0].s}</div></div></a>
+<div style="padding:14px 8px 0;font-size:15px;font-weight:700;line-height:1.6">${AI.slice(1,5).map(a=>`<a href="#ai-${a.id}" style="display:block;border-top:1px solid #E6E6E2;padding:8px 0">${a.lab=='Claude'?'Claude':'AI'} · ${a.t}</a>`).join('')}</div></td></tr>
+<tr><td style="padding:16px 24px 0"><div style="${C}background:#FFC2DD"><div style="${L}">Tasarım dünyasında bugün</div>${DS.slice(0,4).map(x=>`<a href="#tasarim-${x.id}" style="display:block;font-size:16px;font-weight:700;padding-top:12px">${x.t}</a>`).join('')}<a href="#tasarim" style="display:block;font-size:14px;font-weight:700;padding-top:14px">+ ilham panosunda ${INS.length} yeni görsel · Tasarım sayfası →</a></div></td></tr>
+<tr><td style="padding:16px 24px 0"><a href="#ux" style="${C}background:#FFD84D"><div style="${L}">Günün UX ilkesi · #${no(u.n)}</div><div style="font-size:28px;font-weight:800;letter-spacing:-.03em;padding-top:8px">${u.t}</div><div style="font-size:15px;padding-top:8px">${u.d}</div><div style="font-size:15px;font-weight:700;padding-top:12px">Bugün dene: ${u.tr}</div></a></td></tr>
+<tr><td style="padding:16px 24px 0"><a href="#istanbul" style="display:block;background:#DDF26B;border-radius:24px;padding:20px 24px;color:#0E0E0E"><div style="font-size:13px;font-weight:600;color:rgba(14,14,14,.68)">İstanbul · bu akşam</div><div style="font-size:15px;padding-top:10px;line-height:1.6">${IST.slice(0,3).map(x=>`<b>${x.time}</b> &nbsp;${x.t} · ${x.p}`).join('<br>')}</div></a></td></tr>
+<tr><td style="padding:12px 24px 0"><a href="#nba" style="display:block;background:#0E0E0E;color:#fff;border-radius:999px;padding:14px 24px"><table role="presentation" width="100%"><tbody><tr><td style="font-size:14px;color:rgba(255,255,255,.75)">NBA · dün gece</td><td align="right" style="font-size:18px;font-weight:800;white-space:nowrap">HOU ${NBA.hs}–${NBA.as} ${NBA.away}</td></tr></tbody></table></a></td></tr>
+<tr><td align="center" style="padding:32px 24px 8px"><a href="#bugun" style="display:inline-block;background:#0E0E0E;color:#fff;border-radius:999px;padding:16px 40px;font-size:16px;font-weight:700">Tümünü gör ↗</a></td></tr>
+<tr><td align="center" style="padding:20px 24px 28px;font-size:12px;color:#6B6B66">Her sabah 07:00’de İstanbul saatiyle gönderilir.<br>Bu prototipteki içerikler örnektir.</td></tr>
+</tbody></table></div></div></div>`}
+
+function states(){const sk=(w)=>`<div style="height:16px;width:${w};border-radius:8px;background:var(--soft2)"></div>`;return page('','Durumlar',3,'Gerçek sitede bir bölüm yüklenirken, boşken veya veri gelmediğinde kartlar böyle görünecek.',
+`<div class="card s4" aria-busy="true"><span class="lab">Yükleniyor</span><div style="height:140px;border-radius:18px;background:var(--soft2)"></div>${sk('90%')}${sk('70%')}${sk('40%')}</div>
+<div class="card s4"><span class="lab">Boş bölüm</span><h2 style="font-size:28px">Bugün İstanbul’da bu türde etkinlik yok.</h2><p style="margin:0;color:var(--muted)">Bu haftaki etkinliklere bakabilir ya da başka bir filtre seçebilirsin.</p><a href="#istanbul" class="pill" style="align-self:flex-start;margin-top:auto">Bu haftaya bak</a></div>
+<div class="card dark s4"><span class="lab">Veri gelmedi</span><h2 style="font-size:28px">Bugünün baskısı henüz hazır değil.</h2><p style="margin:0;color:rgba(255,255,255,.72)">Dünkü baskıyı gösteriyoruz. Son güncelleme: dün 07:02.</p><a href="#bugun" class="pill" style="align-self:flex-start;margin-top:auto;background:#fff;color:#0E0E0E">Dünkü baskıyı aç</a></div>`)}
+
+const R={bugun:home,ai,tasarim:ds,ux,istanbul:ist,nba,kaydedilenler:saved,bulten:mail,durumlar:states};
+function render(keepScroll,focusH){const h=(location.hash||'#bugun').slice(1);const [base,target]=h.split(/-(.+)/);const v=R[base]?base:'bugun';
+const y=scrollY,ae=document.activeElement,fk=ae&&['save','read','f','ux','uxi'].find(k=>ae.dataset&&ae.dataset[k]!=null),fv=fk&&ae.dataset[fk];
+app.innerHTML=v=='bulten'?mail():`<div class="wrap">${nav(v)}${R[v]()}</div>`;
+document.title=v=='bulten'?'hilal update · Sabah bülteni':'hilal update';
+if(keepScroll){scrollTo(0,y);if(fk){const el=app.querySelector(`[data-${fk}="${fv}"]`);if(el)el.focus()}return}
+const t=target&&document.getElementById('it-'+target);
+if(t){t.scrollIntoView({block:'center'});t.classList.add('hit');t.tabIndex=-1;t.focus({preventScroll:true});setTimeout(()=>t.classList.remove('hit'),2200);return}else{scrollTo(0,0)}
+if(focusH){const h1=app.querySelector('h1');if(h1)h1.focus({preventScroll:true})}}
+addEventListener('hashchange',()=>render(0,1));
+app.addEventListener('click',ev=>{const g=ev.target.closest('a[data-go]');if(g){const i=g.dataset.go;if(!st.read.includes(i)){st.read.push(i);keep();setTimeout(()=>render(1),300)}return}
+const b=ev.target.closest('button');if(!b)return;
+if(b.id=='burger'){const l=document.getElementById('links');const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);return}
+if(b.dataset.save){const i=b.dataset.save;st.saved=st.saved.includes(i)?st.saved.filter(x=>x!=i):[...st.saved,i];keep();render(1);return}
+if(b.dataset.read){const i=b.dataset.read;st.read=st.read.includes(i)?st.read.filter(x=>x!=i):[...st.read,i];keep();render(1);return}
+if(b.dataset.f){st.f=b.dataset.f;keep();render(1);return}
+if(b.dataset.ux){st.ux=Math.max(0,st.ux+ +b.dataset.ux);keep();render(1);return}
+if(b.dataset.uxi){st.ux=+b.dataset.uxi;keep();render(1);return}
+if(b.dataset.ins){const x=INS[+b.dataset.ins],dl=document.getElementById('dlg');
+document.getElementById('dlgBody').innerHTML=`<div style="height:min(60vh,420px);background:${G[(+b.dataset.ins+1)%G.length]}"></div><div style="padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><div><div class="lab">İLHAM · örnek kaynak</div><h3 id="dlgT" style="font-size:20px">${x[0]}</h3></div><button class="pill" id="close">Kapat</button></div>`;
+dl.showModal();}});
+document.getElementById('dlg').addEventListener('click',e=>{if(e.target.id=='close'||e.target.id=='dlg')e.currentTarget.close()});
+render();
+}
+</script>
+</body>
+</html>

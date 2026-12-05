@@ -19,11 +19,18 @@ Her araştırmacı bölüm dosyasını şu JSON yapısında yazar:
       "published_at": "YYYY-MM-DD",
       "image": "varsa görsel URL'si, yoksa null",
       "tags": ["etiket"],
-      "priority": 1
+      "priority": 1,
+      "meta": {}
     }
   ]
 }
 ```
+
+`meta` bölüme özel alanlar içindir (site bunları ayrı gösterir):
+- `ai`: `{"group": "claude | ai-duyuru"}`
+- `uiux`: haber/okuma/ilham için boş; günün ilkesinde `{"principle_no": 37, "try_today": "Bugün dene cümlesi"}`
+- `istanbul`: `{"category": "konser | sinema | sergi | etkinlik", "start_time": "20:30", "end_time": null, "venue": "Mekân adı"}`
+- `nba`: skor öğelerinde `{"home": "HOU", "away": "DAL", "home_score": 118, "away_score": 109, "status": "final"}`
 
 Kurallar:
 - Her öğenin gerçek ve açılabilen bir `url`'si olmalı. Uydurma link, tarih veya olay yok.

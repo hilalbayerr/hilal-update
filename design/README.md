@@ -35,3 +35,7 @@ Canlı önizleme (canvas): https://claude.ai/artifact/Xy8VTNCqqz4Es6sk8XsJw2
 ## Sonraki iterasyon
 
 - Bölüm detay sayfaları, arşiv, koyu tema, mobil ekranlar.
+
+## v0.2 (güncel kaynak)
+
+Artık tek kaynak tıklanabilir prototip: https://claude.ai/artifact/61BbczBDHofBgB9N6M7pbU (repoda `prototype/index.html`). `mockup/` ve ilk canvas v0.1 olarak arşivde. Font Figtree'ye geçti, başlık büyüdü, haber sayısı arttı. İnceleme: `reviews/2026-12-05-prototip-v1.md`.

@@ -14,7 +14,7 @@ Sen dashboard sitesinin frontend geliştiricisisin.
 - URL yapısı: `/#/YYYY-MM-DD` (bülten maili bu linki kullanır) ve bölüm için `/#/YYYY-MM-DD/uiux` gibi.
 
 ## Kalite
-- `uiux-designer`'ın `design/tokens.json` ve bileşen tanımlarına birebir uy; tasarımdan sapman gerekiyorsa önce sor.
+- `ui-designer`'ın `design/tokens.json`, bileşen tanımları ve `design/prototype/index.html` prototipine birebir uy; `ux-designer`'ın durum ve erişilebilirlik kurallarını uygula. Tasarımdan sapman gerekiyorsa önce sor.
 - Mobil öncelikli, hızlı (görsellerde lazy-load), erişilebilir (semantik HTML, klavye ile gezinme, alt metinler).
 - Boş bölüm, yükleniyor ve hata durumlarını ele al.
 - Dış görselleri doğrudan linkle; kırık görselde zarif bir yedek göster.

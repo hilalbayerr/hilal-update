@@ -25,7 +25,9 @@ Bölümler:
 | `nba-researcher` | NBA skorları, highlights, haberler → `nba.json` |
 | `istanbul-culture-researcher` | İstanbul kültür-sanat etkinlikleri → `istanbul.json` |
 | `editor` | İçeriği doğrular, birleştirir; site verisi ve bülten mailini üretir |
-| `uiux-designer` | Site ve bülten tasarımı, design system |
+| `creative-director` | Görsel yön ve marka dili; tasarım incelemesi ve son onay |
+| `ux-designer` | Bilgi mimarisi, akışlar, durumlar, erişilebilirlik |
+| `ui-designer` | Design system, ekranlar, tıklanabilir prototip, bülten şablonu |
 | `frontend-developer` | Siteyi kodlar (statik, GitHub Pages) |
 | `automation-engineer` | Sabah akışı, yayınlama ve mail gönderimi otomasyonu |
 
@@ -42,12 +44,12 @@ content/YYYY-MM-DD/    günün içerikleri (ai, uiux, nba, istanbul, daily.json,
 
 ## Görsel yön
 
-Referans: [Pinterest pini](https://tr.pinterest.com/pin/1145462486512009748/). Kırık beyaz zemin, siyah metin, lila vurgu ve siyah kartlar, bento grid, geometrik grotesk font, siyah pill butonlar. Ayrıntılar `uiux-designer` agent'ında.
+Referans: [Pinterest pini](https://tr.pinterest.com/pin/1145462486512009748/). Kırık beyaz zemin, siyah metin, lila vurgu ve siyah kartlar, bento grid, geometrik grotesk font, siyah pill butonlar. Ayrıntılar `creative-director` agent'ında. Her tasarım turu creative director → UX → UI → inceleme sırasıyla bu üç rolden geçer.
 
 ## Durum
 
 - [x] Agent takımı
-- [ ] Tasarım (design system + ekranlar): v0.1 taslak `design/` altında, geri bildirim bekliyor
+- [ ] Tasarım: tıklanabilir prototip v2 `design/prototype/`, hilal'in geri bildirimi bekleniyor
 - [ ] Site
 - [ ] Günlük içerik akışı
 - [ ] Sabah bülten maili ve otomasyon

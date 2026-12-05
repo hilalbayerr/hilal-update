@@ -1,0 +1,32 @@
+name: Sabah bültenini gönder
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-64lntw, main]
+    paths: ['mail/send.json']
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gönderim saatini bekle ve gönder
+        env:
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: |
+          python3 - <<'PY'
+          import json, time, subprocess, sys, datetime as dt
+          s = json.load(open('mail/send.json'))
+          if not s.get('send'):
+              print('send=false, gönderilmiyor (deneme derlemesi).'); sys.exit(0)
+          at = dt.datetime.fromisoformat(s['send_at'])
+          now = dt.datetime.now(dt.timezone.utc)
+          if now - at > dt.timedelta(hours=6):
+              print('Gönderim saati 6 saatten fazla geçmiş, atlandı.'); sys.exit(0)
+          wait = (at - now).total_seconds()
+          if wait > 0:
+              print(f'{int(wait)} sn bekleniyor ({s["send_at"]})'); time.sleep(wait)
+          subprocess.run([sys.executable, 'scripts/send_mail.py', 'mail/bulten.html'], check=True)
+          PY

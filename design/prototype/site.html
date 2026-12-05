@@ -88,6 +88,7 @@ h3{margin:0;font-size:17px;line-height:1.3;font-weight:700;letter-spacing:-.01em
 .save.on svg{fill:currentColor}.c .save{border-color:transparent;background:rgba(255,255,255,.6);color:#0E0E0E}
 .read{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px;cursor:pointer;min-height:44px}
 .read.on{background:var(--lime);color:#0E0E0E;border-color:var(--lime)}.c .read{border-color:rgba(14,14,14,.25)}
+.tlink{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}.tlink:hover{text-decoration-thickness:2.5px}
 .why{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px}.c .why{background:rgba(255,255,255,.55)}
 .hero{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding:48px 0 32px;flex-wrap:wrap}
 .eyebrow{margin:0 0 16px;font-size:15px;font-weight:600;color:var(--muted)}
@@ -232,10 +233,10 @@ ${AI.filter(a=>a!=top).slice(0,3).map((a,i)=>`<a href="#ai-${a.id}" class="card 
 <div class="motif" style="background:transparent;padding:0">${MOTIF.stack}</div></section>
 <p class="note">Örnek içerik: başlıklar ve skorlar prototip için yazıldı, gerçek haber değildir.</p>${foot}`}
 
-const art=(x,i)=>`<article id="it-${x.id}" class="card ${i==0?'c '+(DS.includes(x)?'pnk':'lil')+' s12':'s6'}">${saveBtn(x.id)}<span class="lab" style="padding-right:56px">${x.lab} · ${x.src}</span>
+const art=(x,i)=>`<article id="it-${x.id}" class="card ${i==0?'c '+(DS.includes(x)?'pnk':'lil')+' s12':'s6'}">${saveBtn(x.id)}<span class="lab" style="padding-right:56px">${x.src}</span>
 ${i==0?`<span class="tag" style="align-self:flex-start">Senin için</span><h2 style="font-size:clamp(36px,4.6vw,68px);line-height:.98;letter-spacing:-.05em">${x.t}</h2><p style="margin:0;font-size:17px;max-width:70ch">${x.s}</p>`:`<h3 style="font-size:22px;padding-right:56px;letter-spacing:-.02em">${x.t}</h3><p style="margin:0;color:var(--muted)">${x.s}</p>`}
 <div class="why"><b>Senin için neden önemli:</b> ${x.w}</div>
-<div style="display:flex;gap:8px;flex-wrap:wrap"><a class="pill" href="${x.u}" target="_blank" rel="noopener" data-go="${x.id}" ${i==0?'style="background:#0E0E0E;color:#fff"':''}>Kaynağa git ${ARROW}</a><button class="read ${st.read.includes(x.id)?'on':''}" data-read="${x.id}" aria-pressed="${st.read.includes(x.id)}">${st.read.includes(x.id)?'Okundu ✓':'Okundu olarak işaretle'}</button></div></article>`;
+<a class="tlink" href="${x.u}" target="_blank" rel="noopener" data-go="${x.id}">Kaynağa git ${ARROW}</a></article>`;
 const page=(k,ttl,n,desc,body)=>{const s=SEC[k];return `<header class="hero"><div><p class="eyebrow"><a href="#bugun">← Bugün</a></p><h1 tabindex="-1">${ttl}</h1></div><div style="display:flex;gap:24px;align-items:center">${s?`<span style="width:120px;height:64px;border-radius:999px;background:${s.c};display:block"></span>`:''}<div><div class="big" style="font-size:clamp(48px,5vw,72px)">${n}</div><div style="font-size:14px;color:var(--muted)">içerik</div></div><p style="margin:0;max-width:260px;color:var(--muted)">${desc}</p></div></header><main class="bento">${body}</main><p class="note">Örnek içerik.</p>${foot}`};
 function ai(){return page('ai','AI &amp; Claude',AI.length,'Claude ve Anthropic güncellemeleri ile yapay zekâdaki günün duyuruları.',AI.map(art).join(''))}
 function ds(){return page('tasarim','Tasarım',DS.length+INS.length,'Tasarım haberleri, okumalıklar, trendler ve ilham panosu.',

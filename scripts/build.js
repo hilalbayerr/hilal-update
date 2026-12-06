@@ -50,6 +50,6 @@ console.log('site: docs/index.html');
   if (html.includes('${') || html.includes('undefined')) { console.error('HATA: mail bozuk'); process.exit(1); }
   fs.mkdirSync(path.join(root, 'mail'), { recursive: true });
   fs.writeFileSync(path.join(root, 'mail/bulten.html'), `<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${r.subj}</title><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet"><style>a{text-decoration:none;color:inherit}</style></head><body style="margin:0;background:#F4F4F2">${html}</body></html>`);
-  fs.writeFileSync(path.join(root, 'mail/send.json'), J({ edition: D.edition, send_at: `${D.edition}T${D.saat || '07:00'}:00+03:00`, send }, null, 2) + '\n');
+  fs.writeFileSync(path.join(root, 'mail/send.json'), J({ edition: D.edition, built_at: new Date().toISOString(), send_at: `${D.edition}T${D.saat || '07:00'}:00+03:00`, send }, null, 2) + '\n');
   console.log('mail: mail/bulten.html', send ? '(gönderime hazır)' : '(gönderilmeyecek)');
 })();

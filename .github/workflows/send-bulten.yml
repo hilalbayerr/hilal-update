@@ -4,6 +4,9 @@ on:
   push:
     branches: [claude/project-thread-64lntw, main]
     paths: ['mail/send.json']
+concurrency:
+  group: bulten
+  cancel-in-progress: true
 jobs:
   send:
     runs-on: ubuntu-latest

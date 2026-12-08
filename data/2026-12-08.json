@@ -1,0 +1,44 @@
+{
+ "edition": "2026-12-08",
+ "saat": "09:00",
+ "ai": [
+  {"lab":"Claude","t":"Claude Tag artık GitHub’a salt okunur erişebiliyor","s":"Team ve Enterprise yöneticileri, Slack’teki kullanıcıların bir GitHub reposu hakkında Claude’a soru sormasına izin verebiliyor; Claude repoyu değiştiremiyor.","w":"Geliştiricilere sormadan, Slack’ten bir bileşenin kodda nasıl kurulduğunu öğrenebilirsin.","src":"Claude değişiklik günlüğü · 7 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Claude Platform artık Terraform ile yönetilebiliyor (beta)","s":"Anthropic’in Terraform sağlayıcısıyla Claude Platform kaynakları kod olarak tanımlanıp yönetilebiliyor.","w":"Ekiplerin Claude kurulumlarını daha düzenli ve tekrarlanabilir yapmasını sağlıyor.","src":"Claude değişiklik günlüğü · 3 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Claude Science, Claude’un içine taşınıyor","s":"Claude Science beta erişimi web ve masaüstündeki Claude’a geliyor; ayrı uygulama kapanacak.","w":"Claude Design’dan sonra ikinci kez araçlar tek bir uygulamada toplanıyor.","src":"Claude değişiklik günlüğü · 2 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Claude artık Apple Watch’ta","s":"Tüm planlarda kullanıcılar bileklerinden Claude ile konuşabiliyor.","w":"Küçük ekranda sesli AI deneyiminin nasıl tasarlandığını incelemek için iyi bir örnek.","src":"Claude değişiklik günlüğü · 1 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"AI duyurusu","t":"Anthropic ve OpenAI’dan ortak şifreleme açıklaması","s":"İki şirketin araştırmacıları yayınlanmamış modelleri test ederken internet şifrelemesinde zayıflıklar buldu ve ABD hükümetine bildirdi. Bulgulara erişim kısıtlandı, kuantum sonrası şifrelemeye geçiş destekleniyor.","w":"AI’ın gücünün güvenlik tarafında da somut sonuçlar doğurduğunu gösteriyor.","src":"Anthropic · 5 Aralık","u":"https://www.anthropic.com/news/joint-statement-cryptography"},
+  {"lab":"AI duyurusu","t":"ChatGPT’nin proaktif asistanları “dots” dünya geneline açıldı","s":"Süregiden işleri üstlenen, tercihleri öğrenen ve bağlı uygulamalarda çalışan dots, Plus, Pro ve Business kullanıcılarına tüm bölgelerde açıldı.","w":"Kendiliğinden iş yapan asistanlar için yeni bir arayüz kalıbı oluşuyor; tasarımcı olarak takip etmeye değer.","src":"OpenAI · 2 Aralık","u":"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"},
+  {"lab":"AI duyurusu","t":"Google Meet’te canlı çeviri Gemini 4 Live Translate’e geçiyor","s":"Meet’teki gerçek zamanlı konuşma çevirisi, Google’ın yeni sesli çeviri modeli Gemini 4 Live Translate ile güncelleniyor.","w":"Yabancı müşterilerle yapılan tasarım sunumlarında dil engelini azaltabilir.","src":"Google Workspace Updates · 4 Aralık","u":"https://workspaceupdates.googleblog.com/2026/12/weekly-recap-12-04-2026.html"}
+ ],
+ "ds": [
+  {"lab":"Okumalık","t":"AI ile prototipler için gerçekçi sahte veri üretmek","s":"AI’a inandırıcı test verisi ürettirmek için yedi istem ipucu.","w":"Prototiplerini “Lorem ipsum” yerine gerçeğe yakın içerikle test edebilirsin.","src":"Nielsen Norman Group (video) · 3 Aralık","u":"https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/"},
+  {"lab":"Okumalık","t":"Hatalardan öğrenilmiş kişisel tarayıcı test listesi","s":"Tarayıcılar arasında neyin test edileceği, bu kontrollerin nasıl otomatikleştirileceği ve her sürümde uygulamanın dersleri.","w":"Tasarımının her tarayıcıda aynı görünmesi için geliştiriciyle ortak bir kontrol listesi.","src":"Smashing Magazine · 1 Aralık","u":"https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"},
+  {"lab":"Tasarım haberi","t":"Figma Community’de “riff” paylaşımı","s":"Fikirler, animasyonlar, prototipler ve denemeler artık riff olarak Community’de ve profilde paylaşılabiliyor.","w":"Küçük denemelerini portfolyo dışında da görünür kılmanın yeni bir yolu.","src":"Figma sürüm notları","u":"https://www.figma.com/release-notes/"},
+  {"lab":"Tasarım haberi","t":"Figma mobil uygulamasında daha rahat gezinme","s":"Sayfa menüsü, frame kaydırıcısı, tam konuma paylaşım linki, frame dışa aktarımı ve kaldığın yerden devam etme geldi.","w":"Telefondan tasarım incelemesi ve geri bildirim vermek kolaylaşıyor.","src":"Figma sürüm notları","u":"https://www.figma.com/release-notes/"},
+  {"lab":"Tasarım haberi","t":"Figma tasarımları Weave iş akışlarında","s":"Yeni Figma düğümü, Figma frame’lerini Weave iş akışlarına bağlıyor ve kaynak tasarımla senkron tutuyor.","w":"Marka uyumlu görsel varyasyonları tasarım dosyandan otomatik üretebilirsin.","src":"Figma sürüm notları","u":"https://www.figma.com/release-notes/"},
+  {"lab":"Okumalık","t":"Usability Testing 101","s":"İnsanların bir tasarımı kullanmasını izleyerek sorunları bulma yöntemine giriş; ekipteki herkes öğrenebilir.","w":"Küçük bir ekiple bile hızlı kullanılabilirlik testi kurmanın temeli.","src":"Nielsen Norman Group · 27 Kasım","u":"https://www.nngroup.com/articles/usability-testing-101/"},
+  {"lab":"Okumalık","t":"Aralık 2026 masaüstü duvar kâğıtları","s":"Aralık için yeni, ücretsiz masaüstü duvar kâğıdı koleksiyonu.","w":"Renk ve illüstrasyon için hızlı bir ilham turu.","src":"Smashing Magazine · 30 Kasım","u":"https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"}
+ ],
+ "ux": [
+  {"n":3,"t":"Hick Yasası","d":"Karar verme süresi, seçeneklerin sayısı ve karmaşıklığı arttıkça uzar. Hız önemliyse seçenekleri azalt, karmaşık işleri küçük adımlara böl.","tr":"Bir ekranındaki seçeneklerden birini “önerilen” olarak öne çıkar ve diğerlerini ikincil yap.","u":"https://lawsofux.com/hicks-law/"}
+ ],
+ "nba": {
+  "home":"HOU","hn":"Rockets","away":"PHX","an":"Suns","hs":121,"as":110,"res":"Galibiyet",
+  "time":"Son maç · 6 Aralık 23:30 TSİ","venue":"Toyota Center, Houston",
+  "star":"Alperen Şengün 35 sayı, 13 ribaund, 8 asist · Sıradaki maç: Clippers deplasmanı, Cuma 06:30 TSİ",
+  "rec":"Sezon: 18 G – 5 M · üst üste 6 galibiyet",
+  "u":"https://www.espn.com/nba/recap?gameId=401937096",
+  "games":[
+   ["GSW","NOP",120,119,"Bu sabah · Warriors deplasmanda 1 sayıyla"],
+   ["BKN","CHI",118,91,"Bu sabah · Nets deplasmanda"]
+  ]
+ },
+ "ist": [
+  {"k":"Konser","time":"20:30","t":"Özge Arslan Solo Konser","p":"Kadıköy Eğitim Sahnesi","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Martin Luke Brown","p":"Babylon","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Maderzat","p":"Jolly Joker Kartal İstMarina","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Etkinlik","time":"21:00","t":"90’lar 2000’ler Türkçe Pop · DJ Serkan Öz","p":"Hayal Kahvesi Emaar","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Sergi","time":"10–19","t":"Frank Bowling","p":"Pera Müzesi","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Sergi","time":"11–19","t":"Denizaşırı: Özer Kabaş ve Zamanları","p":"Salt Beyoğlu","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"}
+ ]
+}

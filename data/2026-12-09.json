@@ -1,0 +1,43 @@
+{
+ "edition": "2026-12-09",
+ "saat": "09:00",
+ "ai": [
+  {"lab":"Claude","t":"Claude Tag Slack’te genel kullanıma açıldı","s":"Team ve Enterprise kullanıcıları artık Slack kanallarında Claude’u etiketleyerek ona iş devredebiliyor.","w":"Ekip kanalında bir tasarım sorusunu ya da araştırma işini doğrudan Claude’a bırakabilirsin.","src":"Claude değişiklik günlüğü · 8 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Kullanım politikası güncellendi: şifre kırmaya karşı yeni önlemler","s":"Anthropic, yaygın kullanılan şifrelemeyi kırmaya yönelik yeni yolları engellemek için siber güvenlik önlemlerini genişletiyor.","w":"Geçen haftaki şifreleme açıklamasının pratik sonucu: güçlü modeller daha sıkı kurallarla geliyor.","src":"Claude değişiklik günlüğü · 8 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Intuit QuickBooks artık Claude’da","s":"Yeni eklenti işlemleri sınıflandırmaya, hesap mutabakatına ve fatura yönetimine yardım ediyor.","w":"Serbest çalışıyorsan muhasebe işlerini Claude’la sohbet ederek toparlayabilirsin.","src":"Claude değişiklik günlüğü · 8 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Enterprise planlarına Eklentiler sayfası geldi","s":"Eklenen tüm eklentiler tek bir sayfada toplanıyor; kurumun kendi eklentileri en üstte listeleniyor.","w":"Ekiplerin Claude’a eklediği araçları bulmak ve keşfetmek kolaylaşıyor.","src":"Claude değişiklik günlüğü · 7 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Anthropic, ön eğitim kayıp eğrisini paylaştı","s":"Jared Kaplan, AI ilerlemesinin hızını ölçmek için kayıp eğrisinin yararlı ama tek başına yetersiz olduğunu savunuyor ve yetenek ölçümleriyle birlikte kullanılmasını öneriyor.","w":"Modellerin ne kadar hızlı geliştiğini anlamak, yakın gelecekteki araçlarını öngörmene yardım eder.","src":"Anthropic Research · 4 Aralık","u":"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"},
+  {"lab":"AI duyurusu","t":"Google’dan Gemini 4 Live ve Live Translate","s":"Sesli yanıtın başlama süresi önceki sürüme göre 3 kattan fazla kısaldı; 70’ten fazla dilde çeviri neredeyse iki kat hızlı başlıyor, 2.000’den fazla hazır ses eklendi.","w":"Sesli arayüzlerde gecikme düştükçe konuşma tabanlı deneyim tasarımı daha da önem kazanıyor.","src":"Google Blog · 2 Aralık","u":"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"}
+ ],
+ "ds": [
+  {"lab":"Tasarım haberi","t":"Firefox 162’de sayfalar arası geçiş animasyonları","s":"Aynı sitedeki sayfalar arasında, tek sayfa uygulaması kurmadan, CSS ile animasyonlu geçiş yapılabiliyor; varsayılan efekt yumuşak geçiş.","w":"Tasarladığın sayfa geçişleri artık daha çok tarayıcıda gerçekten uygulanabilir.","src":"UX News · 8 Aralık","u":"https://ux-news.com/firefox-162-cross-document-view-transitions/"},
+  {"lab":"Tasarım haberi","t":"Figma tasarım tuvali artık ChatGPT içinde","s":"Güncellenen eklentiyle ekipler ortak Figma dosyasını ChatGPT içinde düzenleyebiliyor ve seçili öğeleri sohbete bağlam olarak verebiliyor.","w":"Figma dosyan üzerinde AI ile çalışmanın yeni bir yolu; Claude’la karşılaştırıp deneyebilirsin.","src":"Figma Yardım Merkezi · 3 Aralık","u":"https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"},
+  {"lab":"Tasarım haberi","t":"Windows 11’de yeni erişilebilirlik ayarları","s":"Büyüteç artık her ekran için ayrı yakınlaştırma düzeyi destekliyor; rengi ve yoğunluğu ayarlanabilen bir ekran tonu katmanı geldi.","w":"Düşük görme ve ışık hassasiyeti olan kullanıcıların ekranını nasıl gördüğünü hatırlatan bir güncelleme.","src":"Windows Blog · 3 Aralık","u":"https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/"},
+  {"lab":"Okumalık","t":"Design Systems 101","s":"Tasarım sistemlerinin, AI ile üretilen işler dahil, artan üretimde tutarlılığı ortak kurallar ve yeniden kullanılabilir parçalarla nasıl koruduğu.","w":"Kendi bileşen kütüphaneni anlatırken ve savunurken temel bir referans.","src":"Nielsen Norman Group · 4 Aralık","u":"https://www.nngroup.com/articles/design-systems-101/"},
+  {"lab":"Okumalık","t":"UX Research Cheat Sheet","s":"Araştırma yöntemlerini ürün geliştirmenin dört aşamasına (Keşfet, Araştır, Test et, Dinle) göre eşleyen kopya kâğıdı.","w":"Hangi aşamada hangi araştırmayı yapacağına hızlıca karar vermeni sağlar.","src":"Nielsen Norman Group · 4 Aralık","u":"https://www.nngroup.com/articles/ux-research-cheat-sheet/"},
+  {"lab":"Okumalık","t":"AI ile prototipler için gerçekçi sahte veri üretmek","s":"AI’a inandırıcı test verisi ürettirmek için yedi istem ipucu.","w":"Prototiplerini “Lorem ipsum” yerine gerçeğe yakın içerikle test edebilirsin.","src":"Nielsen Norman Group (video) · 3 Aralık","u":"https://www.nngroup.com/videos/generating-realistic-mock-data-with-ai/"},
+  {"lab":"Okumalık","t":"Hatalardan öğrenilmiş kişisel tarayıcı test listesi","s":"Tarayıcılar arasında neyin test edileceği ve bu kontrollerin nasıl otomatikleştirileceği.","w":"Tasarımının her tarayıcıda aynı görünmesi için geliştiriciyle ortak bir kontrol listesi.","src":"Smashing Magazine · 1 Aralık","u":"https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"}
+ ],
+ "ux": [
+  {"n":4,"t":"Jakob Yasası","d":"Kullanıcılar zamanlarının çoğunu başka sitelerde geçirir; bu yüzden senin sitenin de alışık oldukları siteler gibi çalışmasını beklerler. Bildik zihinsel modelleri kullanmak, kullanıcının yeni bir şey öğrenmek yerine işine odaklanmasını sağlar.","tr":"Bugün tasarladığın bir ekranda arama, sepet veya menü gibi standart öğelerin yerini sık kullanılan üç uygulamayla karşılaştır.","u":"https://lawsofux.com/jakobs-law/"}
+ ],
+ "nba": {
+  "home":"HOU","hn":"Rockets","away":"PHX","an":"Suns","hs":121,"as":110,"res":"Galibiyet",
+  "time":"Son maç · 6 Aralık 23:30 TSİ","venue":"Toyota Center, Houston",
+  "star":"Rockets dün gece oynamadı · Sıradaki maç: Clippers deplasmanı, Cuma 06:30 TSİ",
+  "rec":"Sezon: 18 G – 5 M · üst üste 6 galibiyet",
+  "u":"https://www.espn.com/nba/team/_/name/hou/index",
+  "games":[
+   ["BOS","ATL",111,97,"Bu sabah · NBA Cup yarı finali, Tatum 33 sayı · Finalde rakip Spurs-Grizzlies galibi"]
+  ]
+ },
+ "ist": [
+  {"k":"Sergi","time":"11–19","t":"BASE 2026 (bugün açılıyor, 13 Aralık’a kadar)","p":"Akaretler Sıraevler","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Sergi","time":"10–19","t":"Frank Bowling · Cumhuriyetin Kamera Arkası","p":"Pera Müzesi","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Sergi","time":"11–19","t":"Yapım Aşamasında","p":"Arter","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Etkinlik","time":"17:00","t":"Semazen Töreni","p":"Kasımpaşa Mevlevihanesi","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Deniz Tekin","p":"Blind İstanbul","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Dilhan Şeşen","p":"Babylon","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:30","t":"M Lisa","p":"IF Performance Hall Beşiktaş","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"}
+ ]
+}

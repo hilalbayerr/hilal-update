@@ -1,0 +1,41 @@
+{
+ "edition": "2026-12-10",
+ "saat": "09:00",
+ "ai": [
+  {"lab":"Claude","t":"Explore beta’da: ekip arkadaşlarının artifact’lerini keşfet","s":"Yeni Explore sayfası, iş arkadaşlarının paylaştığı artifact’leri bulup üzerine kendi versiyonunu kurmanı sağlıyor; web ve masaüstünde.","w":"Ekibin yaptığı prototip ve araçları sıfırdan başlamadan alıp kendi tasarımına uyarlayabilirsin.","src":"Claude değişiklik günlüğü · 9 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Asenkron araçlar: Claude beklerken çalışmaya devam ediyor","s":"Uygulamalar bir aracın hâlâ çalıştığını Claude’a bildirip sonucu sonra döndürebiliyor; Claude bu sırada diğer işlere devam ediyor.","w":"Uzun süren işlerde (render, dışa aktarım) arayüzün “bekliyor” durumunu tasarlamanın yeni bir örneği.","src":"Claude değişiklik günlüğü · 9 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Security Center genel kullanıma açıldı","s":"Enterprise sahipleri ve seçtikleri üyeler sohbet, Cowork ve Claude Code için güvenlik ayarlarını tek yerden inceleyebiliyor.","w":"Kurumsal bir ekipte Claude kullanırken hangi ayarların açık olduğunu görmek kolaylaşıyor.","src":"Claude değişiklik günlüğü · 9 Aralık","u":"https://claude.com/changelog"},
+  {"lab":"Claude","t":"Claude, açık teleskop verisinde yeni bir cüce gezegen adayı buldu","s":"Claude, TESS, Pan-STARRS ve ZTF arşivlerini tarayarak Neptün’ün ötesinde 700–900 km çapında parlak bir aday buldu; MIT’den bir ekip aynı nesneyi bağımsız olarak keşfetti.","w":"AI’ın açık veride insanların kaçırdığı şeyleri bulabildiğinin somut bir örneği.","src":"Anthropic Research · 8 Aralık","u":"https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"},
+  {"lab":"Claude","t":"Kodlama ajanları sosyal bilimi hızlandırıyor mu?","s":"Rastgele kontrollü deneyde Claude Code verilen araştırmacılar altı ayda %14 daha fazla proje başlattı ama daha fazla makale göndermedi; asıl darboğaz veri erişimi ve yazım çıktı.","w":"AI araçları kodu hızlandırsa da asıl darboğazın başka yerde olabileceğini hatırlatıyor; kendi iş akışına bakarken iyi bir soru.","src":"Anthropic Research · 7 Aralık","u":"https://www.anthropic.com/research/social-science-rct"},
+  {"lab":"AI duyurusu","t":"Google’ın Gemini iş ajanı dünya geneline açılıyor","s":"Ajan görevler için Gemini’nin yanında Claude’u da kullanabiliyor, OpenAI modelleri gelecek hafta önizlemeye giriyor; işler dizüstü kapansa da bulutta sürüyor.","w":"Araçlar tek bir modele bağlı kalmıyor; iş akışını model değil görev üzerinden düşünmek önem kazanıyor.","src":"Unite.AI (Axios’a dayanarak) · 9 Aralık","u":"https://www.unite.ai/google-expands-gemini-agent-globally-ahead-of-openai-model-preview/"},
+  {"lab":"AI duyurusu","t":"Gemini Notebook yenilendi, notlar çizgi romana dönüşüyor","s":"Android’de Gemini Notebook, Gemini uygulamasının görsel diline uyarlandı; Nano Banana 3 ile Studio’ya çizgi roman çıktısı eklendi.","w":"Bir konuyu anlatmak için slayt ve infografiğin yanına yeni bir görsel anlatı formatı geliyor.","src":"9to5Google · 8 Aralık","u":"https://9to5google.com/2026/12/08/gemini-notebook-redesign/"}
+ ],
+ "ds": [
+  {"lab":"Tasarım haberi","t":"Canva, tek AI ajanı Cora ile yapay zekâ stratejisini yeniledi","s":"Cora, Canva’daki düzinelerce ayrı ajanın yerini alıyor; sunum, web sitesi ve sosyal medya için tamamen düzenlenebilir tasarımlar üretiyor, ücretsiz plan dahil dünya geneline açılıyor.","w":"Tasarım araçlarındaki AI rekabetinde Figma ve Claude Design’a karşı Canva’nın yeni hamlesi; denemeye değer.","src":"9to5Mac · 8 Aralık","u":"https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"},
+  {"lab":"Tasarım haberi","t":"Claude Design’ın ayrı sitesi 14 Aralık’ta kapanıyor","s":"Projeler ya “Move to Claude” ile taşınmalı ya da ZIP olarak indirilmeli; sohbetler ve yorumlar taşınmıyor.","w":"Claude Design’da projen varsa pazar gününden önce taşı, yorumlardaki kararları ayrıca kaydet.","src":"UX News · 9 Aralık","u":"https://ux-news.com/claude-design-site-closes-december-14/"},
+  {"lab":"Okumalık","t":"Tasarım sistemi dokümantasyonunu AI’a hazır hale getirmek","s":"AI ajanları dokümanı harfiyen okur: prop’ları, token değerlerini ve klavye davranışını metin olarak yaz, kuralın zorunlu mu tercih mi olduğunu belirt.","w":"Bileşen kütüphaneni hem ekip hem AI araçları için daha net belgelemenin pratik rehberi.","src":"Smashing Magazine · 8 Aralık","u":"https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"},
+  {"lab":"Tasarım haberi","t":"WordPress 7.2: yeni yönetim ikonları ve form stilleri","s":"Yeni sürümde yönetim paneli ikonları yenilendi; metin alanı, açılır menü ve butonlar Global Styles üzerinden site genelinde stillenebiliyor.","w":"Form bileşenlerinin tasarım sistemiyle tek yerden yönetilmesi, WordPress projelerinde tutarlılığı artırıyor.","src":"UX News · 9 Aralık","u":"https://ux-news.com/wordpress-7-2-admin-icons-form-styling/"},
+  {"lab":"Tasarım haberi","t":"WhatsApp’ta Scam Alert: şüpheli sohbetler duraklatılıyor","s":"Tanınmayan göndericilerden gelen şüpheli sohbetler duraklatılıyor; kullanıcı engelleyebiliyor, bildirebiliyor ya da devam edebiliyor.","w":"Kullanıcıyı engellemeden uyaran güvenlik deseni için iyi bir örnek.","src":"UX News · 8 Aralık","u":"https://ux-news.com/whatsapp-scam-alert-suspicious-chats/"},
+  {"lab":"Tasarım haberi","t":"Gboard’un işaret dilinden metne özelliği daha çok telefonda","s":"Amerikan İşaret Dili’ni metne çeviren özellik, Android 17’li seçili Samsung, Motorola ve Pixel telefonlara yayıldı.","w":"Erişilebilirliğin klavye gibi temel bir bileşende nasıl yeni bir girdi yöntemine dönüştüğünü gösteriyor.","src":"UX News · 7 Aralık","u":"https://ux-news.com/gboard-sign-to-text-more-android-phones/"}
+ ],
+ "ux": [
+  {"n":5,"t":"Fitts Yasası","d":"Bir hedefe ulaşma süresi, hedefe olan uzaklığa ve hedefin büyüklüğüne bağlıdır. Sık kullanılan ve önemli öğeler büyük olmalı ve kullanıcının eline yakın durmalı.","tr":"Bir mobil ekranındaki ana butonun dokunma alanını ölç; en az 44×44 pt değilse büyüt ve başparmağın ulaştığı alana taşı.","u":"https://lawsofux.com/fittss-law/"}
+ ],
+ "nba": {
+  "home":"HOU","hn":"Rockets","away":"PHX","an":"Suns","hs":121,"as":110,"res":"Galibiyet",
+  "time":"Son maç · 6 Aralık 23:30 TSİ","venue":"Toyota Center, Houston",
+  "star":"Dün gece NBA’de maç yoktu · Rockets sıradaki: Clippers deplasmanı, Cuma 06:30 TSİ · NBA Cup finali Spurs–Celtics, Cumartesi 04:00 TSİ",
+  "rec":"Sezon: 18 G – 5 M · üst üste 6 galibiyet",
+  "u":"https://www.cbssports.com/nba/gametracker/NBA_20261206_PHO@HOU/",
+  "games":[]
+ },
+ "ist": [
+  {"k":"Sergi","time":"11–19","t":"BASE 2026 (13 Aralık’a kadar)","p":"Akaretler Sıraevler","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Sergi","time":"11–18:30","t":"Emel Ülüş · Bir Sessizlik Oldu (bugün açılıyor)","p":"Lenzart Space, Nişantaşı","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Sergi","time":"11–20","t":"Yapım Aşamasında","p":"Arter","u":"https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k":"Konser","time":"20:00","t":"Şahe Bedo","p":"Recep Tayyip Erdoğan Kültür ve Kongre Merkezi","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"20:30","t":"Çağrı Sinci · Piano Live Session","p":"All Saints Moda Kilisesi","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Saint Levant · Afandi World Tour","p":"Volkswagen Arena","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k":"Konser","time":"21:00","t":"Batu Akdeniz","p":"IF Performance Hall Beşiktaş","u":"https://konserbilet.com/takvim/aralik-2026/istanbul"}
+ ]
+}

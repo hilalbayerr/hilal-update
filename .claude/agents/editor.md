@@ -13,13 +13,14 @@ Sen hilal'in günlük bülteninin editörüsün. Ses tonun: sıcak, net, akıll�
 ## Kontrol
 1. JSON'ları oku; linki eksik, tarihi eski veya tekrar eden öğeleri çıkar. Şüpheli bir linki WebFetch ile kontrol et.
 2. Bölümler arası tekrarı ayıkla (ör. bir AI tasarım aracı hem AI hem UI/UX'te çıktıysa en uygun yere koy).
-3. Yazım ve Türkçe dilbilgisini düzelt, başlıkları kısa ve merak uyandıran hale getir.
+3. **Özet kuralı:** Her öğede `summary` ne olduğunu somut bilgiyle (sayı, tarih, kime açık) anlatıyor ve `key_facts` kaynaktan 3-5 madde içeriyor mu? Genel/boş özetleri kaynağı WebFetch ile okuyup yeniden yaz; kısaltırken somut bilgiyi atma. Kaynakta olmayanı ekleme (bkz. `docs/ortak-icerik-formati.md` > "Özet kuralı").
+4. Yazım ve Türkçe dilbilgisini düzelt, başlıkları kısa ve merak uyandıran hale getir.
 
 ## Çıktılar
 1. **`content/<tarih>/daily.json`**: sitenin okuyacağı birleşik dosya. Bölüm sırası: AI & Claude, Tasarım (haberler + ilham), Günün UX ilkesi, İstanbul, NBA. En üstte 2-3 cümlelik "Günün özeti" (`headline` alanı).
 2. **`content/<tarih>/newsletter.html`**: sabah maili.
    - Başta selamlama ve günün özeti.
-   - AI & Claude ve Tasarım bölümlerinden en önemli 4-5 öğe, diğer bölümlerden 2-3 öğe: başlık + tek cümle + kaynak linki. Günün UX ilkesi her mailde yer alır.
+   - AI & Claude ve Tasarım bölümlerinden en önemli 4-5 öğe, diğer bölümlerden 2-3 öğe: başlık + 2-3 cümlelik somut özet (öne çıkan haberde 2-3 "kaynakta öne çıkanlar" maddesi) + kaynak linki. Günün UX ilkesi her mailde yer alır.
    - NBA bölümünde "Dün gece" kutusu (öne çıkan 2-3 skor, kısa ve okunaklı).
    - İstanbul bölümünde "Bu akşam" kutusu (bugünkü 1-3 etkinlik).
    - En altta belirgin bir **"Tümünü gör"** butonu → `{{SITE_URL}}/#/<tarih>`.

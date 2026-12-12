@@ -12,6 +12,14 @@ if ((D.ux || []).length < 1) err.push('1 UX ilkesi');
 if ((D.ist || []).length < 1) err.push('en az 1 İstanbul etkinliği');
 if (!D.nba || !(D.nba.games || []).length && !D.nba.home) err.push('NBA verisi');
 for (const x of [...(D.ai||[]), ...(D.ds||[]), ...(D.ist||[]), ...(D.ux||[])]) if (!/^https:\/\//.test(x.u || '')) err.push('kaynak linki yok: ' + (x.t || x.id));
+// Özet kuralı: hilal kaynağa gitmeden ana bilgiyi okuyabilmeli.
+for (const x of [...(D.ai||[]), ...(D.ds||[])]) {
+  const n = x.t || x.id;
+  if ((x.s || '').length < 160) err.push(`özet çok kısa (en az 160 karakter, 2-3 cümle, somut bilgi): ${n}`);
+  if (!Array.isArray(x.k) || x.k.length < 3 || x.k.length > 5) err.push(`k alanında 3-5 somut bilgi maddesi olmalı: ${n}`);
+  else for (const f of x.k) if (f.length < 25) err.push(`k maddesi fazla kısa: "${f}" (${n})`);
+}
+for (const x of (D.ist||[])) if ((x.d || '').length < 40) err.push(`etkinlik açıklaması (d) eksik/kısa: ${x.t}`);
 if (err.length) { console.error('HATA:\n- ' + err.join('\n- ')); process.exit(1); }
 D.ai.forEach((x, i) => { x.id = x.id || 'a' + (i + 1); x.top = i == 0 ? 1 : 0; });
 D.ds.forEach((x, i) => { x.id = x.id || 'd' + (i + 1); });

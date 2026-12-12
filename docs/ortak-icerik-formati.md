@@ -11,8 +11,9 @@ Her araştırmacı bölüm dosyasını şu JSON yapısında yazar:
     {
       "id": "kısa-benzersiz-slug",
       "title": "Türkçe başlık",
-      "summary": "1-2 cümlelik Türkçe özet (bülten için)",
-      "details": "3-6 cümlelik Türkçe açıklama (site için)",
+      "summary": "2-3 cümlelik Türkçe özet: ne oldu + en önemli somut bilgi (sayı, tarih, kime açık)",
+      "details": "3-6 cümlelik Türkçe açıklama (site için), kaynaktaki somut bilgilerle",
+      "key_facts": ["kaynaktan 3-5 somut bilgi maddesi"],
       "why_it_matters": "hilal için neden önemli, 1 cümle",
       "url": "orijinal kaynak linki",
       "source": "kaynak adı",
@@ -37,3 +38,35 @@ Kurallar:
 - Son 24-48 saatte yayınlanmış içerik tercih edilir (etkinliklerde: o gün ve yakın günler).
 - `priority`: 1 = mutlaka oku, 2 = ilginç, 3 = arşiv.
 - Görsellerde telif sahibine kaynak verilir; görsel dosyası indirilmez, link verilir.
+
+## Özet kuralı: kaynağa gitmeden ana bilgi
+
+hilal "Kaynağa git"e tıklamadan haberin ne olduğunu, somut detaylarını ve kendisi için ne anlama geldiğini okuyabilmeli. Başlık + tek genel cümle yetmez.
+
+Her AI ve tasarım öğesi için kaynağı **WebFetch ile aç ve oku**, sonra:
+
+- **`s` (özet, 2-3 cümle, en az 160 karakter):** Ne oldu, kim yaptı, ne zaman, nerede/kime açık. Kaynaktaki en önemli somut bilgiyi (sayı, tarih, fiyat, sürüm, plan adı) mutlaka içersin. "Yeni bir özellik duyuruldu" gibi genel cümleler yok.
+- **`k` (kaynakta öne çıkanlar, 3-5 madde):** Kaynaktan alınmış somut bilgiler: rakamlar, tarihler, nasıl çalıştığı, kimlere/hangi planlara açık olduğu, sınırlamalar, fiyat, alıntı. Her madde tek başına anlaşılır, tek cümle. Kaynakta olmayan hiçbir bilgi yazılmaz; kaynak bir bilgiyi vermiyorsa o madde yazılmaz.
+- **`w` (neden önemli, 1 cümle):** hilal'in (İstanbul'da yaşayan UI/UX tasarımcı) işine, araçlarına veya kararlarına somut etkisi. Mümkünse yapılacak bir şey söylesin ("14 Aralık'tan önce projelerini taşı").
+- **`u`:** Mümkünse haberin kendi sayfası (genel değişiklik günlüğü yerine ilgili başlığa/yazıya giden link).
+- İstanbul öğelerinde **`d` (1-2 cümle):** etkinlik ne (sanatçı/yönetmen, tür, içerik), bilet/fiyat veya ücretsiz olduğu, son gün gibi pratik bilgi. Yalnızca kaynakta yazanlar.
+
+Örnek (Canva Cora, 9to5Mac, 8 Aralık 2026):
+
+```json
+{
+  "t": "Canva, tek AI ajanı Cora ile yapay zekâ stratejisini yeniledi",
+  "s": "Canva 8 Aralık'ta Cora'yı tanıttı: Nisan'da duyurulan ama kalite ve maliyet sorunları yüzünden durdurulan Canva AI 2.0'ın yerine gelen, sekiz ayda yeniden kurulmuş tek bir tasarım ajanı. Önceki düzineden fazla ayrı ajanı birleştiriyor; sunum, doküman, web sitesi, video ve e-posta gibi tamamen düzenlenebilir tasarımları tek sohbetten üretiyor ve ücretsiz plan dahil dünya genelinde kademeli olarak açılıyor.",
+  "k": [
+    "Çalıştırma maliyeti Nisan'daki Canva AI'a göre %90'dan fazla düşük; Standard, Premium ve Ultra olmak üzere üç zekâ seviyesi seçilebiliyor.",
+    "Slack, Salesforce, Gmail ve Notion'a bağlanıyor; mevcut Canva tasarımlarını, marka varlıklarını ve marka kurallarını hatırlayıp yeniden kullanıyor.",
+    "Kendi bulut ortamında web'de araştırıp kod yazıp çalıştırabiliyor; laptop kapansa da işe devam ediyor.",
+    "Prompt yazarken insan yapımı şablonlar canlı beliriyor ve seçilen şablonun yaratıcısına ödeme yapılıyor; Kasım'da eklenen AI veri kullanımı kapatma ayarları korunuyor."
+  ],
+  "w": "Her öğe (metin, görsel, yerleşim) düzenlenebilir kaldığı için Cora'yı taslağı devralıp senin incelttiğin bir iş ortağı olarak deneyebilirsin; Figma ve Claude Design ile karşılaştırmak için iyi bir an."
+}
+```
+
+`scripts/build.js` bu kuralı denetler: `s` 160 karakterden kısaysa, `k` 3-5 madde değilse veya İstanbul öğesinde `d` yoksa derleme hata verir.
+
+Günlük derlemede (`data/YYYY-MM-DD.json`) alan adları kısadır: `summary` → `s`, `key_facts` → `k`, `why_it_matters` → `w`, `url` → `u`; İstanbul'da açıklama → `d`.

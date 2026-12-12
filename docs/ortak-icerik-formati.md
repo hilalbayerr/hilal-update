@@ -67,6 +67,20 @@ Her AI ve tasarım öğesi için kaynağı **WebFetch ile aç ve oku**, sonra:
 }
 ```
 
+## Genel kültür bölümleri (mz, sn, gb, nf)
+
+Günlük veride dört evergreen bölüm daha var. Haber değil, kalıcı bilgi; ama yine kaynaklı ve somut.
+
+| alan | bölüm | adet | alanlar |
+|---|---|---|---|
+| `mz` | Müzik genel kültür | 5 | `id, konu, t, s, u, src` |
+| `sn` | Sinema & dizi | 5 | `id, konu, t, s, u, src` |
+| `gb` | Garip bilgiler (tahmin sorusu) | 5 | `id, q, c (şıklar, isteğe bağlı), a, s, u, src` |
+| `nf` | NBA oyuncu/takım bilgisi | 3 | `id, tip (Takım/Oyuncu), konu, t, s, u, src`; ilki Rockets |
+
+- `id` kalıcı slug; geçmiş `data/bilgi-gecmisi.json`'da tutulur ve aynı `id` ya da başlık bir daha kullanılamaz.
+- `s` en az 120 karakter: kaynaktaki isim, yıl, sayı. Sitede `#kultur`, `#garip` sayfaları ve NBA altında görünür; mailde müzik ve sinema tam metin, garip bilgilerde yalnız sorular ("Cevapları sitede gör").
+
 `scripts/build.js` bu kuralı denetler: `s` 160 karakterden kısaysa, `k` 3-5 madde değilse veya İstanbul öğesinde `d` yoksa derleme hata verir.
 
 Günlük derlemede (`data/YYYY-MM-DD.json`) alan adları kısadır: `summary` → `s`, `key_facts` → `k`, `why_it_matters` → `w`, `url` → `u`; İstanbul'da açıklama → `d`.

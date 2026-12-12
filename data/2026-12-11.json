@@ -1,0 +1,231 @@
+{
+ "edition": "2026-12-11",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude Duet araştırma önizlemesinden çıktı",
+   "s": "Bağlı araçlarını (e-posta, takvim gibi) kendiliğinden kontrol edip sen istemeden işleri üstlenen proaktif ajan Duet artık önizleme değil. 10 Aralık itibarıyla Pro, Max, Ultra ve Team planlarında kullanılabiliyor.",
+   "w": "Proaktif bir asistanın ne zaman araya girip ne zaman sessiz kalacağı, tasarımcı olarak hem deneyimleyip hem inceleyebileceğin yeni bir etkileşim modeli.",
+   "src": "Claude değişiklik günlüğü · 10 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic risk değerlendirmesini güncelledi: pretraining Ocak’a ertelendi",
+   "s": "Ağustos Risk Raporu’na iki güncelleme geldi: yanlış hizalanma kaynaklı felaket riski hâlâ “düşük” ama Ağustos’tan beri arttı; AI Ar-Ge’nin otomasyonu riski ise “düşük”ten “belirsiz”e çıktı. Anthropic bir sonraki öncü modelin ön eğitimini Ocak’a erteledi ve yeni modelleri yetenek araştırmasında kullanmadan önce 14 günlük bekleme süresi deniyor.",
+   "w": "Her gün kullandığın modellerin arkasındaki güvenlik kararlarının nasıl ve ne kadar açık verildiğini görmek için kısa ve net bir okuma.",
+   "src": "Anthropic · 10 Aralık",
+   "u": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "lab": "Claude",
+   "t": "Artifact davetleri mevcut Claude hesabıyla kabul edilebiliyor",
+   "s": "Bir artifact daveti Claude’da kullanmadığın bir e-posta adresine gelse bile, artık mevcut Claude hesabınla kabul edebiliyorsun. Değişiklik 10 Aralık’ta yayınlandı.",
+   "w": "Prototiplerini paylaştığın kişiler farklı bir e-postayla davet edildiğinde yeni hesap açmak zorunda kalmıyor.",
+   "src": "Claude değişiklik günlüğü · 10 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude Tag Slack’te genel kullanıma açıldı",
+   "s": "Team ve Enterprise planlarında Claude’u eklendiği bir Slack kanalında etiketleyip ona iş devredebiliyorsun. Beta’daki Workload Authorization Grant ile Claude Tag’deki her ajan, ortak API anahtarı yerine kısa ömürlü kendi kimlik bilgisini alıyor.",
+   "w": "Ekip içi geri bildirim ve küçük işleri kanalda doğrudan Claude’a bırakmanın yolu açıldı.",
+   "src": "Claude değişiklik günlüğü · 8 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "GitHub Copilot uygulamasında Word, Excel ve PowerPoint kanvası",
+   "s": "GitHub, 9 Aralık’ta Copilot uygulamasına Office dosyası desteğini genel önizleme olarak ekledi; dosyalar sohbetin yanında bir kanvasta açılıyor, OneDrive veya SharePoint’ten bağlanıp elle düzenlenebiliyor ve gerçek zamanlı ortak çalışılabiliyor. Bireysel planda varsayılan açık, Business ve Enterprise’da kapalı; Copilot’a dosyayı değiştirtmek için Microsoft 365 Copilot lisansı gerekiyor.",
+   "w": "Sohbet + yan kanvas deseni artık her araçta standartlaşıyor; kendi AI arayüzlerini tasarlarken iyi bir referans.",
+   "src": "UX News · 10 Aralık",
+   "u": "https://ux-news.com/github-copilot-office-file-canvases/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Meta’nın AI ajanı Muse artık Messenger ve Facebook’ta",
+   "s": "Meta’nın Muse ajanı, Instagram DM ve WhatsApp’tan sonra bağımsız Messenger uygulamasındaki ve Facebook’taki sohbetlere geldi. Meta’ya göre Muse’u 10 milyondan fazla kişi kullanıyor ve en popüler kullanım alışveriş; aynı gün Google da “minis” adlı AI asistanlarını duyurdu.",
+   "w": "AI asistanlarının ayrı uygulama yerine mesajlaşma akışının içine yerleşmesi, sohbet arayüzü tasarımını doğrudan etkiliyor.",
+   "src": "TechCrunch · 9 Aralık",
+   "u": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "ChatGPT’ye emlakçılar için Real Estate Agent eklentisi",
+   "s": "OpenAI 8 Aralık’ta ChatGPT for Real Estate’i tanıttı: eklenti ilan taslakları, alıcı siteleri, sanal mobilyalandırma ve işlem kontrol listelerini ChatGPT’ye taşıyor. Free’den Business’a kadar planlarda web ve masaüstünde Plugins’ten kuruluyor; Zillow ve Docusign gibi bağlı uygulamaların kendi bölge kısıtları var.",
+   "w": "Genel amaçlı AI’ın sektöre özel paketlere bölünmesi, dikey ürün tasarımında yeni bir şablon gösteriyor.",
+   "src": "UX News · 10 Aralık",
+   "u": "https://ux-news.com/chatgpt-real-estate-agent-plugin/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "AI harcamasında “Jevons paradoksu” yavaşlıyor olabilir",
+   "s": "Temmuz sonundan beri token tüketimi %89 arttı ama token başına ortalama fiyat %47 düştüğü için toplam harcama yatay kaldı. Bir şirketin AI harcaması ilk yılında ayda %23,6 büyürken 18. ayda ayda %6,8’e iniyor; Kasım’da toplam AI harcaması yalnızca %0,6 arttı, OpenAI’nin payı %6,2 düşerken Anthropic’inki %5,5 yükseldi.",
+   "w": "AI araçlarının ucuzlaması kullanım alışkanlıklarını değiştiriyor; ekibinde hangi aracın kalıcı olacağını öngörmene yardımcı veri.",
+   "src": "TechCrunch · 9 Aralık",
+   "u": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Tasarım haberi",
+   "t": "Firefox 162 sayfalar arası animasyonlu geçişleri destekliyor",
+   "s": "Mozilla’nın 8 Aralık tarihli sürüm notlarına göre Firefox 162 cross-document view transitions destekliyor: aynı kökenli ayrı sayfalar arasında gezinme, tek sayfa uygulamaya dönüşmeden animasyonlanabiliyor. Siteler CSS’te @view-transition { navigation: auto } ile bunu açıkça etkinleştirmeli.",
+   "w": "Prototipte tasarladığın sayfa geçişleri artık Chrome’un yanında Firefox’ta da yalnız CSS ile gerçek siteye taşınabiliyor.",
+   "src": "UX News · 8 Aralık",
+   "u": "https://ux-news.com/firefox-162-cross-document-view-transitions/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Windows Search’ün yeni tasarımı Aralık güncellemesinde",
+   "s": "Microsoft’un 8 Aralık güncellemesi KB5135566, Kasım önizlemesindeki yeni Windows Search’ü getiriyor: sonuçlar tek sütunda birleşiyor; parlaklık, Bluetooth, karanlık mod, ses ve pencere düzeni Ayarlar’a girmeden değiştirilebiliyor. Özellikler kademeli açılıyor ve yeni arama önce yalnızca İngilizce destekliyor.",
+   "w": "Arama kutusunu komut paleti gibi kullanan “sonuç + hızlı eylem” deseni için güncel bir örnek.",
+   "src": "UX News · 10 Aralık",
+   "u": "https://ux-news.com/windows-search-redesign-december-update/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Yeni Smashing kitabı: Maturing Design Systems",
+   "s": "Ben Callahan’ın 309 sayfalık kitabı tasarım sistemini bir organizasyon pratiği olarak ele alıyor ve dört aşamalı bir olgunluk modeli sunuyor: ilk sürümü kurmak, benimsemeyi büyütmek, “ergenlik yıllarını” atlatmak ve sağlıklı bir programa evrilmek. E-kitap şimdi çıktı (35 $, Smashing üyeliğine dahil), basılı + e-kitap 65 $ ve baskı Mart 2027’de gönderiliyor.",
+   "w": "Tasarım sistemini sadece bileşen kütüphanesi değil, ekip kültürü olarak büyütmek isteyen biri için yol haritası.",
+   "src": "Smashing Magazine · 9 Aralık",
+   "u": "https://www.smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "NN/g: Design Systems 101",
+   "s": "NN/g tasarım sistemini “tasarımı ölçekte yönetmek için yaşayan bir varlık ve standartlar bütünü” olarak tanımlıyor ve bileşen kütüphanesinden fazlası olduğunu vurguluyor. Temeller (stiller, design token’lar, kullanım kuralları) ile UI bileşen ve desenleri; tasarım dosyaları, kod kütüphaneleri ve dokümantasyon sitesiyle sunuluyor. Faydaları arasında hız, ortak dil, tutarlılık, kolay onboarding ve AI araçları için sabit bir referans sayılıyor.",
+   "w": "Ekibe veya müşteriye tasarım sistemini anlatırken kullanabileceğin net, alıntılanabilir bir çerçeve.",
+   "src": "Nielsen Norman Group · 4 Aralık",
+   "u": "https://www.nngroup.com/articles/design-systems-101/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "NN/g: UX Araştırma Kopya Kağıdı",
+   "s": "Kopya kağıdı, ürün geliştirmenin dört aşaması olan Keşfet, Araştır, Test Et ve Dinle için hangi UX araştırma yöntemlerinin uygun olduğunu tek sayfada eşleştiriyor. Hangi soruya hangi yöntemle cevap aranacağını hızlıca seçmek için hazırlanmış.",
+   "w": "Yeni bir projede “hangi araştırmayı yapsam” sorusuna dakikalar içinde yanıt veren, masaüstünde açık tutulacak bir referans.",
+   "src": "Nielsen Norman Group · 4 Aralık",
+   "u": "https://www.nngroup.com/articles/ux-research-cheat-sheet/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Tarayıcılar arası test kontrol listeni oluştur",
+   "s": "Naima Nasrullah, her sürümde bu kontrolleri yapan ekiplerin derslerinden yola çıkarak neyin test edileceğini ve bu kontrollerin nasıl otomatikleştirileceğini kapsayan pratik bir kontrol listesi sunuyor.",
+   "w": "Tasarımının Safari, Firefox ve Chrome’da aynı göründüğünü teslimden önce kontrol etmenin düzenli bir yolu.",
+   "src": "Smashing Magazine · 1 Aralık",
+   "u": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 6,
+   "t": "Miller Yasası",
+   "d": "Ortalama bir insan çalışma belleğinde yaklaşık 7 (±2) öğe tutabilir. Bu bir sınır kuralı değil, içeriği küçük ve anlamlı parçalara bölmenin neden işe yaradığının açıklaması; kapasite kişinin ön bilgisine ve durumuna göre değişir.",
+   "tr": "Uzun bir formu veya ayarlar listesini al; öğeleri 3–5’li anlamlı gruplara ayır ve her gruba kısa bir başlık ver.",
+   "u": "https://lawsofux.com/millers-law/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "LAC",
+  "an": "Clippers",
+  "hs": 127,
+  "as": 113,
+  "res": "Galibiyet",
+  "time": "Deplasman · bu sabah 06:30 TSİ",
+  "venue": "Intuit Dome, Inglewood",
+  "star": "Rockets deplasmanda Clippers’ı 127-113 yendi",
+  "rec": "Sezon: 19 G – 5 M",
+  "u": "https://www.nba.com/rockets/game/0022601226-rockets-vs-clippers-inglewood-ca-12-10-2026",
+  "games": [
+   [
+    "MIA",
+    "CLE",
+    139,
+    89,
+    "Heat 50 farkla"
+   ],
+   [
+    "NYK",
+    "CHA",
+    114,
+    103,
+    ""
+   ],
+   [
+    "DET",
+    "PHI",
+    110,
+    93,
+    "Deplasmanda"
+   ],
+   [
+    "CHI",
+    "ORL",
+    106,
+    101,
+    "Deplasmanda"
+   ],
+   [
+    "WAS",
+    "IND",
+    106,
+    105,
+    "Tek sayı farkla"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "21:00",
+   "t": "Cem Adrian",
+   "p": "Yahya Kemal Beyatlı Gösteri Merkezi",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Konser",
+   "time": "22:00",
+   "t": "Ferit Odman’la Caz Kulübü feat. Lahza",
+   "p": "Fiba Salon İKSV",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Konser",
+   "time": "21:30",
+   "t": "Bilal · Celebrating 25 Years of 1st Born Second",
+   "p": "Babylon",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Sergi",
+   "time": "10–22",
+   "t": "Frank Bowling: Yaratım ve Yıkım (Cuma geç saate kadar açık)",
+   "p": "Pera Müzesi",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "10–20",
+   "t": "Akıp Giden Şehir · 33 sanatçıyla suyun şekillendirdiği İstanbul",
+   "p": "İstanbul Modern",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "11–19",
+   "t": "Nil Yalter · ona bak, beni unutma",
+   "p": "Galerist, Beyoğlu",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "11–19",
+   "t": "BASE 2026 (13 Aralık’a kadar, 128 genç sanatçı)",
+   "p": "Akaretler Sıraevler",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  }
+ ]
+}

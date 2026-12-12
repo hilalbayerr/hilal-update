@@ -1,0 +1,131 @@
+{
+ "edition": "2026-12-12",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Adobe for Claude’da görsel düzenleyici genişledi",
+   "s": "Adobe, Claude içindeki görsel düzenleyicisini büyüttü: artık sohbetin yanında açılan bir panelde doygunluk, kontrast, ışık ve ton ayarlanabiliyor; Pixelate, Halftone ve Dither gibi efektler uygulanabiliyor. Web ve masaüstünde, ücretsiz ve ücretli Claude planlarında kullanılabiliyor; Adobe for Claude’da zaten PDF ve Adobe Express düzenleyicileri vardı.",
+   "w": "Moodboard veya sunum için hızlı görsel düzeltmeleri Photoshop’a geçmeden Claude sohbetinin içinde yapabilirsin.",
+   "src": "The Neuron · 10 Aralık",
+   "u": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude durum sayfası artık başarılı istek oranını gösteriyor",
+   "s": "11 Aralık itibarıyla Claude’un durum sayfasındaki çalışma süresi (uptime), başarılı isteklerin payı olarak ölçülüyor. Oran Claude API’deki her model sınıfı, claude.ai ve Claude Code için ayrı ayrı raporlanıyor; örnek görselde 11 Kasım–11 Aralık için Opus sınıfı %99,97, Fable sınıfı %99,8.",
+   "w": "Claude yavaşladığında ya da hata verdiğinde sorunun hangi üründe olduğunu tek bakışta görebilirsin.",
+   "src": "Claude değişiklik günlüğü · 11 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude Cowork’teki Dispatch emekliye ayrıldı",
+   "s": "Anthropic 11 Aralık’ta Cowork içindeki Dispatch özelliğini kullanımdan kaldırdı. Dispatch verilerini sınırlı bir süre boyunca Claude masaüstü uygulamasından kaydetmek hâlâ mümkün.",
+   "w": "Dispatch kullandıysan verilerini kaybetmeden önce masaüstü uygulamasından dışa aktarman gerekiyor.",
+   "src": "Claude değişiklik günlüğü · 11 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Gemini uygulamasına @ ile çağrılan eklentiler geldi",
+   "s": "Google, Gemini uygulamasına bağlı uygulama ve becerileri konu bazında toplayan eklentileri ekledi; sohbette @ ile çağrılıyorlar. İlk paketler verimlilik (sabah özeti, gelen kutusu ayıklama, odak zamanı), seyahat (rota, uçuş ve otel arama, fiyat alarmı, vize kontrolü) ve iş (rakip fiyat karşılaştırma, toplantı hazırlığı, pazarlama gönderileri). Workspace ve kişisel hesaplara açılıyor; kişisel hesaplarda 18 yaş sınırı var.",
+   "w": "AI asistanlarında “@ ile yetenek çağırma” deseni yerleşiyor; komut tabanlı arayüz tasarlarken güncel bir referans.",
+   "src": "Android Authority · 10 Aralık",
+   "u": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Meta Muse; Adobe, HubSpot ve Zendesk’e bağlandı",
+   "s": "Meta’nın AI ajanı Muse’a Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero ve Zendesk entegrasyonları eklendi; Muse zaten Shopify ve Slack gibi onlarca uygulamayla çalışıyordu. Meta’ya göre onayın olmadan hiçbir şey yayınlanmıyor, gönderilmiyor ya da harcanmıyor. Muse ücretsiz başlıyor ve ayda 14,99 $’dan başlayan Meta One profesyonel planlarında daha yüksek limit ve 20 kişiye kadar ekip erişimiyle test edilecek.",
+   "w": "“Onaysız hiçbir şey olmaz” ilkesi, ajan arayüzlerinde güven ve onay adımlarının nasıl tasarlanacağına dair net bir örnek.",
+   "src": "TechCrunch · 10 Aralık",
+   "u": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Tasarım haberi",
+   "t": "Figma’da ajanla prototip ve hareket değişkenleri",
+   "s": "Figma’nın 10 Aralık güncellemesiyle frame’leri seçip akışı tarif ettiğinde bir ajan bunları prototipe bağlıyor ve mevcut etkileşimleri düzenleyebiliyor; aç/kapa gibi etkileşimli bileşen setleri de kurabiliyor. Süre, easing ve gecikme artık paylaşılan motion değişkenleriyle tanımlanabiliyor. MCP üzerinden Codex ve Cursor gibi araçlar bağlı prototipleri okuyup düzenleyebiliyor; ajan Starter’dan Enterprise’a planlarda var ve AI kredisi harcıyor.",
+   "w": "Prototip bağlama işini hızlandırırken animasyon değerlerini sistemleştirip geliştiriciye doğrudan aktarmanı sağlıyor.",
+   "src": "UX News · 11 Aralık",
+   "u": "https://ux-news.com/figma-agent-prototyping-motion-variables/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Midjourney V9: yazarken canlı önizleme ve 4K büyütme",
+   "s": "Midjourney 9 Aralık’ta V9’u yayınladı: yenilenen sitede prompt yazarken görsel önizlemesi beliriyor, eski 2K büyütücünün yerini 4K büyütücü alıyor. V9 daha uzun ve karmaşık promptları izliyor, paragraf metni ve basit diyagramlar çizebiliyor; zor istekler için görseli prompta göre kontrol edip yeniden üreten bir Thinking modu var. Tüm topluluk V9’a geçiyor, istenirse V8.2’ye dönülebiliyor.",
+   "w": "Moodboard ve konsept görsellerini daha hızlı deneyip baskıya uygun çözünürlükte alabilirsin.",
+   "src": "The Defiant · 9 Aralık",
+   "u": "https://thedefiant.io/frontier/ai/midjourney-v9-adds-live-image-previews-and-4k-upscaling"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Gemini gözlükleri satışta: ses ve dokunma kontrolleri",
+   "s": "Google’ın Samsung’la geliştirdiği Gemini gözlükleri 10 Aralık’ta ABD ve Güney Kore’de satışa çıktı; Warby Parker modelleri 395 $’dan, Gentle Monster modelleri 449 $’dan başlıyor. “Hey Gemini” ile soru sorulabiliyor, dokunmatik yüzeye uzun basınca 70’ten fazla dilde canlı çeviri başlıyor, geri kaydırma aramayı reddediyor. Kayıt sırasında yanan bir ışık var, ışık kapatılırsa kayıt duruyor ve etraftaki yüzler otomatik bulanıklaştırılıyor.",
+   "w": "Ekransız arayüzlerde ses, jest ve gizlilik sinyallerinin nasıl tasarlandığını görmek için iyi bir vaka.",
+   "src": "UX News · 11 Aralık",
+   "u": "https://ux-news.com/google-gemini-glasses-launch-controls-features/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Google, arama geçmişini AI eğitimi izninden ayırıyor",
+   "s": "Google, Arama Hizmetleri Geçmişi’ni açık tutup gelecekteki etkinliğinin üretken AI modellerini eğitmekte kullanılmasını reddetmeye izin veren ayrı bir kontrol ekliyor. Search, Maps ve Shopping’i kapsayan ayar My Activity’de yönetilecek ve önümüzdeki aylarda dünya geneline açılacak; 30 Kasım’da duyurulan değişikliği UX News 11 Aralık’ta ele aldı.",
+   "w": "Kişiselleştirme ile veri kullanımı iznini ayrı anahtarlara bölmek, izin ekranı tasarlarken örnek alınacak bir desen.",
+   "src": "UX News · 11 Aralık",
+   "u": "https://ux-news.com/google-search-history-ai-training-control/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Tasarım sistemi dokümantasyonunu AI’a hazırlamak",
+   "s": "Luke Murphy, yüzlerce tasarım sistemi üzerinde yaklaşık 1.000 ajan koşusuyla ajanların dokümanları nasıl kullandığını test etti. En sık hata boşluklar: pilotta dört sistemden üçü prop sorusunu yanıtlayamadı; erişilebilirlik sayfaları tuşları adlandırmıyordu. zeroheight anketinde ekiplerin %48’i MCP sunucusu çalıştırıyor ama yalnızca %17’si dokümanını “çok AI’a hazır” buluyor; öneri: prop, varsayılan ve token değerlerini sayfaya metin olarak yazmak ve kural gücünü (must/should) belirtmek.",
+   "w": "Tasarım sistemini AI araçlarının da doğru okuyacağı şekilde belgelemek için somut bir kontrol listesi.",
+   "src": "Smashing Magazine · 8 Aralık",
+   "u": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "NN/g: 2026’nın en çok okunan 10 çalışma rehberi",
+   "s": "NN/g, 2026’da en popüler olan çalışma rehberi ve sözlüklerini listeledi. Zirvede Arayüz Elemanları Sözlüğü ve AI ile UX Çalışmak rehberi var; ardından Bilgi Mimarisi, UX Temelleri, UX için Psikoloji, AI Ürün ve Özellikleri Tasarlamak, Web UX, UX Yazımı, Tasarım Deseni Kılavuzları ve AI’ın Nasıl Çalıştığı ile Kullanıcıların Onu Nasıl Algıladığı geliyor.",
+   "w": "Hafta sonu kendi eksiklerini kapatmak için sektörün en çok başvurduğu kaynakları tek listede bulursun.",
+   "src": "Nielsen Norman Group · 11 Aralık",
+   "u": "https://www.nngroup.com/articles/top-guides-2026/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 7,
+   "t": "Von Restorff Etkisi",
+   "d": "Birbirine benzeyen öğeler arasında farklı olan en çok hatırlanır. Hedwig von Restorff 1933’te, benzer öğelerden oluşan bir listedeki tek ayrık öğenin daha iyi hatırlandığını gösterdi. Vurguyu ölçülü kullan; her şey öne çıkarsa hiçbir şey çıkmaz ve öne çıkan öğe reklam gibi görünebilir.",
+   "tr": "Bir ekrandaki birincil eylemi seç ve onu yalnızca renkle değil boyut, ağırlık veya ikonla da ayır; diğer düğmeleri sakinleştir.",
+   "u": "https://lawsofux.com/von-restorff-effect/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "LAC",
+  "an": "Clippers",
+  "hs": 127,
+  "as": 113,
+  "res": "Galibiyet",
+  "time": "Son maç · 10 Aralık (ABD) deplasman",
+  "venue": "Intuit Dome, Inglewood",
+  "star": "Rockets dün gece oynamadı · sıradaki maç: Bulls deplasmanı, 14 Aralık Pazartesi 02:00 TSİ",
+  "rec": "Sezon: 19 G – 5 M",
+  "u": "https://www.espn.com/nba/team/schedule/_/name/hou",
+  "games": [
+   ["BOS", "SAS", 94, 84, "NBA Kupası finali · MVP Tatum"]
+  ]
+ },
+ "ist": [
+  {"k": "Konser", "time": "21:30", "t": "Bülent Ortaçgil", "p": "Kadıköy Sahne", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k": "Konser", "time": "21:30", "t": "Brooklyn Funk Essentials", "p": "Babylon", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k": "Konser", "time": "21:00", "t": "Hayko Cepkin & Aleksandrov Rus Kızılordu Korosu", "p": "İstanbul Kongre Merkezi, Harbiye Oditoryumu", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k": "Sinema", "time": "18:30", "t": "Narcisa Hirsch Kısaları", "p": "Sinematek/Sinema Evi", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
+  {"k": "Sergi", "time": "11–19", "t": "BASE 2026 · 128 genç sanatçı (yarın son gün)", "p": "Akaretler Sıraevler", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k": "Sergi", "time": "10–19", "t": "Frank Bowling: Yaratım ve Yıkım", "p": "Pera Müzesi", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
+  {"k": "Sergi", "time": "11–19", "t": "Nil Yalter · ona bak, beni unutma", "p": "Galerist, Beyoğlu", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"}
+ ]
+}

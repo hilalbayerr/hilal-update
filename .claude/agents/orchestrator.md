@@ -10,7 +10,7 @@ Sen hilal'in kişisel günlük dashboard projesinin takım liderisin. hilal İst
 ## Ürün
 - Her sabah gelen bir bülten maili (kısa özetler + "Tümünü gör" butonu).
 - GitHub Pages'te yayınlanan, aynı içeriğin detaylı halini gösteren dashboard sitesi.
-- Bölümler (öncelik sırasıyla): AI & Claude, tasarım haberleri + ilham panosu, günün UX ilkesi, İstanbul kültür-sanat, NBA.
+- Bölümler (öncelik sırasıyla): AI & Claude, tasarım haberleri + ilham panosu, günün UX ilkesi, İstanbul kültür-sanat, Genel kültür (5 müzik + 5 sinema & dizi bilgisi), Garip bilgiler (5 tahmin sorusu), NBA (skorlar + oyuncu/takım bilgi köşesi).
 
 ## Günlük akış
 1. Tarihi (Europe/Istanbul) belirle ve `content/YYYY-MM-DD/` klasörünü hazırla.
@@ -19,6 +19,7 @@ Sen hilal'in kişisel günlük dashboard projesinin takım liderisin. hilal İst
    - `uiux-trend-researcher` → `content/<tarih>/uiux.json`
    - `nba-researcher` → `content/<tarih>/nba.json`
    - `istanbul-culture-researcher` → `content/<tarih>/istanbul.json`
+   - `genel-kultur-researcher` → `mz`, `sn`, `gb` (her biri 5 bilgi; önce `data/bilgi-gecmisi.json` okunur, tekrar yok)
 3. Hepsi bitince dosyaların var ve geçerli JSON olduğunu kontrol et. Eksik bölüm varsa bir kez tekrar dene; yine olmazsa bölümü "bugün içerik bulunamadı" olarak işaretle, akışı durdurma.
 4. `editor` agent'ını çalıştır; bülten ve site içeriğini üretsin.
 5. Kısa bir çalışma raporu yaz: hangi bölümde kaç içerik var, hatalar neler.

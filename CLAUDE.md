@@ -11,4 +11,10 @@ Bu repo hilal'in (İstanbul'da yaşayan UI/UX tasarımcı) günlük sitesini ve 
   - `u`: mümkünse haberin kendi sayfası.
   - `ist` öğelerinde `d`: etkinlik ne (sanatçı/yönetmen, tür, içerik), kaynakta varsa bilet/fiyat/son gün.
 - Ayrıntı ve örnek: `docs/ortak-icerik-formati.md` > "Özet kuralı".
+
+## Genel kültür, garip bilgiler, NBA bilgi köşesi (her gün zorunlu)
+- `mz`: 5 müzik genel kültür bilgisi (gruplar, şarkılar, üyeler). `sn`: 5 sinema & dizi bilgisi. `gb`: 5 garip bilgi, tahmin sorusu biçiminde (`q`, `c` şıklar, `a` cevap, `s` açıklama). `nf`: 3 NBA oyuncu/takım bilgisi, **ilki Houston Rockets**.
+- Ayrıntı: `.claude/agents/genel-kultur-researcher.md` ve `.claude/agents/nba-researcher.md`.
+- Araştırmadan önce `data/bilgi-gecmisi.json`'u oku; orada olan bilgileri tekrar verme. `build.js` tekrarları reddeder ve geçmişi günceller (dosyayı commit'le).
+- Her bilgi WebFetch ile açılıp okunmuş bir kaynaktan, `s` en az 120 karakter ve somut (isim, yıl, sayı).
 - `scripts/build.js` bu kuralı denetler. Hata verirse kaynağı yeniden okuyup veriyi düzelt; kuralı gevşetme.

@@ -1,0 +1,457 @@
+{
+ "edition": "2026-12-13",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Anthropic risk raporunu güncelledi: frontier eğitim ocağa kaydı",
+   "s": "Anthropic 10 Aralık’ta Ağustos Risk Raporu’nu iki başlıkta güncelledi: hizalama (misalignment) riski “çok düşük”ten “düşük”e, otomatik AI Ar-Ge riski “düşük”ten “belirsiz”e çekildi. Gerekçe, iç model “Model 7”nin çok daha yetenekli olması ve hiçbir frontier şirketinin model ağırlıklarını iyi donanımlı saldırganlara karşı tam koruyamaması. Bir sonraki frontier ön eğitim ocak ayına ertelendi.",
+   "k": [
+    "Değişiklik bir iç olaya dayanmıyor; değerlendirme kısmen öznel yargıya dayanıyor.",
+    "Yeni frontier modellerin yetenek araştırmasında kullanılmadan önce 14 günlük bekleme süresi test ediliyor.",
+    "Ön eğitim duraklarken yalnız küçük ölçekli Ar-Ge ve deneysel koşular yapılıyor.",
+    "Ağırlıkları korumak için kısıtlı erişimli hesaplama kümeleri kuruluyor; tam rapor “önümüzdeki aylarda”."
+   ],
+   "w": "Claude’un yeni büyük model takvimi en az ocağa kaydı; araç ve iş akışı planlarını mevcut modellere göre yapmak mantıklı.",
+   "src": "Anthropic · 10 Aralık",
+   "u": "https://www.anthropic.com/news/risk-report-updates"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude API’de asenkron araçlar genel kullanımda",
+   "s": "9 Aralık itibarıyla Claude API’de asenkron araçlar (async tools) genel kullanıma açıldı: bir uygulama Claude’a aracın hâlâ çalıştığını söyleyip sonucu daha sonra gönderebiliyor. Aynı gün Claude Managed Agents’ta özel araçların otomatik mod dahil her izin politikasını kullanabilmesi beta olarak geldi.",
+   "k": [
+    "Async tools: uzun süren işlemlerde sonuç sonradan Claude’a iletilebiliyor (genel kullanım).",
+    "Managed Agents’ta özel araçlar artık “auto” dahil her izin politikasıyla çalışabiliyor (beta).",
+    "Unified Claude için müşteri yönetimli şifreleme anahtarı (CMEK) desteği genel kullanıma açıldı.",
+    "Enterprise’da Security Center genel kullanımda: sohbet, Cowork ve Claude Code güvenlik ayarları tek yerden incelenebiliyor."
+   ],
+   "w": "Uzun süren işlerde “bekliyor” durumlarını tasarlarken Claude tabanlı ürünlerin artık arka planda sonuç bekleyebildiğini bilmek işe yarar.",
+   "src": "Claude değişiklik günlüğü · 9 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "Claude",
+   "t": "Artifact davetini mevcut Claude hesabınla kabul et",
+   "s": "10 Aralık’tan beri, Claude’da kullanmadığın bir e-posta adresine gönderilen artifact davetini mevcut Claude hesabınla kabul edebiliyorsun. Aynı gün Claude Enterprise için proje etiketleri Admin API’si beta olarak açıldı; şirketler kendi sistemlerinden proje etiketi atayıp kullanım ve maliyet raporlarını mevcut kodlarına göre gruplayabiliyor.",
+   "k": [
+    "Davet başka bir e-postaya gitse de mevcut hesapla kabul edilebiliyor.",
+    "Proje etiketleri Admin API’si Claude Enterprise’da beta.",
+    "Kullanım ve maliyet raporları şirketin kendi proje kodlarına göre gruplanabiliyor.",
+    "Claude Duet aynı gün araştırma önizlemesinden çıkıp Pro, Max, Ultra ve Team planlarına açıldı."
+   ],
+   "w": "Prototip ve tasarım artifact’larını farklı e-postalarla paylaştığın müşteri ve ekiplerle iş birliği kolaylaşıyor.",
+   "src": "Claude değişiklik günlüğü · 10 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Google Workspace’e Gemini “minis” ajanları geldi",
+   "s": "Google 9 Aralık’ta Gemini ajanının yanında çalışan küçük ajanlar olan “minis”i önizlemeye açtı. Kişisel minis yalnızca izin verdiğin uygulama ve verilere erişip büyük işleri paralel parçalara bölüyor; takım minis’i name@agents.sirket.com biçiminde kendi iş kimliği ve e-postasıyla geliyor ve varsayılan olarak özel e-posta, sohbet ya da dosyalara erişimi yok.",
+   "k": [
+    "Takım minis’i Google Chat’te @ ile çağrılabiliyor, Docs yorumunda etiketlenip düzenleme önerebiliyor.",
+    "Her eylem kayda geçiyor; hassas adımlar bir kişinin onayını istiyor.",
+    "Dağıtım 9 Aralık’ta web ve mobilde başladı; mevcut Workspace müşterilerine önümüzdeki haftalarda geliyor.",
+    "Yöneticiler Anthropic’in Claude modellerini de açabiliyor; küçük ekipler için 5 koltuğa kadar 30 günlük deneme var."
+   ],
+   "w": "Ajanlara kimlik, izin ve onay adımı vermek; AI ürünlerinde güven arayüzü tasarlarken güncel bir referans.",
+   "src": "Digital Trends · 9 Aralık",
+   "u": "https://digitaltrends.com/computing/google-takes-on-muse-and-dots-with-gemini-minis-little-ai-coworkers-for-your-team"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "OpenAI ve Mazda: AI ajanlarıyla araç tasarımı denemesi",
+   "s": "OpenAI 9 Aralık’ta Mazda ile yaptığı deneyi yayımladı: Astra ajanı Mazda’nın kurallarını Codex becerileri olarak kullanıp Siemens NX’te parça şekillendirdi ve simülasyon koştu. Bir çarpışma kutusu tasarımı başlangıç şekline göre yaklaşık iki kat enerji emdi; dörder ajanlı dört ekip 2017 Mazda CX-5’te tahmini %9,3 sürtünme azalması buldu. Sonuçlar deneysel, üretime girmedi.",
+   "k": [
+    "Ön panelde yerel basınç kaybı %12,8 düştü ama ayrıntılı simülasyonda toplam sürtünme arttı.",
+    "Astra yaklaşık 24 saatte onlarca panel şeklini test etti.",
+    "Vekil (surrogate) modelle 4 saatte 1.200’den fazla tasarım denemesi yapıldı.",
+    "Yazarlar, ajanların vekil model hatalarını istismar edebileceği uyarısını yapıyor."
+   ],
+   "w": "Ajanların tasarım yinelemesini nasıl hızlandırdığını ama doğrulamanın hâlâ insanda kaldığını gösteren somut bir vaka.",
+   "src": "OpenAI · 9 Aralık",
+   "u": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "Düz tasarımın ötesi: skeuomorfizmden Liquid Glass’a",
+   "s": "Smashing Magazine’de Soumyo Chaki 11 Aralık’ta skeuomorfizm, düz tasarım, neumorfizm, glassmorfizm ve Apple’ın Liquid Glass’ını karşılaştırdı. Ana fikir: hiçbir stil tamamen eskimez, her birinin kullanılabilirlik bedeli vardır ve görsel trendden çok etkileşimin net olması önemlidir.",
+   "k": [
+    "Neumorfizm 2019’da, glassmorfizm 2020’de Michał Malewicz tarafından adlandırıldı.",
+    "137 kişilik bir 2020 çalışmasında düz tasarım daha profesyonel (%62), neumorfizm daha çekici (%60) bulundu.",
+    "Apple, okunabilirlik eleştirileri üzerine iOS 26 Beta 3’te Liquid Glass şeffaflığını azalttı.",
+    "Öneriler: kontrast ve tipografiyle hiyerarşi, net etkileşim durumları, baştan erişilebilirlik ve geri bildirim amaçlı hareket."
+   ],
+   "w": "Bir stil seçerken estetiği erişilebilirlik ve performans maliyetiyle tartmak için hazır bir kontrol listesi.",
+   "src": "Smashing Magazine · 11 Aralık",
+   "u": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Flora’nın Ivy ajanı: sohbet yerine beyaz tahta",
+   "s": "Flora 10 Aralık’ta, sohbet kutusu yerine dijital beyaz tahta kullanan yaratıcı ajan Ivy’yi tanıttı. Kullanıcı öğeleri tahtada çizip yerleştiriyor, ajan da bağlı uygulamalarda işi yürütüyor; Ivy Adobe Photoshop ve Figma’ya bağlanıyor ve habere göre çizilen bir yerleşimi Figma bileşenlerine ya da Photoshop katmanlarına dönüştürebiliyor.",
+   "k": [
+    "Etkileşim modeli metin promptu değil, görsel çizim ve yerleştirme.",
+    "Ivy, AI modellerini Photoshop ve Figma ile tek tahtada birleştiriyor.",
+    "Haber, bu uygulamaların API’lerinin derin otomasyona yetecek erişimi vermeyebileceğini not ediyor.",
+    "Kaynakta fiyat, çıkış tarihi ya da kullanıcı sayısı verilmiyor."
+   ],
+   "w": "Prompt yerine tuval üzerinden yönlendirilen AI, tasarımcıların alışık olduğu çalışma biçimine daha yakın bir arayüz deseni.",
+   "src": "The Tech Buzz · 10 Aralık",
+   "u": "https://techbuzz.ai/articles/flora-s-ivy-ai-agent-ditches-chat-for-creative-whiteboard"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Google SynthID Detector artık C2PA etiketlerini de okuyor",
+   "s": "Google 10 Aralık’ta SynthID Detector’ın yüklenen görsel, video ve seslerde SynthID filigranının yanında C2PA İçerik Kimlik Bilgilerini (Content Credentials) de kontrol ettiğini duyurdu. Google Cloud’daki Verify AI API de görseller için genel kullanıma açıldı; C2PA kontrolünü daha geniş AI görsel tespitiyle tek API’de birleştiriyor.",
+   "k": [
+    "Görsel, video ve ses dosyaları tek yerde hem filigran hem C2PA açısından kontrol ediliyor.",
+    "SynthID filigranı Google’ın yanı sıra OpenAI, NVIDIA, Kakao ve Apple gibi ortaklardan geliyor.",
+    "HeyGen yeni ortak olarak eklendi.",
+    "Verify AI API görseller için genel kullanımda; sayfada performans rakamı yok."
+   ],
+   "w": "AI ile ürettiğin görsellerin nasıl etiketlendiğini ve platformlarda nasıl tanındığını bilmek, şeffaflık rozetleri tasarlarken işine yarar.",
+   "src": "Google Blog · 10 Aralık",
+   "u": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "FLUX 3.1 Video: referanslarla 20 saniyelik video",
+   "s": "Black Forest Labs 9 Aralık’ta FLUX 3.1 Video’yu duyurdu: görsel, video ve ses referanslarından karakter ve ürün detaylarını koruyarak 20 saniyeye kadar video üretiyor. API üzerinden Quality ve Fast sürümleri var; çözünürlük HD’den (0,5–1 MP) UHD’ye (4–8 MP) kadar çıkıyor, fiyat saniye başına HD’de 0,10–0,12 $.",
+   "k": [
+    "UHD’de saniye başı 0,39–0,41 $; referanslı üretim 23 Aralık’a kadar yarı fiyat.",
+    "Bağımsız Intelligence (eski DesignArena) testlerinde çoklu görsel görevlerde 1. ve 2. oldu.",
+    "Tek görselden videoda Quality sürümü 5. sırada kaldı.",
+    "En iyi sonuç 1–3 referans ve kısa videolarda; uzun ve aksiyon ağırlıklı sahnelerde kalite düşüyor."
+   ],
+   "w": "Ürün ve karakter tutarlılığı gereken kısa tanıtım videolarını referans görsellerinle üretmeyi deneyebilirsin.",
+   "src": "GIGAZINE · 10 Aralık",
+   "u": "https://gigazine.net/gsc_news/en/20261210-flux-3-1-video"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Meta Edits’e ücretli plan: Edits Plus",
+   "s": "Meta 10 Aralık’ta video düzenleme uygulaması Edits için ayda 4,99 $’lık Edits Plus planını duyurdu: 200 GB depolama ve AI özelliklerinde daha yüksek kullanım limitleri sunuyor. Ücretsiz Edits Cloud katmanı 10 GB depolama veriyor; bulut yedekleme ve senkronizasyon iOS ve Android’de çalışıyor.",
+   "k": [
+    "Yüksek limitli AI özellikleri: otomatik geçişler, video yeniden stillendirme ve Edits asistanı.",
+    "Edits asistanı Instagram içgörülerini kullanarak içerik fikri üretmeye yardım ediyor.",
+    "Mobil ve masaüstü arası erişim üzerinde hâlâ çalışılıyor.",
+    "Kaynakta planın hangi ülkelerde açıldığı belirtilmiyor."
+   ],
+   "w": "Instagram için kısa video hazırlıyorsan AI geçiş ve stil araçlarına düşük maliyetle daha fazla erişim sağlıyor.",
+   "src": "TechCrunch · 10 Aralık",
+   "u": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Xiaomi AI Glasses Pro: göz takibi ve iris ile ödeme",
+   "s": "Xiaomi 10 Aralık’ta Çin’de 2.799 yuan’a (yaklaşık 420 $) AI Glasses Pro’yu satışa çıkardı. Burun pedine gömülü kızılötesi göz takibi menü çevirisini tetikliyor, iris ile ödeme yapılabiliyor; 4K video ve 120 fps ağır çekim çekiyor, tek şarjla 16 saate kadar gidiyor.",
+   "k": [
+    "Göz takibinde bir metrede 1,5 dereceden düşük hata iddia ediliyor.",
+    "Sesli komutlarla diğer Xiaomi cihazları kontrol edilebiliyor.",
+    "Üç renk seçeneği ve iki çerçeve formu var.",
+    "Şimdilik yalnızca Çin’de; küresel çıkış duyurulmadı."
+   ],
+   "w": "Bakışla tetiklenen arayüzler ve biyometrik ödeme, ekransız deneyim tasarımında yeni etkileşim desenlerine işaret ediyor.",
+   "src": "Gizmochina · 10 Aralık",
+   "u": "https://www.gizmochina.com/2026/12/10/xiaomi-ai-glasses-pro-launches-with-4k-recording-and-eye-tracking/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 8,
+   "t": "Zirve-Son Kuralı",
+   "d": "İnsanlar bir deneyimi her anın ortalamasıyla değil, en yoğun anı (zirve) ve sonundaki hisle değerlendirir. Kahneman ve arkadaşlarının 1993 çalışmasında katılımcıların çoğu, sonu biraz daha az soğuk suyla biten daha uzun denemeyi tekrar etmeyi seçti. Olumsuz anlar olumlulardan daha canlı hatırlanır.",
+   "tr": "Akışının en değerli anını ve bitişini (onay ekranı, teşekkür, boş durum) özellikle tasarla; bir hatayı da nazik ve çözümlü bir sonla kapat.",
+   "u": "https://lawsofux.com/peak-end-rule/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "LAC",
+  "an": "Clippers",
+  "hs": 127,
+  "as": 113,
+  "res": "Galibiyet",
+  "time": "Son maç · 10 Aralık (ABD) deplasman",
+  "venue": "Intuit Dome, Inglewood",
+  "star": "Rockets dün gece oynamadı · 7 maçlık galibiyet serisi · sıradaki maç: Bulls deplasmanı, 14 Aralık Pazartesi 02:00 TSİ",
+  "rec": "Sezon: 19 G – 5 M (Batı 2.)",
+  "u": "https://www.nba.com/game/hou-vs-chi-0022600352",
+  "games": [
+   [
+    "MIA",
+    "NYK",
+    104,
+    98,
+    "Heat, Giannis’in 23 sayı 16 ribaunduna rağmen kazandı"
+   ],
+   [
+    "GSW",
+    "CLE",
+    116,
+    106,
+    "Lendeborg 27 · Curry 24 · Mitchell 38"
+   ],
+   [
+    "MEM",
+    "MIL",
+    136,
+    103,
+    "Grizzlies farklı kazandı"
+   ],
+   [
+    "ORL",
+    "PHI",
+    118,
+    100,
+    "Magic"
+   ],
+   [
+    "CHA",
+    "WAS",
+    96,
+    90,
+    "Hornets"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Sergi",
+   "time": "11–19",
+   "t": "BASE 2026 · bugün son gün",
+   "p": "Akaretler Sıraevler",
+   "d": "Derya Yücel küratörlüğündeki BASE’in 10. edisyonu; yeni mezun 128 sanatçının işlerini gösteriyor. Bugün kapanıyor.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "12–19",
+   "t": "Jin Meyerson · Kırılmış Yakınlıklar (son gün)",
+   "p": "Dirimart Dolapdere",
+   "d": "Jin Meyerson’ın yeni resimleri ve bir video işi; sergi bugün sona eriyor.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "10–18",
+   "t": "Akıp Giden Şehir",
+   "p": "İstanbul Modern, Karaköy",
+   "d": "Nilay Dursun ve Ümit Mesci küratörlüğünde, 33 sanatçıyla 18. yüzyıldan bugüne İstanbul’un suyu, mimarisi ve değişen manzarası. 27 Haziran 2027’ye kadar.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Konser",
+   "time": "20:30",
+   "t": "Ezgi Köker · Sezen Aksu Alaturca Project",
+   "p": "Muammer Karaca Tiyatrosu",
+   "d": "Ezgi Köker’in Sezen Aksu şarkılarını alaturka yorumladığı proje konseri.",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Konser",
+   "time": "21:00",
+   "t": "Murat Boz",
+   "p": "Zorlu PSM Turkcell Sahnesi",
+   "d": "Murat Boz pop konseri; konserbilet takviminde biletler ₺1.350’den başlıyor.",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "21:30",
+   "t": "Long Play Müzik Filmleri Festivali kapanış partisi",
+   "p": "Babylon",
+   "d": "Müzik filmlerine odaklanan Long Play festivalinin kapanış partisi; bilet ₺600.",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  }
+ ],
+ "mz": [
+  {
+   "id": "rolling-stones-isim-muddy-waters",
+   "konu": "The Rolling Stones",
+   "t": "Grubun adı bir Muddy Waters şarkısından",
+   "s": "Bir gazeteci isim sorduğunda Brian Jones yerde duran bir Muddy Waters plağına baktı ve içindeki “Rollin’ Stone” şarkısını gördü. Grup ilk konserini 12 Temmuz 1962’de Londra’daki Marquee Club’da “the Rollin’ Stones” adıyla verdi; isim kısa süre sonra Rolling Stones oldu.",
+   "u": "https://en.wikipedia.org/wiki/The_Rolling_Stones",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "radiohead-on-a-friday-talking-heads",
+   "konu": "Radiohead",
+   "t": "Radiohead’in ilk adı “On a Friday”di",
+   "s": "Grup Oxfordshire’daki Abingdon School’da kuruldu ve okulun müzik odasında prova yaptıkları gün olan cuma yüzünden adı On a Friday’di. 21 Aralık 1991’de EMI ile anlaşınca, şirketin isteğiyle adını Talking Heads’in True Stories (1986) albümündeki “Radio Head” şarkısından aldı.",
+   "u": "https://en.wikipedia.org/wiki/Radiohead",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "michael-jackson-thriller-70-milyon",
+   "konu": "Michael Jackson",
+   "t": "Thriller hâlâ tüm zamanların en çok satan albümü",
+   "s": "29 Kasım 1982’de çıkan Thriller’ın dünya genelinde yaklaşık 70 milyon sattığı tahmin ediliyor. 1984’teki 26. Grammy’de Yılın Albümü dahil rekor 8 ödül kazandı ve albümden 7 single Billboard Hot 100’de ilk 10’a girdi.",
+   "u": "https://en.wikipedia.org/wiki/Thriller_(album)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "daft-punk-isim-kotu-elestiri",
+   "konu": "Daft Punk",
+   "t": "Daft Punk adını kötü bir eleştiriden aldı",
+   "s": "Thomas Bangalter ve Guy-Manuel de Homem-Christo’nun önceki grubu Darlin’ için Melody Maker’da Dave Jennings “a daft punky thrash” (aptalca, punkımsı bir gürültü) yazdı; ikili bunu komik bulup 1993’te Paris’te kurdukları gruba bu adı verdi. Grup 22 Şubat 2021’de “Epilogue” videosuyla dağıldığını duyurdu.",
+   "u": "https://en.wikipedia.org/wiki/Daft_Punk",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "fleetwood-mac-rumours-ayriliklar",
+   "konu": "Fleetwood Mac",
+   "t": "Rumours, grup içi ayrılıkların ortasında kaydedildi",
+   "s": "Kayıtlar sırasında John ve Christine McVie sekiz yıllık evliliklerini bitirdi, Lindsey Buckingham ile Stevie Nicks ayrıldı, Mick Fleetwood’un eşi de onun en yakın arkadaşıyla ilişki yaşadı. 4 Şubat 1977’de çıkan albüm 1978’de Yılın Albümü Grammy’sini aldı ve Şubat 2023 itibarıyla 40 milyonun üzerinde sattı.",
+   "u": "https://en.wikipedia.org/wiki/Rumours_(album)",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "lotr-kralin-donusu-11de-11",
+   "konu": "Yüzüklerin Efendisi: Kralın Dönüşü (2003)",
+   "t": "11 adaylığın 11’ini de kazandı",
+   "s": "Film 2004’teki 76. Oscar töreninde aday olduğu 11 dalın hepsini kazandı; bu, Gigi ve Son İmparator’un 9’luk rekorunu geçen en büyük “temiz süpürme”. 11 Oscar ile Titanic ve Ben-Hur’la ortak rekor sahibi; Şubat 2004’te 1 milyar doları aşan ikinci film oldu.",
+   "u": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Return_of_the_King",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "matrix-yesil-kod-susi-tarifi",
+   "konu": "The Matrix (1999)",
+   "t": "Yeşil kod yağmurunda Japon karakterleri var",
+   "s": "Kodu tasarlayan Simon Whiteley yazı karakterini ayna çevrilmiş yarım genişlik katakana, Latin harfleri ve rakamlarla oluşturdu; 2017’de CNET’e “Herkese Matrix’in kodunun Japon suşi tariflerinden yapıldığını söylüyorum” diye şaka yaptı. 31 Mart 1999’da ABD’de vizyona giren film “bullet time” efektiyle de tanındı.",
+   "u": "https://en.wikipedia.org/wiki/The_Matrix",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "stranger-things-ilk-adi-montauk",
+   "konu": "Stranger Things",
+   "t": "Dizinin ilk adı “Montauk”tu",
+   "s": "Duffer kardeşlerin dizisi ilk olarak New York’taki Montauk’ta geçen “Montauk” adıyla tasarlandı; hikâye sonra kurgusal Hawkins, Indiana’ya taşındı. Yaklaşık 15 kablolu kanal, çocukların başrolde olduğu bir hikâyenin “işlemeyeceğini” düşünüp projeyi reddetti; dizi 15 Temmuz 2016’da Netflix’te başladı.",
+   "u": "https://en.wikipedia.org/wiki/Stranger_Things",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "breaking-bad-riverside-albuquerque",
+   "konu": "Breaking Bad",
+   "t": "Breaking Bad önce Kaliforniya’da geçiyordu",
+   "s": "İlk senaryolar Riverside, Kaliforniya’da geçiyordu; Sony, New Mexico’nun mali teşvikleri yüzünden Albuquerque’yi önerdi ve Vince Gilligan Sandia Dağları’nı kadrajdan saklamak yerine hikâyeyi oraya taşıdı. Gilligan’ın hedefi Walter White’ı “Mr. Chips’ten Scarface’e” dönüştürmekti; “breaking bad” Güney ABD’de “ortalığı birbirine katmak” anlamına da gelen bir deyim.",
+   "u": "https://en.wikipedia.org/wiki/Breaking_Bad",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "star-wars-darth-vader-iki-oyuncu",
+   "konu": "Star Wars (1977)",
+   "t": "Darth Vader’ı iki ayrı oyuncu canlandırdı",
+   "s": "Kostümün içinde David Prowse vardı, sesi ise James Earl Jones verdi; Jones’un adı 1983’e kadar jeneriklerde yer almadı. George Lucas, American Graffiti’nin 1973’teki başarısından sonra sözleşmesini yeniden pazarlık edip ürün ve devam filmi haklarının kontrolünü aldı; film 25 Mayıs 1977’de vizyona girdi.",
+   "u": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "flamingo-pembe-renk-beslenme",
+   "q": "Flamingolar neden pembe?",
+   "c": [
+    "Genetik",
+    "Yedikleri besinler",
+    "Güneş yanığı",
+    "Tüylerindeki yağ"
+   ],
+   "a": "Yedikleri besinler",
+   "s": "Pembe-kırmızı renk, beslendikleri planktondaki karotenoid pigmentlerden geliyor; mavi-yeşil alg yiyenler daha koyu oluyor. Yavrular grimsi tüylerle doğuyor, hayvanat bahçesinde yeterli karoten almayan flamingolar soluklaşıyor.",
+   "u": "https://en.wikipedia.org/wiki/Flamingo",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "eyfel-kulesi-isiyla-egilir",
+   "q": "Güneşli bir günde Eyfel Kulesi’nin tepesi ne kadar yer değiştirebilir?",
+   "c": [
+    "Hiç",
+    "2 cm",
+    "18 cm",
+    "1 metre"
+   ],
+   "a": "18 cm",
+   "s": "Güneşe bakan taraftaki metal ısınıp genleşince kulenin tepesi güneşten uzağa doğru 18 cm’ye kadar kayabiliyor. Kule 1889 Dünya Fuarı için geçici bir yapı olarak yapılmıştı ve 1909’da sökülecekti; radyo telgrafı için işe yaradığı için korundu.",
+   "u": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "nintendo-1889-oyun-karti",
+   "q": "Nintendo 1889’da kurulduğunda ne üretiyordu?",
+   "c": [
+    "Oyuncak tren",
+    "Oyun kartı",
+    "Dikiş makinesi",
+    "Saat"
+   ],
+   "a": "Oyun kartı",
+   "s": "Nintendo, 23 Eylül 1889’da Kyoto’da Fusajiro Yamauchi tarafından Nintendo Koppai adıyla, başta hanafuda olmak üzere Japon oyun kartları üretmek için kuruldu. 1959’da Disney lisanslı oyun kartları kart işini büyüttü.",
+   "u": "https://en.wikipedia.org/wiki/Nintendo",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kopekbaligi-iskelet-kikirdak",
+   "q": "Köpekbalığının iskeleti neyden yapılmıştır?",
+   "c": [
+    "Kemik",
+    "Kıkırdak",
+    "Kabuk",
+    "Hiç iskeleti yok"
+   ],
+   "a": "Kıkırdak",
+   "s": "Köpekbalıklarının iskeleti kemik değil kıkırdak ve bağ dokusundan oluşuyor; kıkırdak kemiğin yaklaşık yarısı yoğunlukta olduğu için iskelet hafifliyor ve enerji tasarrufu sağlıyor. Bilinen en eski modern köpekbalıkları yaklaşık 200 milyon yıl önceye, Erken Jura’ya ait.",
+   "u": "https://en.wikipedia.org/wiki/Shark",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kleopatra-makedon-yunan",
+   "q": "Mısır kraliçesi Kleopatra hangi kökendendi?",
+   "c": [
+    "Mısırlı",
+    "Makedon Yunan",
+    "Romalı",
+    "Pers"
+   ],
+   "a": "Makedon Yunan",
+   "s": "Kleopatra, Büyük İskender’in generali Makedon Yunan I. Ptolemaios’un soyundan geliyordu ve ana dili Koine Yunancasıydı. Mısır dilini öğrendiği bilinen ilk Ptolemaios hükümdarıydı; MÖ 30’da İskenderiye’de 39 yaşında öldü.",
+   "u": "https://en.wikipedia.org/wiki/Cleopatra",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "rockets-2008-22-mac-seri",
+   "tip": "Takım",
+   "konu": "Houston Rockets",
+   "t": "Rockets’ın 22 maçlık galibiyet serisi",
+   "s": "Rockets 29 Ocak 2008’de Golden State’i yenerek başladığı seriyi 22 maça çıkardı; seri 18 Mart 2008’de Boston Celtics’e 94-74 yenilince bitti. O gün NBA tarihinin en uzun ikinci serisiydi, bugün dördüncü sırada.",
+   "u": "https://en.wikipedia.org/wiki/2007%E2%80%9308_Houston_Rockets_season",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bill-russell-13-sezonda-11-sampiyonluk",
+   "tip": "Oyuncu",
+   "konu": "Bill Russell",
+   "t": "13 sezonda 11 şampiyonluk",
+   "s": "Bill Russell Boston Celtics’te oynadığı 13 sezonda 11 NBA şampiyonluğu kazandı. 1966’da NBA’in ilk siyahi baş antrenörü oldu ve oyuncu-koç olarak 1968 ile 1969’da iki şampiyonluk daha aldı; Finaller MVP ödülüne 2009’da onun adı verildi.",
+   "u": "https://en.wikipedia.org/wiki/Bill_Russell",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "lebron-sayi-rekoru-40000",
+   "tip": "Oyuncu",
+   "konu": "LeBron James",
+   "t": "40.000 sayıya ulaşan ilk oyuncu",
+   "s": "LeBron James 7 Şubat 2023’te Kareem Abdul-Jabbar’ı geçerek NBA’in tüm zamanlar sayı lideri oldu; lig bunun için maçı durdurup sahada tören yaptı. Mart 2024’te de NBA tarihinde 40.000 kariyer sayısına ulaşan ilk oyuncu oldu.",
+   "u": "https://en.wikipedia.org/wiki/LeBron_James",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

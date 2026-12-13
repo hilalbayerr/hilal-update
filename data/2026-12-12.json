@@ -116,16 +116,243 @@
   "rec": "Sezon: 19 G – 5 M",
   "u": "https://www.espn.com/nba/team/schedule/_/name/hou",
   "games": [
-   ["BOS", "SAS", 94, 84, "NBA Kupası finali · MVP Tatum"]
+   [
+    "BOS",
+    "SAS",
+    94,
+    84,
+    "NBA Kupası finali · MVP Tatum"
+   ]
   ]
  },
  "ist": [
-  {"k": "Konser", "time": "21:30", "t": "Bülent Ortaçgil", "p": "Kadıköy Sahne", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
-  {"k": "Konser", "time": "21:30", "t": "Brooklyn Funk Essentials", "p": "Babylon", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
-  {"k": "Konser", "time": "21:00", "t": "Hayko Cepkin & Aleksandrov Rus Kızılordu Korosu", "p": "İstanbul Kongre Merkezi, Harbiye Oditoryumu", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
-  {"k": "Sinema", "time": "18:30", "t": "Narcisa Hirsch Kısaları", "p": "Sinematek/Sinema Evi", "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"},
-  {"k": "Sergi", "time": "11–19", "t": "BASE 2026 · 128 genç sanatçı (yarın son gün)", "p": "Akaretler Sıraevler", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
-  {"k": "Sergi", "time": "10–19", "t": "Frank Bowling: Yaratım ve Yıkım", "p": "Pera Müzesi", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"},
-  {"k": "Sergi", "time": "11–19", "t": "Nil Yalter · ona bak, beni unutma", "p": "Galerist, Beyoğlu", "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"}
+  {
+   "k": "Konser",
+   "time": "21:30",
+   "t": "Bülent Ortaçgil",
+   "p": "Kadıköy Sahne",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Konser",
+   "time": "21:30",
+   "t": "Brooklyn Funk Essentials",
+   "p": "Babylon",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Konser",
+   "time": "21:00",
+   "t": "Hayko Cepkin & Aleksandrov Rus Kızılordu Korosu",
+   "p": "İstanbul Kongre Merkezi, Harbiye Oditoryumu",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Sinema",
+   "time": "18:30",
+   "t": "Narcisa Hirsch Kısaları",
+   "p": "Sinematek/Sinema Evi",
+   "u": "https://konserbilet.com/takvim/aralik-2026/istanbul"
+  },
+  {
+   "k": "Sergi",
+   "time": "11–19",
+   "t": "BASE 2026 · 128 genç sanatçı (yarın son gün)",
+   "p": "Akaretler Sıraevler",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "10–19",
+   "t": "Frank Bowling: Yaratım ve Yıkım",
+   "p": "Pera Müzesi",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "11–19",
+   "t": "Nil Yalter · ona bak, beni unutma",
+   "p": "Galerist, Beyoğlu",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  }
+ ],
+ "mz": [
+  {
+   "id": "queen-bohemian-rhapsody-nakarat",
+   "konu": "Queen",
+   "t": "Bohemian Rhapsody’nin nakaratı yok",
+   "s": "Queen’in 31 Ekim 1975’te çıkan 5:55’lik single’ı nakaratsız bir pop şarkısı: giriş, balad, opera, hard rock ve kapanış olmak üzere beş bölümden oluşuyor. 1975’in Noel listesinde İngiltere’de 9 hafta 1 numarada kaldı; Freddie Mercury’nin ölümünün ardından 1991’de yeniden yayınlanınca 5 hafta daha zirveye çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "beatles-yesterday-scrambled-eggs",
+   "konu": "The Beatles",
+   "t": "“Yesterday”in ilk adı “Scrambled Eggs”ti",
+   "s": "Paul McCartney’ye göre şarkının melodisi bir gece rüyasında, Londra Wimpole Street’teki Jane Asher’ın ailesinin evinde geldi. Sözler yazılana kadar şarkı geçici sözlerle “Scrambled Eggs” (çırpılmış yumurta) adıyla çalışıldı; Guinness’e göre Ocak 1986’ya kadar 1.600 cover versiyonu yapılmıştı.",
+   "u": "https://en.wikipedia.org/wiki/Yesterday_(Beatles_song)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "pink-floyd-dark-side-996-hafta",
+   "konu": "Pink Floyd",
+   "t": "The Dark Side of the Moon listede neredeyse 1.000 hafta kaldı",
+   "s": "Mart 1973’te çıkan albüm Billboard 200’de ilk seferde 17 Mart 1973’ten 16 Temmuz 1988’e kadar 736 hafta kaldı. 2009’da listeye geri döndü ve Ocak 2026 itibarıyla toplamda 996 haftaya ulaştı; 2013’e kadar dünyada yaklaşık 45 milyon sattığı tahmin ediliyor.",
+   "u": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "nirvana-teen-spirit-deodorant",
+   "konu": "Nirvana",
+   "t": "“Smells Like Teen Spirit” bir deodoranttan geliyor",
+   "s": "Bikini Kill’in solisti Kathleen Hanna, Kurt Cobain’in duvarına keçeli kalemle “Kurt smells like Teen Spirit” yazdı; Hanna ile Tobi Vail, markette gördükleri Teen Spirit deodorantı üzerine şakalaşıyordu. Cobain bunu devrimci bir slogan sandı ve deodorantı single çıktıktan (10 Eylül 1991) aylar sonra öğrendi.",
+   "u": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "abba-isim-baslangic-harfleri",
+   "konu": "ABBA",
+   "t": "ABBA, dört üyenin adının baş harfleri",
+   "s": "Menajer Stig Anderson 1973’te grubu kısaca ABBA diye anmaya başladı: Agnetha, Björn, Benny ve Anni-Frid’in baş harfleri ve tersten de aynı okunan bir isim. İsim aynı zamanda İsveç’teki Abba adlı balık konservesi şirketine de bir göndermeydi; grup 6 Nisan 1974’te Brighton’da Eurovision’u “Waterloo” ile kazandı.",
+   "u": "https://en.wikipedia.org/wiki/ABBA",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "toy-story-ilk-bilgisayar-animasyon",
+   "konu": "Toy Story (1995)",
+   "t": "Tamamen bilgisayarla yapılan ilk uzun metraj film",
+   "s": "22 Kasım 1995’te ABD’de vizyona giren Toy Story, tamamen bilgisayar animasyonuyla yapılmış ilk uzun metraj film ve Pixar’ın ilk filmi. Yönetmen John Lasseter, bunu mümkün kılan teknikler için 1996’da Akademi’den Özel Başarı Ödülü aldı.",
+   "u": "https://en.wikipedia.org/wiki/Toy_Story",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "simpsons-neden-sari",
+   "konu": "The Simpsons",
+   "t": "Simpsonlar neden sarı?",
+   "s": "Renklendirme sanatçısı Gyorgyi Peluce, Bart, Lisa ve Maggie’nin saç çizgisi olmadığı için ten rengi tuhaf duracağını düşünüp karakterleri sarı yaptı; Matt Groening de fikri sevdi. Groening karakterlere kendi ailesinin adlarını verdi, kendisinin yerine “brat” (velet) kelimesinin anagramı olan Bart’ı koydu.",
+   "u": "https://en.wikipedia.org/wiki/The_Simpsons",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "titanic-rose-cizimi-cameron",
+   "konu": "Titanic (1997)",
+   "t": "Jack’in Rose çizimini aslında James Cameron yaptı",
+   "s": "Filmdeki Rose portresini yönetmen James Cameron çizdi; bu sahne DiCaprio ile Winslet’in birlikte çektiği ilk sahneydi. Film 14 adaylıktan 11 Oscar kazanarak en çok Oscar rekorunu Ben-Hur (1959) ile eşitledi, adaylık sayısında da All About Eve’e yetişti.",
+   "u": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "jaws-kopekbaligi-bruce",
+   "konu": "Jaws (1975)",
+   "t": "Jaws’taki köpekbalığının adı Bruce",
+   "s": "Ekip mekanik köpekbalıklarına Spielberg’in avukatı Bruce Ramer’ın adını verdi. Tuzlu su hortumlara dolduğu ve kaplamalar su emdiği için sık sık bozuldular; 55 gün planlanan çekim 159 gün sürdü. 20 Haziran 1975’te açılan film, Star Wars’a kadar en çok hasılat yapan film oldu ve ilk “yaz gişe filmi” sayılıyor.",
+   "u": "https://en.wikipedia.org/wiki/Jaws_(film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "back-to-the-future-eric-stoltz",
+   "konu": "Back to the Future (1985)",
+   "t": "İlk Marty McFly, Michael J. Fox değildi",
+   "s": "Rol önce Eric Stoltz’a verildi; çekimler 26 Kasım 1984’te başladı ve Stoltz 10 Ocak 1985’te, yani yaklaşık altı hafta sonra yerini Michael J. Fox’a bıraktı. Senaryonun bir aşamasında zaman makinesi bir buzdolabıydı; Spielberg çocuklar içine girmeye çalışır diye bu fikri reddetti.",
+   "u": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "ahtapot-uc-kalp",
+   "q": "Bir ahtapotun kaç kalbi var?",
+   "c": [
+    "1",
+    "2",
+    "3",
+    "8"
+   ],
+   "a": "3",
+   "s": "Biri kanı tüm vücuda pompalıyor, ikisi solungaçlara. Vücut kalbi yüzerken duruyor, bu yüzden ahtapotlar çabuk yorulup çoğunlukla sürünüyor. Kanları da bakır içeren hemosiyanin yüzünden mavimsi.",
+   "u": "https://en.wikipedia.org/wiki/Octopus",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "venus-gunu-yilindan-uzun",
+   "q": "Venüs’te hangisi daha uzun: kendi ekseninde bir tur mu, Güneş etrafında bir tur mu?",
+   "c": [
+    "Kendi ekseninde bir tur",
+    "Güneş etrafında bir tur"
+   ],
+   "a": "Kendi ekseninde bir tur",
+   "s": "Venüs kendi ekseninde yaklaşık 243 Dünya gününde dönüyor, Güneş’in etrafını ise 224,7 günde tamamlıyor. Üstelik ters yönde döndüğü için orada Güneş batıdan doğup doğudan batıyor.",
+   "u": "https://en.wikipedia.org/wiki/Venus",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "vombat-kup-diski",
+   "q": "Hangi hayvanın dışkısı küp şeklinde?",
+   "c": [
+    "Kanguru",
+    "Vombat",
+    "Koala",
+    "Ornitorenk"
+   ],
+   "a": "Vombat",
+   "s": "Avustralya’da yaşayan vombatlar bir gecede 80-100 küp dışkı bırakıyor; küp şekli yuvarlanmamasını ve bölge işaretinde üst üste durmasını sağlıyor. Bağırsak duvarlarının farklı esnemesiyle oluştuğu düşünülüyor; araştırma 2019’da Ig Nobel Fizik Ödülü aldı.",
+   "u": "https://en.wikipedia.org/wiki/Wombat",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "muz-hafif-radyoaktif",
+   "q": "Doğru mu yanlış mı: Muz hafif radyoaktiftir.",
+   "c": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "a": "Doğru",
+   "s": "Muz, tüm canlılar gibi doğal potasyum-40 izotopundan çok düşük düzeyde radyasyon yayıyor; 1995’te bunu anlatmak için “muz eşdeğer dozu” diye bir öğretim ölçüsü bile icat edildi. Bir ek bilgi: muz botanik olarak bir “berry”, yani üzümsü meyve.",
+   "u": "https://en.wikipedia.org/wiki/Banana",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bal-misir-mezari-efsane",
+   "q": "Doğru mu yanlış mı: Mısır piramitlerinde binlerce yıllık, hâlâ yenebilir bal bulundu.",
+   "c": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "a": "Yanlış",
+   "s": "Çok yaygın bir efsane: Mısır mezarlarında yenebilir bal bulunmadı, bulunanların başka maddeler veya yalnızca kimyasal izler olduğu anlaşıldı. Bilinen en eski bal kalıntısı Gürcistan’da, 4.700-5.500 yıllık bir mezardaki kil kaplarda bulundu; doğru saklanan bal gerçekten bozulmuyor.",
+   "u": "https://en.wikipedia.org/wiki/Honey",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "rockets-1995-altinci-sira-sampiyon",
+   "tip": "Takım",
+   "konu": "Houston Rockets",
+   "t": "6. sıradan şampiyon olan ilk takım",
+   "s": "Rockets 1995 playoff’larına Batı’da 47 galibiyetle 6. sıradan girdi ve NBA tarihinde 6. sıradan şampiyon olan ilk takım oldu. Bu, 1994’ün ardından üst üste ikinci şampiyonluktu; takım 1967’de San Diego Rockets olarak kuruldu, 1971’de Houston’a taşındı.",
+   "u": "https://en.wikipedia.org/wiki/Houston_Rockets",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "olajuwon-1994-uclu-odul",
+   "tip": "Oyuncu",
+   "konu": "Hakeem Olajuwon · Rockets",
+   "t": "Aynı sezonda MVP, Finaller MVP’si ve Yılın Savunmacısı",
+   "s": "Olajuwon 1993-94’te Rockets’ı 58-24’lük dereceye taşıdı ve aynı sezonda MVP, Yılın Savunma Oyuncusu ve Finaller MVP’si ödüllerini kazanan tek oyuncu oldu. Kariyerini 3.830 blokla NBA’in tüm zamanlar blok lideri olarak bitirdi.",
+   "u": "https://en.wikipedia.org/wiki/Hakeem_Olajuwon",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "wilt-chamberlain-100-sayi",
+   "tip": "Oyuncu",
+   "konu": "Wilt Chamberlain",
+   "t": "100 sayılık maçın görüntüsü yok",
+   "s": "Chamberlain 2 Mart 1962’de Hershey, Pennsylvania’da Philadelphia Warriors’ın Knicks’i 169-147 yendiği maçta 100 sayı attı; tribünde yalnızca 4.124 kişi vardı. Maç televizyonda yayınlanmadı ve hiç video bulunamadı; dördüncü çeyreğin radyo kaydı 2016’da ABD Ulusal Kayıt Arşivi’ne alındı.",
+   "u": "https://en.wikipedia.org/wiki/Wilt_Chamberlain%27s_100-point_game",
+   "src": "Wikipedia (EN)"
+  }
  ]
 }

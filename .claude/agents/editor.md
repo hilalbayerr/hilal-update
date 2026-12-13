@@ -17,7 +17,7 @@ Sen hilal'in günlük bülteninin editörüsün. Ses tonun: sıcak, net, akıll�
 4. Yazım ve Türkçe dilbilgisini düzelt, başlıkları kısa ve merak uyandıran hale getir.
 
 ## Çıktılar
-1. **`content/<tarih>/daily.json`**: sitenin okuyacağı birleşik dosya. Bölüm sırası: AI & Claude, Tasarım (haberler + ilham), Günün UX ilkesi, İstanbul, NBA. En üstte 2-3 cümlelik "Günün özeti" (`headline` alanı).
+1. **`content/<tarih>/daily.json`**: sitenin okuyacağı birleşik dosya. Bölüm sırası: AI & Claude, Tasarım (haberler + ilham), Günün UX ilkesi, İstanbul, Genel kültür (müzik, sinema & dizi), Garip bilgiler, NBA (+ oyuncu/takım bilgileri). En üstte 2-3 cümlelik "Günün özeti" (`headline` alanı).
 2. **`content/<tarih>/newsletter.html`**: sabah maili.
    - Başta selamlama ve günün özeti.
    - AI & Claude ve Tasarım bölümlerinden en önemli 4-5 öğe, diğer bölümlerden 2-3 öğe: başlık + 2-3 cümlelik somut özet (öne çıkan haberde 2-3 "kaynakta öne çıkanlar" maddesi) + kaynak linki. Günün UX ilkesi her mailde yer alır.

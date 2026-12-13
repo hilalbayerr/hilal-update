@@ -131,6 +131,14 @@ dialog::backdrop{background:rgba(14,14,14,.6)}
 .tb{background:#fff;box-shadow:none;color:#0F1523;padding:10px;overflow:hidden}.tb img{width:100%;height:100%;object-fit:contain;display:block}.tb.sm{padding:5px}
 .ins,.rail{padding-top:10px;margin-top:-10px;padding-bottom:6px}
 .gt{grid-column:1/-1;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.rail{grid-template-columns:repeat(7,minmax(0,1fr))}.cob{background:#2D4BF0;color:#fff}.ter{background:#B4502B;color:#fff}.cob .lab,.ter .lab{color:rgba(255,255,255,.78)}
+.fl{display:grid;grid-template-columns:32px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid rgba(14,14,14,.12)}.cob .fl,.ter .fl,.dark .fl{border-color:rgba(255,255,255,.2)}.cob .num,.ter .num{background:#fff;color:#0F1523}.dark .num{background:#fff;color:#0F1523}
+.fl h3{font-size:19px;letter-spacing:-.02em}.fl p{margin:6px 0 0;max-width:68ch}.src-l{display:inline-flex;align-items:center;gap:4px;min-height:32px;font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.qz{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}.q{border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:14px;background:var(--soft)}.q:nth-child(5n+1){background:var(--lilac)}.q:nth-child(5n+2){background:var(--pink)}.q:nth-child(5n+3){background:var(--lime)}.q:nth-child(5n+4){background:var(--soft2)}.q:nth-child(5n){background:var(--yellow)}
+.q h3{font-size:clamp(20px,1.8vw,24px);line-height:1.2;letter-spacing:-.025em}.opts{display:flex;flex-wrap:wrap;gap:8px}.opt{border:1px solid rgba(14,14,14,.25);background:rgba(255,255,255,.55);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:600;cursor:pointer;color:#0F1523}.opt.ok{background:#0F1523;color:#fff;border-color:#0F1523}.opt.no{text-decoration:line-through;opacity:.6}
+.ans{background:rgba(255,255,255,.65);border-radius:16px;padding:14px 16px}.ans b{display:block;font-size:17px;margin-bottom:4px}.qn{font-size:40px;font-weight:800;letter-spacing:-.05em;line-height:.9}
+.nf{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}.nf>div{background:var(--soft);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px}.nf>div:first-child{background:#CE1141;color:#fff}.nf>div:first-child .lab{color:rgba(255,255,255,.8)}.nf h3{font-size:18px}.nf p{margin:0;font-size:15px}
+@media(max-width:1100px){.rail{grid-template-columns:none}}
 </style>
 </head>
 <body>
@@ -153,20 +161,21 @@ const G=['radial-gradient(circle at 30% 35%,#FFFFFF 0%,#F3D9FF 18%,#B79BE0 42%,#
 let st={}; try{st=JSON.parse(localStorage.getItem('hu')||'{}')}catch(e){}
 st.saved=st.saved||[];st.read=st.read||[];st.ux=st.ux||0;st.f=st.f||'Hepsi';
 const keep=()=>{try{localStorage.setItem('hu',JSON.stringify(st))}catch(e){}};
-const total=AI.length+DS.length+IST.length+1+1;
+const total=AI.length+DS.length+IST.length+1+1+MZ.length+SN.length+GB.length+NF.length;
+st.qz=st.qz||{};
 const d=new Date(EDITION+"T12:00:00");
 const dateTR=d.toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const app=document.getElementById('app');
 
 const nav=(cur)=>`<nav class="top"><a href="#bugun" class="logo"><span class="orb"></span>hilal update</a>
-<div class="links" id="links">${[['bugun','Bugün'],['ai','AI & Claude'],['tasarim','Tasarım'],['ux','UX ilkesi'],['istanbul','İstanbul'],['nba','NBA'],['kaydedilenler','Kaydedilenler ('+st.saved.length+')']].map(([h,l])=>`<a href="#${h}" class="${cur==h?'on':''}">${l}</a>`).join('')}</div>
+<div class="links" id="links">${[['bugun','Bugün'],['ai','AI & Claude'],['tasarim','Tasarım'],['ux','UX ilkesi'],['istanbul','İstanbul'],['kultur','Genel kültür'],['garip','Garip bilgiler'],['nba','NBA'],['kaydedilenler','Kaydedilenler ('+st.saved.length+')']].map(([h,l])=>`<a href="#${h}" class="${cur==h?'on':''}">${l}</a>`).join('')}</div>
 <div style="display:flex;gap:10px;align-items:center"><a href="#bulten" class="pill">Sabah bülteni</a><button class="icon-btn" id="burger" aria-label="Menü" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div></nav>`;
 const saveBtn=(id)=>`<button class="save ${st.saved.includes(id)?'on':''}" data-save="${id}" aria-label="Kaydet" aria-pressed="${st.saved.includes(id)}">${BOOK}</button>`;
 const head=(ic,txt,href)=>`<div class="head"><span class="kicker">${ic}${txt}</span>${typeof href=='string'?`<a href="${href}" class="arrow" aria-label="${txt.replace(/<[^>]+>/g,'')} sayfası">${ARROW}</a>`:href?`<span class="arrow">${ARROW}</span>`:''}</div>`;
 const no=n=>String(n).padStart(3,'0');
 const foot=`<footer><a href="#top" class="backup" data-top="1">Çok aşağı indim, beni yukarı al 👆</a><span>Sonraki bülten yarın ${SAAT}’de. </span><span style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><a href="#durumlar" style="text-decoration:underline;display:inline-flex;align-items:center;min-height:44px">Durum ekranları</a></span></footer>`;
 
-const SEC={ai:{n:'AI & Claude',cls:'lil',c:'#B8C3FF'},tasarim:{n:'Tasarım',cls:'pnk',c:'#F0DCCF'},ux:{n:'UX ilkesi',cls:'yel',c:'#E9906A'},istanbul:{n:'İstanbul',cls:'lim',c:'#DCE1FD'},nba:{n:'NBA',cls:'dark',c:'#0F1523'}};
+const SEC={ai:{n:'AI & Claude',cls:'lil',c:'#B8C3FF'},tasarim:{n:'Tasarım',cls:'pnk',c:'#F0DCCF'},ux:{n:'UX ilkesi',cls:'yel',c:'#E9906A'},istanbul:{n:'İstanbul',cls:'lim',c:'#DCE1FD'},kultur:{n:'Genel kültür',cls:'cob',c:'#2D4BF0'},garip:{n:'Garip bilgiler',cls:'ter',c:'#B4502B'},nba:{n:'NBA',cls:'dark',c:'#0F1523'}};
 const AR=(d)=>`<span class="ar ${d?'d':''}">${ARROW}</span>`;
 // Az ve yerinde illüstrasyon: düz geometrik motifler (görsel zorlanmaz)
 const MOTIF={
@@ -184,15 +193,22 @@ const TH=[
 const insTile=(x,i)=>`<button class="tile" data-ins="${i}" aria-label="İlham: ${x[0]}" style="background:${['var(--pink)','var(--lilac)','var(--yellow)','var(--lime)','var(--soft)','var(--pink)'][i%6]};color:#0F1523"><b>${x[0]}</b><span class="thumb">${TH[i%TH.length]}</span></button>`;
 const TC={HOU:'#CE1141',DAL:'#00538C',BOS:'#007A33',LAL:'#552583',DEN:'#0E2240',GSW:'#1D428A',NYK:'#F58426',MIA:'#98002E',PHX:'#1D1160',SAS:'#8A8D8F',MIL:'#00471B',CHI:'#CE1141'};
 const TB=(t,sm)=>`<span class="tb${sm?' sm':''}">${LOGO.includes(t)?`<img src="img/nba/${t}.png" alt="${t}">`:`<b style="font-size:11px">${t}</b>`}</span>`;
+const fact=(x,i)=>`<div class="fl" id="it-${x.id}"><span class="num">${i+1}</span><div><span class="lab">${x.konu}</span><h3>${x.t}</h3><p>${x.s}</p><a class="src-l" href="${x.u}" target="_blank" rel="noopener">Kaynak: ${x.src} ${ARROW}</a></div></div>`;
+const quiz=(x,i)=>{const p=st.qz[x.id],open=p!=null;return `<div class="q" id="it-${x.id}"><span class="qn">${String(i+1).padStart(2,'0')}</span><h3>${x.q}</h3>
+${x.c?`<div class="opts" role="group" aria-label="Şıklar">${x.c.map(o=>`<button class="opt ${open&&o==x.a?'ok':open&&o==p?'no':''}" data-pick="${x.id}" data-o="${o.replace(/"/g,'&quot;')}" ${open?'disabled':''}>${o}</button>`).join('')}</div>`:''}
+${open?`<div class="ans" aria-live="polite"><b>${p=='?'||!x.c?'Cevap':p==x.a?'Bildin! ✓':'Bilemedin ✗'}: ${x.a}</b>${x.s}<div><a class="src-l" href="${x.u}" target="_blank" rel="noopener">Kaynak: ${x.src} ${ARROW}</a></div></div>`:`<button class="pill" style="align-self:flex-start;margin-top:auto" data-pick="${x.id}" data-o="?">Cevabı gör</button>`}</div>`};
+const nfBox=()=>NF.length?`<div class="sub-h"><h3>Oyuncu ve takım bilgileri</h3><span class="lab">${NF.length} bilgi</span></div><div class="nf">${NF.map(x=>`<div id="it-${x.id}"><span class="lab">${x.tip} · ${x.konu}</span><h3>${x.t}</h3><p>${x.s}</p><a class="src-l" href="${x.u}" target="_blank" rel="noopener">Kaynak: ${x.src} ${ARROW}</a></div>`).join('')}</div>`:'';
+const kulturBento=()=>`<div class="bento"><div class="card cob s6"><div class="top-r"><span class="lab">Müzik genel kültür · ${MZ.length} bilgi</span></div><h3 style="font-size:clamp(26px,2.6vw,38px);letter-spacing:-.04em;line-height:1">Gruplar, şarkılar, üyeler</h3><div>${MZ.map(fact).join('')}</div></div>
+<div class="card c pnk s6"><div class="top-r"><span class="lab">Sinema &amp; dizi · ${SN.length} bilgi</span></div><h3 style="font-size:clamp(26px,2.6vw,38px);letter-spacing:-.04em;line-height:1">Filmler, diziler, set arkası</h3><div>${SN.map(fact).join('')}</div></div></div>`;
 function home(){
 const top=AI[0],u=UX[st.ux%UX.length];
 const ist=IST.filter(e=>st.f=='Hepsi'||e.k==st.f).slice(0,4);
-const cnt={ai:AI.length,tasarim:DS.length+INS.length,ux:1,istanbul:IST.length,nba:NBA.games.length+1};
-const lead={ai:AI[1].t,tasarim:DS[0].t,ux:u.t,istanbul:`${IST[0].time} ${IST[0].t}`,nba:`${NBA.home} ${NBA.hs}–${NBA.as} ${NBA.away}`};
+const cnt={ai:AI.length,tasarim:DS.length+INS.length,ux:1,istanbul:IST.length,kultur:MZ.length+SN.length,garip:GB.length,nba:NBA.games.length+1+NF.length};
+const lead={ai:AI[1].t,tasarim:DS[0].t,ux:u.t,istanbul:`${IST[0].time} ${IST[0].t}`,kultur:MZ[0]?MZ[0].t:'',garip:GB[0]?GB[0].q:'',nba:`${NBA.home} ${NBA.hs}–${NBA.as} ${NBA.away}`};
 return `<header class="hero3"><div class="hi-row"><span class="hi">👋 Günaydın hilal</span><span class="date">${dateTR} · ${SAAT} baskısı</span></div>
 <h1 class="mega" tabindex="-1">Bugün seni <span class="tpill"><b>${total}</b><span>yeni<br>içerik</span></span><br class="brk">bekliyor <span class="ipill" style="background:var(--lilac)"><i class="dot" style="background:#0F1523"></i><i class="dot" style="background:var(--pink)"></i><i class="dot" style="background:var(--yellow)"></i></span> hadi başlayalım.</h1>
-<div class="hero-b"><p>AI ve Claude haberleri, tasarım dünyası, günün UX ilkesi, İstanbul’da bu akşam ve dün gecenin maçları. ${st.read.length}/${total} okundu.</p><div class="hero-cta"><a href="#ai-${top.id}" class="pill">Günün manşeti ${ARROW}</a><a href="#bulten" class="tlink2">Sabah mailini aç</a></div></div></header>
-<section class="rail" aria-label="Bölümler">${Object.entries(SEC).map(([k,s])=>`<a href="#${k}" class="sec ${k=='nba'?'dark':'c '+s.cls}"><div class="top-r"><span class="sec-n">${s.n}</span>${AR(k!='nba')}</div><p class="sec-h">${lead[k]}</p><span class="sec-c">${cnt[k]}</span></a>`).join('')}</section>
+<div class="hero-b"><p>AI ve Claude haberleri, tasarım dünyası, günün UX ilkesi, İstanbul’da bu akşam, müzik ve sinema genel kültürü, garip bilgiler ve dün gecenin maçları. ${st.read.length}/${total} okundu.</p><div class="hero-cta"><a href="#ai-${top.id}" class="pill">Günün manşeti ${ARROW}</a><a href="#bulten" class="tlink2">Sabah mailini aç</a></div></div></header>
+<section class="rail" aria-label="Bölümler">${Object.entries(SEC).map(([k,s])=>`<a href="#${k}" class="sec ${k=='nba'?'dark':['kultur','garip'].includes(k)?s.cls:'c '+s.cls}"><div class="top-r"><span class="sec-n">${s.n}</span>${AR(!['nba','kultur','garip'].includes(k))}</div><p class="sec-h">${lead[k]}</p><span class="sec-c">${cnt[k]}</span></a>`).join('')}</section>
 <section class="mod"><div class="mod-h"><h2>AI &amp; Claude</h2><a href="#ai" class="pill">${AI.length} haberin tümü ${ARROW}</a></div>
 <div class="bento">
 <a href="#ai-${top.id}" class="card c lil s12" style="min-height:400px"><div class="top-r"><span class="lab">Günün manşeti · ${top.src}</span>${AR(1)}</div>
@@ -223,11 +239,13 @@ ${INS.length?`<div class="sub-h"><h3>İlham panosu</h3><div class="car-n"><span 
 <figcaption><span class="cnt" style="background:#DCE1FD">${IST[0].time} · bu akşam</span><b>${IST[0].t}</b><span>${IST[0].p}</span></figcaption></figure>
 </div></section>
 
+${MZ.length||SN.length?`<section class="mod"><div class="mod-h"><h2>Genel kültür</h2><a href="#kultur" class="pill">Müzik ve sinema ${ARROW}</a></div>${kulturBento()}</section>`:''}
+${GB.length?`<section class="mod"><div class="mod-h"><h2>Garip bilgiler: tahmin et</h2><a href="#garip" class="pill">${GB.length} soru ${ARROW}</a></div><div class="qz">${GB.map(quiz).join('')}</div></section>`:''}
 <section class="mod"><div class="mod-h"><h2>NBA</h2><a href="#nba" class="pill">Tüm maçlar ${ARROW}</a></div>
 <a href="#nba" class="card dark nba-wide"><div class="top-r"><span class="lab">${NBA.time} · ${NBA.venue}</span>${AR()}</div>
 <div class="score"><div class="team">${TB(NBA.home)}<b>${NBA.hn}</b></div><div class="big" style="font-size:clamp(64px,9vw,140px);white-space:nowrap">${NBA.hs}–${NBA.as}</div><div class="team" style="text-align:right;align-items:flex-end">${TB(NBA.away)}<b>${NBA.an}</b></div></div>
 <p style="margin:0;color:rgba(255,255,255,.75)">${NBA.res} · ${NBA.star} · ${NBA.rec}</p></a>
-<div class="games">${NBA.games.map(g=>`<a href="#nba" class="game"><span class="gt">${g[4]} · maç sonu</span>${TB(g[0],1)}<span>${g[0]}</span><b>${g[2]}–${g[3]}</b><span>${g[1]}</span>${TB(g[1],1)}</a>`).join('')}</div></section>
+<div class="games">${NBA.games.map(g=>`<a href="#nba" class="game"><span class="gt">${g[4]} · maç sonu</span>${TB(g[0],1)}<span>${g[0]}</span><b>${g[2]}–${g[3]}</b><span>${g[1]}</span>${TB(g[1],1)}</a>`).join('')}</div>${nfBox()}</section>
 <section class="cta"><div><span class="lab" style="color:rgba(255,255,255,.7)">Sabah bülteni</span><h2 style="font-size:clamp(36px,4.6vw,64px);margin:8px 0 16px">Yarın ${SAAT}’de gelen kutunda.</h2><p style="margin:0 0 24px;color:rgba(255,255,255,.72);max-width:440px">Öne çıkanlar mailde, tamamı burada. Bugünkü maili açıp “Tümünü gör” akışını deneyebilirsin.</p><a href="#bulten" class="pill light">Bugünkü maili gör ${ARROW}</a></div>
 <div class="motif" style="background:transparent;padding:0">${MOTIF.stack}</div></section>
 <p class="note">Tüm içerikler kaynaklarından derlendi; başlıklara tıklayınca orijinal habere gidersin.</p>${foot}`}
@@ -251,7 +269,9 @@ function ist(){const L=IST.filter(e=>st.f=='Hepsi'||e.k==st.f);return page('ista
 <div>${L.map((e,i)=>`<div class="row"><span class="num">${String(i+1).padStart(2,'0')}</span><div class="time" style="font-size:28px">${e.time}</div><div><div class="lab">${e.k} · ${e.p}</div><h3 style="font-size:22px">${e.t}</h3>${e.d?`<p style="margin:6px 0 0;max-width:70ch">${e.d}</p>`:''}</div><a href="${e.u}" target="_blank" rel="noopener" aria-label="Kaynağa git: ${e.t}">${AR()}</a></div>`).join('')||'<p>Bugün bu türde etkinlik yok. Başka bir filtre dene.</p>'}</div></div>`)}
 function nba(){return page('nba','NBA',NBA.games.length+1,'Dün geceki maçlar. Houston Rockets her zaman en üstte.',
 `<div class="card dark s12" style="padding:0;overflow:hidden;min-height:340px"><div style="position:relative;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:24px"><span class="lab">${NBA.hn} – ${NBA.an} · ${NBA.time} · ${NBA.venue} · maç sonu · ${NBA.rec}</span><div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap"><div><div style="font-weight:700">${NBA.home} · ${NBA.res.toLowerCase()}</div><div class="big" style="font-size:clamp(80px,12vw,180px)">${NBA.hs}</div></div><div style="text-align:right"><div style="font-weight:700">${NBA.away}</div><div class="big" style="font-size:clamp(80px,12vw,180px);color:rgba(255,255,255,.55)">${NBA.as}</div></div></div><div>${NBA.star}</div></div></div>
-<div class="card s12">${NBA.games.map(g=>`<div class="row" style="grid-template-columns:minmax(0,1fr) auto;border-color:var(--line)"><span style="font-weight:600"><span class="lab" style="display:block;color:var(--muted)">${g[4]}</span>${g[0]} – ${g[1]}</span><b style="white-space:nowrap;font-size:20px">${g[2]} – ${g[3]}</b></div>`).join('')}</div>`)}
+<div class="card s12">${NBA.games.map(g=>`<div class="row" style="grid-template-columns:minmax(0,1fr) auto;border-color:var(--line)"><span style="font-weight:600"><span class="lab" style="display:block;color:var(--muted)">${g[4]}</span>${g[0]} – ${g[1]}</span><b style="white-space:nowrap;font-size:20px">${g[2]} – ${g[3]}</b></div>`).join('')}</div><div class="s12">${nfBox()}</div>`)}
+function kultur(){return page('kultur','Genel kültür',MZ.length+SN.length,'Her gün 5 müzik, 5 sinema ve dizi bilgisi. Hepsi kaynaklı, hiçbiri tekrar etmez.',`<div class="s12">${kulturBento()}</div>`)}
+function garip(){return page('garip','Garip bilgiler',GB.length,'Her gün 5 tahmin sorusu. Şıkkı seç ya da cevabı gör; açıklama ve kaynak altta.',`<div class="s12 qz">${GB.map(quiz).join('')}</div>`)}
 function saved(){const all=[...AI,...DS].filter(x=>st.saved.includes(x.id));return page('','Kaydedilenler',all.length,'Kartlardaki işaretle kaydettiğin içerikler. Bu tarayıcıda saklanır.',all.length?all.map((x,i)=>art(x,i+1)).join(''):`<div class="card s12"><h2>Henüz bir şey kaydetmedin.</h2><p style="color:var(--muted);margin:0">AI veya Tasarım sayfasındaki haberlerin köşesindeki işarete bas.</p><a href="#ai" class="pill" style="align-self:flex-start">AI haberlerine git</a></div>`)}
 
 function mail(){const u=UX[0],e='font-family:Figtree,Helvetica,Arial,sans-serif;',C='display:block;border-radius:24px;padding:24px;color:#0F1523;',L='font-size:13px;font-weight:600;color:rgba(14,14,14,.68)';return `<div class="mail-bg"><div class="client">
@@ -266,7 +286,10 @@ function mail(){const u=UX[0],e='font-family:Figtree,Helvetica,Arial,sans-serif;
 <tr><td style="padding:16px 24px 0"><div style="${C}background:#F0DCCF"><div style="${L}">Tasarım dünyasında bugün</div>${DS.slice(0,4).map(x=>`<a href="#tasarim-${x.id}" style="display:block;font-size:16px;font-weight:700;padding-top:14px">${x.t}<span style="display:block;font-weight:400;font-size:14px;line-height:1.5;padding-top:4px">${x.s}</span></a>`).join('')}<a href="#tasarim" style="display:block;font-size:14px;font-weight:700;padding-top:14px">${DS.length} tasarım içeriğinin tümü →</a></div></td></tr>
 <tr><td style="padding:16px 24px 0"><a href="#ux" style="${C}background:#E9906A"><div style="${L}">Günün UX ilkesi · #${no(u.n)}</div><div style="font-size:28px;font-weight:800;letter-spacing:-.03em;padding-top:8px">${u.t}</div><div style="font-size:15px;padding-top:8px">${u.d}</div><div style="font-size:15px;font-weight:700;padding-top:12px">Bugün dene: ${u.tr}</div></a></td></tr>
 <tr><td style="padding:16px 24px 0"><a href="#istanbul" style="display:block;background:#DCE1FD;border-radius:24px;padding:20px 24px;color:#0F1523"><div style="font-size:13px;font-weight:600;color:rgba(14,14,14,.68)">İstanbul · bu akşam</div><div style="font-size:15px;padding-top:10px;line-height:1.6">${IST.slice(0,3).map(x=>`<b>${x.time}</b> &nbsp;${x.t} · ${x.p}`).join('<br>')}</div></a></td></tr>
-<tr><td style="padding:12px 24px 0"><a href="#nba" style="display:block;background:#0F1523;color:#fff;border-radius:999px;padding:14px 24px"><table role="presentation" width="100%"><tbody><tr><td style="font-size:14px;color:rgba(255,255,255,.75);white-space:nowrap">NBA · ${NBA.time}</td><td align="right" style="font-size:18px;font-weight:800;white-space:nowrap">${NBA.home} ${NBA.hs}–${NBA.as} ${NBA.away}</td></tr></tbody></table></a></td></tr>
+${MZ.length||SN.length?`<tr><td style="padding:16px 24px 0"><div style="${C}background:#2D4BF0;color:#fff"><div style="font-size:13px;font-weight:600;color:rgba(255,255,255,.8)">Genel kültür · müzik</div>${MZ.map((x,i)=>`<a href="#kultur" style="display:block;color:#fff;padding-top:14px"><span style="font-size:13px;opacity:.8">${i+1} · ${x.konu}</span><span style="display:block;font-size:16px;font-weight:700">${x.t}</span><span style="display:block;font-size:14px;line-height:1.5;padding-top:4px">${x.s}</span></a>`).join('')}</div></td></tr>
+<tr><td style="padding:16px 24px 0"><div style="${C}background:#F0DCCF"><div style="${L}">Genel kültür · sinema &amp; dizi</div>${SN.map((x,i)=>`<a href="#kultur" style="display:block;padding-top:14px"><span style="font-size:13px;color:rgba(14,14,14,.68)">${i+1} · ${x.konu}</span><span style="display:block;font-size:16px;font-weight:700">${x.t}</span><span style="display:block;font-size:14px;line-height:1.5;padding-top:4px">${x.s}</span></a>`).join('')}</div></td></tr>`:''}
+${GB.length?`<tr><td style="padding:16px 24px 0"><div style="${C}background:#B4502B;color:#fff"><div style="font-size:13px;font-weight:600;color:rgba(255,255,255,.8)">Garip bilgiler · tahmin et</div>${GB.map((x,i)=>`<div style="font-size:16px;font-weight:700;padding-top:12px">${i+1}. ${x.q}${x.c?`<span style="display:block;font-weight:400;font-size:14px;padding-top:2px;opacity:.85">${x.c.join(' · ')}</span>`:''}</div>`).join('')}<a href="#garip" style="display:inline-block;margin-top:18px;background:#fff;color:#0F1523;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:700">Cevapları sitede gör ↗</a></div></td></tr>`:''}
+<tr><td style="padding:12px 24px 0"><a href="#nba" style="display:block;background:#0F1523;color:#fff;border-radius:999px;padding:14px 24px"><table role="presentation" width="100%"><tbody><tr><td style="font-size:14px;color:rgba(255,255,255,.75);white-space:nowrap">NBA · ${NBA.time}</td><td align="right" style="font-size:18px;font-weight:800;white-space:nowrap">${NBA.home} ${NBA.hs}–${NBA.as} ${NBA.away}</td></tr></tbody></table></a>${NF[0]?`<a href="#nba" style="display:block;padding:12px 8px 0;font-size:14px;line-height:1.5;color:#0F1523"><b>Biliyor muydun? · ${NF[0].konu}:</b> ${NF[0].t}. ${NF[0].s}</a>`:''}</td></tr>
 <tr><td align="center" style="padding:32px 24px 8px"><a href="#bugun" style="display:inline-block;background:#0F1523;color:#fff;border-radius:999px;padding:16px 40px;font-size:16px;font-weight:700">Tümünü gör ↗</a></td></tr>
 <tr><td align="center" style="padding:20px 24px 28px;font-size:12px;color:#6B6B66">Her sabah ${SAAT}’de İstanbul saatiyle gönderilir.<br></td></tr>
 </tbody></table></div></div></div>`}
@@ -276,9 +299,9 @@ function states(){const sk=(w)=>`<div style="height:16px;width:${w};border-radiu
 <div class="card s4"><span class="lab">Boş bölüm</span><h2 style="font-size:28px">Bugün İstanbul’da bu türde etkinlik yok.</h2><p style="margin:0;color:var(--muted)">Bu haftaki etkinliklere bakabilir ya da başka bir filtre seçebilirsin.</p><a href="#istanbul" class="pill" style="align-self:flex-start;margin-top:auto">Bu haftaya bak</a></div>
 <div class="card dark s4"><span class="lab">Veri gelmedi</span><h2 style="font-size:28px">Bugünün baskısı henüz hazır değil.</h2><p style="margin:0;color:rgba(255,255,255,.72)">Dünkü baskıyı gösteriyoruz. Son güncelleme: dün 07:02.</p><a href="#bugun" class="pill" style="align-self:flex-start;margin-top:auto;background:#fff;color:#0F1523">Dünkü baskıyı aç</a></div>`)}
 
-const R={bugun:home,ai,tasarim:ds,ux,istanbul:ist,nba,kaydedilenler:saved,bulten:mail,durumlar:states};
+const R={bugun:home,ai,tasarim:ds,ux,istanbul:ist,kultur,garip,nba,kaydedilenler:saved,bulten:mail,durumlar:states};
 function render(keepScroll,focusH){const h=(location.hash||'#bugun').slice(1);const [base,target]=h.split(/-(.+)/);const v=R[base]?base:'bugun';
-const y=scrollY,ae=document.activeElement,fk=ae&&['save','read','f','ux','uxi'].find(k=>ae.dataset&&ae.dataset[k]!=null),fv=fk&&ae.dataset[fk];
+const y=scrollY,ae=document.activeElement,fk=ae&&['save','read','f','ux','uxi','pick'].find(k=>ae.dataset&&ae.dataset[k]!=null),fv=fk&&ae.dataset[fk];
 app.innerHTML=v=='bulten'?mail():`<div class="wrap">${nav(v)}${R[v]()}</div>`;
 document.title=v=='bulten'?'hilal update · Sabah bülteni':'hilal update';
 if(keepScroll){scrollTo(0,y);if(fk){const el=app.querySelector(`[data-${fk}="${fv}"]`);if(el)el.focus()}return}
@@ -291,6 +314,7 @@ const b=ev.target.closest('button');if(!b)return;
 if(b.id=='burger'){const l=document.getElementById('links');const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);return}
 if(b.dataset.save){const i=b.dataset.save;st.saved=st.saved.includes(i)?st.saved.filter(x=>x!=i):[...st.saved,i];keep();render(1);return}
 if(b.dataset.read){const i=b.dataset.read;st.read=st.read.includes(i)?st.read.filter(x=>x!=i):[...st.read,i];keep();render(1);return}
+if(b.dataset.pick){st.qz[b.dataset.pick]=b.dataset.o;keep();render(1);return}
 if(b.dataset.f){st.f=b.dataset.f;keep();render(1);return}
 if(b.dataset.ux){st.ux=Math.max(0,st.ux+ +b.dataset.ux);keep();render(1);return}
 if(b.dataset.uxi){st.ux=+b.dataset.uxi;keep();render(1);return}

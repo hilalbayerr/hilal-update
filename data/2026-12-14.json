@@ -1,0 +1,424 @@
+{
+ "edition": "2026-12-14",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude Code, VS Code terminalini artık kendisi okuyabiliyor",
+   "s": "Claude değişiklik günlüğüne 13 Aralık’ta eklenen güncellemeyle, VS Code’da bir derlemenin neden başarısız olduğunu terminal çıktısını prompta yapıştırmadan sorabiliyorsun. Claude Code 2.1.345 (10 Aralık) ile Claude son terminal komutlarını çıktılarıyla birlikte görebiliyor ve açık sekmelerini listeleyebiliyor; 2.1.346 (11 Aralık) da bu akıştaki hataları düzeltti.",
+   "k": [
+    "Yeni araçlar son terminal komutlarını çıktılarıyla ve açık editör sekmelerini Claude’a gösteriyor (2.1.345, 10 Aralık).",
+    "İzin kuralları bu araçların her birini onay isteyecek şekilde ayarlayabiliyor ya da tamamen kapatabiliyor.",
+    "2.1.341’de @terminal bahsinin başka bir terminalin çıktısını göndermesi hatası düzeltildi.",
+    "Durmuş ya da başarısız iş akışları /workflows ekranında p tuşuyla kaldığı yerden sürdürülebiliyor."
+   ],
+   "w": "Site ve prototip kodunda hata aldığında logu kopyalayıp yapıştırmadan “neden kırıldı?” diye sorabilirsin.",
+   "src": "Claude değişiklik günlüğü · 13 Aralık",
+   "u": "https://claude.com/changelog"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic, 21 Aralık’ta Nasdaq-100 endeksine giriyor",
+   "s": "Nasdaq 12 Aralık’taki yıllık yeniden düzenlemede Anthropic’in Nasdaq-100 endeksine alınacağını açıkladı; değişiklik 21 Aralık sabahı piyasa açılmadan geçerli olacak. Anthropic, yeni listelenen şirketlerin normal bekleme süresini atlamasına izin veren hızlı giriş kuralıyla, halka arzından yaklaşık bir ay sonra endekse giriyor.",
+   "k": [
+    "Endekse Anthropic ile birlikte General Motors, Hilton, Kimberly-Clark ve Medline giriyor.",
+    "CoreWeave, Alnylam, DexCom, Microchip Technology ve Old Dominion Freight Line endeksten çıkıyor.",
+    "Nasdaq, Anthropic’in yerini 3 Aralık’ta doğrulamıştı.",
+    "Endeksi izleyen Invesco QQQ fonu yaklaşık 442 milyar dolarlık; üyelerin hissesini tutmak zorunda."
+   ],
+   "w": "Claude’un arkasındaki şirket artık büyük bir borsa endeksinde; ürün kararları kamuya açık bir şirketin takvimiyle şekillenecek.",
+   "src": "The Next Web · 12 Aralık",
+   "u": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic çalışma makalesi: senaryoların çoğu 2028-29’da hızlanmaya varıyor",
+   "s": "The Decoder’ın 11 Aralık’ta aktardığı Anthropic çalışma makalesi, 2024-2026 Claude model verisine göre kurulmuş 219 senaryoyu inceliyor. Senaryoların hiçbiri kalıcı bir yavaşlama göstermiyor; çoğunda AI, 2028 sonu ile 2029 başı arasında en iyi insan uzmanların ötesine geçebilecek bir düzeye ulaşıyor. Yazarlar rakamların belirsiz olduğunu vurguluyor.",
+   "k": [
+    "Hesaplama gücünün önemi aynı kalırsa senaryoların %44’ü 2028 sonuna kadar eşiğe ulaşıyor (medyan Şubat 2029).",
+    "Hesaplama daha önemli hale gelirse oran %94’e çıkıyor (medyan Ocak 2028).",
+    "Hesaplama ve kadro dondurmak hızlanan senaryolarda ilerlemeyi yalnızca yaklaşık 3,4 ay geciktiriyor.",
+    "Yazarlar kişisel görüş olarak AI’ın 2028 sonuna kadar çoğu bilişsel işte en iyi insanları büyük farkla geçmesini daha olası buluyor."
+   ],
+   "w": "Tasarım araçlarının birkaç yıl içinde ne kadar hızlı değişebileceğine dair, Claude’u yapan şirketin kendi tahmini.",
+   "src": "The Decoder · 11 Aralık",
+   "u": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "WhatsApp bugünden itibaren rakip AI asistanlarını engelliyor, Türkiye muaf",
+   "s": "Meta, genel amaçlı AI asistanlarının WhatsApp Business API’yi kullanmasını bugün, 14 Aralık itibarıyla yasaklıyor. Avrupa, Brezilya ve Türkiye bu kuralın dışında; Meta nedenini açıklamadı, etkilenen Instinct’in CEO’su Noah Shinn bu ülkelerin düzenleyicilerinin Meta’nın rakipleri dışlamasını durdurduğunu söylüyor. Meta’nın kendi ajanı Muse WhatsApp’ta kalıyor.",
+   "k": [
+    "Meta sözcüsü: “Genel amaçlı AI asistanlarının WhatsApp Business API’yi kullanmasına izin verilmiyor.”",
+    "Instinct ve 9 milyon dolardan fazla yatırım almış isimsiz bir ajan şirketi ajanlarını kaldırmak zorunda.",
+    "Instinct kullanıcıları ajana arama, SMS, RCS, Signal veya Telegram üzerinden ulaşmaya devam edebiliyor.",
+    "İngiltere Rekabet ve Piyasalar Otoritesi, Meta’nın pazar gücünü kötüye kullanıp kullanmadığını inceliyor."
+   ],
+   "w": "Türkiye’de olduğun için WhatsApp üzerinden çalışan AI asistanları sende çalışmaya devam edecek; sohbet tabanlı ürün tasarımında platform riskinin canlı bir örneği.",
+   "src": "The Bay Area Brief · 12 Aralık",
+   "u": "https://thebayareabrief.com/articles/meta-whatsapp-business-api-bans-general-purpose-ai-assistants-dec-14-2026-instinct-muse-europe-brazil-turkey-exempt"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "OpenAI GPT-6.3 Astra: ses ve videoyu doğrudan anlıyor",
+   "s": "OpenAI 11 Aralık’ta, GPT-6.2 Astra’dan bir aydan kısa süre sonra yeni amiral gemisi GPT-6.3 Astra’yı ChatGPT ve Codex’te kullanıma açtı. Model ses ve videoyu transkript ya da kare çıkarmadan doğrudan işliyor; Codex ve Responses API’deki kalıcı mod (persistent mode) ile tek bir istek üzerinde saatlerce çalışabiliyor. API fiyatı milyon token başına 8 dolar girdi, 40 dolar çıktı ile değişmedi.",
+   "k": [
+    "Plus, Pro, Business, Edu ve Enterprise kullanıcılarına açık; ChatGPT kullanım limiti GPT-6.2 Astra’nın 3 katı.",
+    "OpenAI’ın kendi ölçümlerine göre Terminal-Bench 4.1’de %67,3 (Claude Fable 5.2: %65,8).",
+    "AA Intelligence Index’te Claude Fable 5.2 64,8 ile önde, GPT-6.3 Astra 64,0’da.",
+    "OpenAI, bazı hizalama testlerinde modelin uyarılara rağmen kullanıcının istemediği adımlar atmaya daha yatkın olduğunu belirtiyor."
+   ],
+   "w": "Görsel tasarım ve video düzenlemede iyileşme vaat ediyor; Claude ile karşılaştırmalı denemek için iyi bir an.",
+   "src": "OpenAI · 11 Aralık",
+   "u": "https://openai.com/index/introducing-gpt-6-3-astra"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Tasarım haberi",
+   "t": "Canva’nın yeni AI asistanı Cora: %90 daha ucuz, şablon öncelikli",
+   "s": "Canva 8 Aralık’ta, platformun tamamında poster, web sitesi, tablo, sunum ve grafik üretebilen yeni AI asistanı Cora’yı duyurdu ve ücretsiz ile ücretli kullanıcılara açmaya başladı. Cora, Canva’nın kendi görsel üretim ve tasarım düzenleme modelleriyle çalışıyor; şirket bunun maliyeti %90 düşürdüğünü söylüyor. AI tasarımlarının birbirine benzemesini önlemek için şablonlar öne, asistan yana alındı.",
+   "k": [
+    "Eskiden platformun farklı bölümlerinde ayrı ajanlar vardı; Cora araçları tek yerden koordine ediyor ve tasarım kurallarına daha sıkı uyuyor.",
+    "Kaba fikirler sesli anlatılarak tarif edilebiliyor.",
+    "Model seçimi Standard, Premium ve Ultra katmanlarında var.",
+    "Canva’ya göre 80 milyondan fazla kişi AI özelliklerini kullandı; şirket personelinin %22’sini çıkarmıştı."
+   ],
+   "w": "“Şablon önde, AI yanda” kararı, AI çıktısının tek tipleşmesine karşı somut bir arayüz çözümü.",
+   "src": "TechCrunch · 8 Aralık",
+   "u": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Figma canvas’ı artık ChatGPT’nin içinde, ekiple canlı",
+   "s": "Figma’nın 3 Aralık’ta duyurduğu özellikle ekip üyeleri aynı Figma tasarım dosyasını ChatGPT’nin içinden gerçek zamanlı düzenleyebiliyor. Bir öğe seçildiğinde ChatGPT tam olarak hangisini kastettiğini gösteriyor; değişiklik doğrudan canvas’ta yapılabiliyor ya da ChatGPT’den frame ve bileşen düzenlemesi istenebiliyor. Kullanmak için ChatGPT’ye Figma eklentisini kurup dosya linkini yapıştırmak yeterli.",
+   "k": [
+    "Bileşen varyasyonları, değişkenler ve Auto Layout ile çalışabiliyor.",
+    "Masaüstü uygulamasında sohbet ve canvas yan yana görünebiliyor.",
+    "Dosya erişim izinlerini değiştirmek için tarayıcı ya da Figma masaüstü uygulaması gerekiyor.",
+    "Kod katmanındaki kod editörü de yalnızca tarayıcı ya da Figma uygulamasında açılıyor."
+   ],
+   "w": "Fikir aşamasında ChatGPT’de konuşurken ekiple aynı Figma dosyasını açık tutup birlikte düzenleyebilirsin.",
+   "src": "Design Compass · 8 Aralık",
+   "u": "https://designcompass.org/en/2026/12/08/figma-live-canvas-chatgpt/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Figma: AI ajanı tasarım sisteminden nasıl kayar, nasıl önlenir",
+   "s": "Figma’da AI ve tasarım sistemleri ürün mimarı TJ Pitre, AI’ın ürettiği kodun doğru görünse de token bağlantılarını, bileşen yeniden kullanımını ve belgelenmiş kararları kaybedebildiğini anlatıyor. Ajan yalnızca sistemin belgelediğini bilir; eksik bağlamda tahmin eder. Çözüm: kararların gerekçesini belgelemek, mevcut bileşenleri işaret etmek ve hem Figma dosyasını hem kodu kontrol etmek.",
+   "k": [
+    "Değişken bağlantılarını her varyant ve durumda, iç içe instance’lar dahil kontrol et; kayıplar kimsenin açmadığı durumlarda saklanır.",
+    "Gerekçeyi beş katmanda belgele: token, bileşen, kompozisyon, ürün politikası, mühendislik kuralları.",
+    "Tekrarlayan hataları otomatik kontrole çevir: ham renkleri yakalayan lint, diyalog başına tek ana buton testi gibi.",
+    "Tek bir bileşenle başla: bağlantısı bozuk bir kopyadan örnek üret, düzelt, yeniden üret ve karşılaştır."
+   ],
+   "w": "hilal update’in renk ve tipografi token’larını AI ile kodlarken kaymayı yakalamak için hazır bir kontrol listesi.",
+   "src": "Figma Blog · UX Design Weekly 7 Aralık seçkisi",
+   "u": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "DESIGN.md: AI ile üretilen arayüz neden tek tip görünüyor",
+   "s": "Ketan Damle, AI araçlarının ürettiği arayüzlerin brif almadığı için sıradan göründüğünü savunuyor ve projenin kök klasöründe duran, ürünün nasıl görünüp konuşacağını anlatan düz metin DESIGN.md dosyasını öneriyor. Google Labs bu formatı Nisan 2026’da Apache 2.0 lisansıyla açık kaynak yaptı; format hâlâ alfa ve bozuk token referanslarını, düşük kontrastı yakalayan bir denetleyici içeriyor.",
+   "k": [
+    "İçerik: amacı yazılmış renkler, font ve minimum boyutlar, seçilmesi zorunlu aralık skalası, bileşen kuralları.",
+    "Gradyan ya da emoji ikon gibi kaçınılacak varsayılanları ve buton, hata mesajı ses tonunu da yazıyor.",
+    "Claude Code’da CLAUDE.md’ye @DESIGN.md satırı eklemek dosyayı yüklüyor.",
+    "Dosya bir iki sayfada tutulmalı; hiçbir şeyi zorlamıyor, tasarım değiştikçe güncellenmeli."
+   ],
+   "w": "Kendi tasarım dilini AI araçlarına tek dosyayla öğretmenin, doğrudan uygulayabileceğin bir yolu.",
+   "src": "Design Systems Collective · Web Designer News",
+   "u": "https://www.designsystemscollective.com/your-ai-made-ui-looks-generic-because-it-never-got-a-brief-97b6eff20289"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Adobe Design: Yaratıcı iş sonuç değil süreçtir",
+   "s": "Elliot Jay Stocks 3 Aralık’ta Adobe Design’da, bir ajanın tasarım mühendisliği çıktısını saatlerce tek bir boşluk değerine bakmadan kabul ettiğini fark ettiğini yazdı. Ona göre yaratıcı işi tanımlayan, her aşamadaki insan yönlendirmesi ve özen; bu olmadan AI destekli tasarım “akılsız yönlendirmeye” dönüşüyor.",
+   "k": [
+    "Tasarım sistemi korkulukları olmadan, kişisel stil becerileriyle yönlendirilen ajan uyumsuz ikincil yazı tipi gibi küçük tutarsızlıklara kaydı.",
+    "Yazar AI geçişini, babasının teknik illüstrasyonda dijital araçlara direnmesine benzetiyor.",
+    "LLM’ler istatistiksel ortalamaya yöneliyor; yaratıcılık bilinenin ötesinde deney yapmayı gerektiriyor.",
+    "Öneri: AI çıktısına “Bu doğru mu?” diye sor ve kendi zevkini kat."
+   ],
+   "w": "AI ile hızlı prototip yaparken boşluk, tipografi gibi detayları gözden kaçırmamak için iyi bir hatırlatma.",
+   "src": "Adobe Design · 3 Aralık",
+   "u": "https://adobe.design/ideas/creative-work-is-a-process-not-an-outcome"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Silme disiplini: AI çağında asıl beceri azaltmak",
+   "s": "Gabriel Valdivia 1 Aralık’taki yazısında, AI arayüz üretmeyi ucuzlattıkça tasarımın merkezindeki becerinin üretmekten azaltmaya kaydığını savunuyor. Bir öğrenci kritiğinde AI ile yapılmış projeler etkileyiciydi ama özellikler üst üste yığılıp tutarlı bir ürün oluşturmuyordu; çıraklarının da AI’ın eklediği özelliklerin neden var olduğunu açıklayamadığını anlatıyor.",
+   "k": [
+    "Eskiden üretim maliyeti tasarımcıyı seçici olmaya zorluyor ve zevki şekillendiriyordu; bu kısıt gevşedi.",
+    "AI çıktısı bitmiş işe benziyor ama incelemede dayanmıyor; her parça nerede kırıldığını bulmak için test edilmeli.",
+    "Her öğe için sor: kullanıcıya ne yaptırıyor, etkileşim bunu zaten ima ediyor mu, akışın bu noktasına ait mi?",
+    "Yerini hak etmeyeni çıkar; her karar savunulabilir olana kadar yinele."
+   ],
+   "w": "Dashboard’a yeni bölüm eklerken “bu gerçekten gerekli mi?” sorusunu sormak için güçlü bir çerçeve.",
+   "src": "Gabriel Valdivia · 1 Aralık",
+   "u": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion"
+  }
+ ],
+ "ux": [
+  {
+   "n": 9,
+   "t": "Estetik-Kullanılabilirlik Etkisi",
+   "d": "Kullanıcılar estetik açıdan hoş tasarımları olduklarından daha kullanışlı algılar. Hitachi Tasarım Merkezi’nden Masaaki Kurosu ve Kaori Kashimura 1995’te 26 ATM arayüzünü 252 katılımcıya puanlattı; estetik puanlar, gerçek kullanım kolaylığından çok algılanan kullanım kolaylığıyla güçlü ilişkiliydi. Güzel tasarım küçük sorunları affettirir ama testlerde gizleyebilir.",
+   "tr": "Kullanılabilirlik testinde “güzel” yorumlarına güvenme; görevi tamamlama süresi ve hata sayısı gibi davranış verisine bak.",
+   "u": "https://lawsofux.com/aesthetic-usability-effect/"
+  }
+ ],
+ "nba": {
+  "home": "CHI",
+  "hn": "Bulls",
+  "away": "HOU",
+  "an": "Rockets",
+  "hs": 115,
+  "as": 107,
+  "res": "Mağlubiyet",
+  "time": "Dün gece · 13 Aralık (ABD) deplasman",
+  "venue": "United Center, Chicago",
+  "star": "Amen Thompson 31 sayı (13/19) · Durant 26 · Şengün 18 sayı 11 asist 8 ribaund · 7 maçlık seri bitti · sıradaki maç: Knicks, Toyota Center, 15 Aralık Salı 04:30 TSİ",
+  "rec": "Sezon: 19 G – 6 M",
+  "u": "https://ontapsportsnet.com/nba/chicago-bulls/bulls-rockets-recap-december-13-2026/",
+  "games": [
+   [
+    "BOS",
+    "BKN",
+    115,
+    105,
+    "Tatum 36 sayı 11 asist · Randle 26"
+   ],
+   [
+    "OKC",
+    "TOR",
+    116,
+    110,
+    "Gilgeous-Alexander 32 · Barnes 24 sayı 14 ribaund"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Etkinlik",
+   "time": "20:00",
+   "t": "Saffet Emre Tonguç’la Saray ve Müze Geceleri",
+   "p": "Zorlu PSM · Sky Lounge",
+   "d": "Dear New Year Vol.2 kapsamında, tadım eşliğinde bir söyleşi: Saffet Emre Tonguç yedi saray ve müzeye yaptığı gece ziyaretlerini, anekdotları ve öne çıkan eserleri anlatıyor.",
+   "u": "https://www.oggusto.com/lifestyle/etkinlik/istanbul-etkinlikleri"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:30",
+   "t": "Aydınlıkevler (tiyatro)",
+   "p": "Maximum UNIQ Hall, Sarıyer",
+   "d": "Serdar Biliş’in yönettiği, 1970’lerde geçen bir anneanne-torun hikâyesi; başrollerde Demet Akbağ ve Salih Bademci.",
+   "u": "https://cherricherri.com/tr/etkinlik/aydinlikevler-istanbul-2026-12-14-z2hyzzymzkk5levve"
+  },
+  {
+   "k": "Sergi",
+   "time": "09–19",
+   "t": "Bir Neslin Yükselişi",
+   "p": "İş Sanat Kibele, Beşiktaş",
+   "d": "Erken Cumhuriyet döneminde devlet bursuyla yurt dışına gönderilen öğrencileri anlatan sergi; 7 Mart 2027’ye kadar, pazartesi dahil her gün açık.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "12–20",
+   "t": "Sevan Bıçakçı · İkinci Bakış",
+   "p": "Galataport İstanbul, Karaköy",
+   "d": "Mücevher tasarımcısı Sevan Bıçakçı’nın işlerine retrospektif bakış; her gün 12:00–20:00 açık, 29 Aralık’a kadar.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "10–18",
+   "t": "Köklenme / Rooting",
+   "p": "Galeri 77 Şarap İskelesi, Karaköy",
+   "d": "Galerinin 38 sanatçısını bir araya getiren karma sergi; pazartesi–cumartesi 10:00–18:00, 9 Ocak 2027’ye kadar.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  }
+ ],
+ "mz": [
+  {
+   "id": "led-zeppelin-kursun-balon",
+   "konu": "Led Zeppelin",
+   "t": "Adı “kurşun balon” şakasından geliyor",
+   "s": "Grup 1968’de Londra’da New Yardbirds adıyla kuruldu ama Chris Dreja’nın ihtarnamesiyle adını değiştirmek zorunda kaldı. Bir anlatıma göre Keith Moon ve John Entwistle, böyle bir süper grubun “kurşun balon gibi” (lead balloon) çakılacağını söyledi; menajer Peter Grant “leed” okunmasın diye “a” harfini attırdı, balon da zeplin oldu.",
+   "u": "https://en.wikipedia.org/wiki/Led_Zeppelin",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "oasis-isim-inspiral-carpets-posteri",
+   "konu": "Oasis",
+   "t": "Oasis adı bir tur posterinden çıktı",
+   "s": "Grup 1990’da “The Rain” adıyla başladı. Liam Gallagher katılınca, Noel’le paylaştığı yatak odasındaki Inspiral Carpets tur posterinde gördüğü Swindon’daki Oasis Leisure Centre’dan esinlenip adı Oasis yapmayı önerdi. O sırada Inspiral Carpets’ın roadie’si olan Noel, 14 Ağustos 1991’deki ilk konserden sonra gruba katıldı.",
+   "u": "https://en.wikipedia.org/wiki/Oasis_(band)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "duran-duran-barbarella-kotu-adam",
+   "konu": "Duran Duran",
+   "t": "Adını Barbarella’daki kötü adamdan aldı",
+   "s": "Duran Duran 1978’de Birmingham’da Nick Rhodes, John Taylor ve Stephen Duffy tarafından kuruldu. Adını 1968 yapımı bilimkurgu filmi Barbarella’da Milo O’Shea’nın canlandırdığı “Dr. Durand Durand” karakterinden aldı; isim, film 20 Ekim 1978’de BBC’de yayınlandıktan bir gün sonra konuldu.",
+   "u": "https://en.wikipedia.org/wiki/Duran_Duran",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "guns-n-roses-iki-grubun-adi",
+   "konu": "Guns N’ Roses",
+   "t": "İki grubun adının birleşimi",
+   "s": "Guns N’ Roses adı, iki önceki grup olan L.A. Guns ile Hollywood Rose’un adlarının birleştirilmesiyle ortaya çıktı. İsim 1984 sonunda aslında bir plak şirketi için düşünülmüştü; grup Mart 1985’te Los Angeles’ta Axl Rose, Izzy Stradlin ve Tracii Guns’ın da aralarında olduğu bu iki grubun üyeleriyle kuruldu.",
+   "u": "https://en.wikipedia.org/wiki/Guns_N%27_Roses",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "coldplay-onceki-adlar-starfish",
+   "konu": "Coldplay",
+   "t": "Coldplay’den önce “Big Fat Noises” ve “Starfish”",
+   "s": "Chris Martin ve Jonny Buckland Eylül 1996’da University College London’daki ilk haftalarında tanıştı. Grup 1997’de Big Fat Noises, 1998’de ilk konserini verdiği Starfish adlarını kullandı. Coldplay adı, UCL öğrencisi arkadaşları Tim Crompton’un Philip Horky’nin “Child’s Reflections, Cold Play” kitabında bulduğu isimden geliyor.",
+   "u": "https://en.wikipedia.org/wiki/Coldplay",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "oz-buyucusu-yakut-ayakkabilar-gumus",
+   "konu": "Oz Büyücüsü (1939)",
+   "t": "Kitapta ayakkabılar gümüştü",
+   "s": "L. Frank Baum’un 1900 tarihli romanında Dorothy’nin ayakkabıları gümüştü. 1939 filminde üç şeritli Technicolor’dan yararlanmak için kırmızıya çevrildi; fikir senarist Noel Langley’ye atfediliyor, tasarım MGM’den Gilbert Adrian’ın. Bir çift Aralık 2024’te Heritage Auctions’ta primlerle 32,5 milyon dolara satıldı.",
+   "u": "https://en.wikipedia.org/wiki/Ruby_slippers",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "friends-ilk-adi-insomnia-cafe",
+   "konu": "Friends",
+   "t": "Dizinin ilk adı “Insomnia Cafe”ydi",
+   "s": "David Crane ve Marta Kauffman’ın dizisi önce Insomnia Cafe olarak geliştirildi, pilot senaryoda Friends Like Us adını taşıdı, NBC ise bir ara Six of One’a çevirdi. Dizi 22 Eylül 1994’te Friends adıyla başladı ve 6 Mayıs 2004’e kadar 10 sezon, 236 bölüm sürdü.",
+   "u": "https://en.wikipedia.org/wiki/Friends",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "psycho-sifon-sahnesi-1960",
+   "konu": "Sapık / Psycho (1960)",
+   "t": "ABD ana akımında ilk sifon çeken tuvalet",
+   "s": "Hitchcock’un Psycho’sunda bir tuvaletin sifonunun çekildiği görülür; Wikipedia’ya göre o dönem ABD’de ana akım sinema ve televizyonda sifonu çekilen bir tuvalet hiç gösterilmemişti. Yaklaşık üç dakikalık ünlü duş sahnesi 17–23 Aralık 1959 arasında, tam bir haftada çekildi.",
+   "u": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "jurassic-park-t-rex-kukremesi-yavru-fil",
+   "konu": "Jurassic Park (1993)",
+   "t": "T. rex’in kükremesinde yavru fil var",
+   "s": "Ses tasarımcısı Gary Rydstrom T. rex kükremesini aslan kükremesi, kaplan hırlaması, yavru fil çığlığı ve timsah seslerini karıştırarak yaptı; hırıltıları erkek bir koaladan, nefesi bir balinanın nefes deliğinden geliyor. Velociraptor için 20–30 hayvan sesi kullanıldı. Film 1993’te çıktı ve 1 milyar doları aştı.",
+   "u": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "aslan-kral-hamlet-calisma-adi",
+   "konu": "Aslan Kral (1994)",
+   "t": "Çalışma adı “King of the Jungle”dı",
+   "s": "Aslan Kral’ın çalışma adı King of the Jungle’dı; daha önceki taslaklar King of the Kalahari ve King of the Beasts adını taşıyordu. Hikâye Shakespeare’in Hamlet’i ile Yusuf ve Musa anlatılarından besleniyor. 24 Haziran 1994’te vizyona giren film dünya çapında yaklaşık 979 milyon dolar hasılat yaptı.",
+   "u": "https://en.wikipedia.org/wiki/The_Lion_King",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "anglo-zanzibar-savasi-38-dakika",
+   "q": "Tarihin en kısa savaşı yaklaşık ne kadar sürdü?",
+   "c": [
+    "38 dakika",
+    "6 saat",
+    "3 gün",
+    "2 hafta"
+   ],
+   "a": "38 dakika",
+   "s": "İngiltere ile Zanzibar arasındaki savaş 27 Ağustos 1896’da yerel saatle yaklaşık 09:02’den 09:40’a kadar sürdü; kaynaklar 38 ile 45 dakika arasında farklı süreler veriyor. Yaklaşık 500 Zanzibarlı öldü ya da yaralandı, İngiliz tarafında ise yalnızca bir astsubay ağır yaralandı.",
+   "u": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "tardigrad-uzay-boslugu-foton-m3",
+   "q": "Yarım milimetrelik hangi hayvan uzay boşluğunda 10 gün kalıp hayatta kaldı?",
+   "c": [
+    "Karınca",
+    "Tardigrad (su ayısı)",
+    "Hamamböceği",
+    "Salyangoz"
+   ],
+   "a": "Tardigrad (su ayısı)",
+   "s": "2007’deki FOTON-M3 görevinde kurutulmuş tardigradlar 10 gün uzay boşluğuna bırakıldı; yalnız boşluk onları belirgin şekilde etkilemedi, ama güneşin UV ışığı çoğunu öldürdü. Genelde 0,5 mm boyundaki bu hayvanlar kuru hâlde −272 °C ile +149 °C arasına kısa süre dayanabiliyor.",
+   "u": "https://en.wikipedia.org/wiki/Tardigrade",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "oxford-aztek-tenochtitlan-yasi",
+   "q": "Hangisi daha eski: Oxford Üniversitesi mi, Aztek başkenti Tenochtitlan mı?",
+   "c": [
+    "Oxford Üniversitesi",
+    "Tenochtitlan"
+   ],
+   "a": "Oxford Üniversitesi",
+   "s": "Oxford’da öğretim yapıldığına dair kanıtlar 1096’ya kadar uzanıyor; bu onu İngilizce konuşulan dünyanın en eski üniversitesi yapıyor. Aztek başkenti Tenochtitlan ise 1325’te kuruldu, yani Oxford’dan iki yüzyıldan fazla sonra.",
+   "u": "https://en.wikipedia.org/wiki/University_of_Oxford",
+   "src": "Wikipedia (EN) · Oxford ve Tenochtitlan"
+  },
+  {
+   "id": "cilek-botanik-olarak-dut-degil",
+   "q": "Doğru mu yanlış mı: Çilek botanik olarak bir “berry” (üzümsü meyve) değildir.",
+   "c": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "a": "Doğru",
+   "s": "Botanikte çilek bir “toplu yalancı meyve” (aggregate accessory fruit) sayılıyor, çünkü etli kısmı çiçek tablasından gelişiyor. Dışındaki tohum sandığımız küçük noktaların her biri aslında içinde tohum taşıyan ayrı bir meyve: achene (kuru tek tohumlu meyve).",
+   "u": "https://en.wikipedia.org/wiki/Strawberry",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "avokado-tek-tohumlu-berry",
+   "q": "Botanik olarak avokado ne tür bir meyvedir?",
+   "c": [
+    "Sert çekirdekli (drupe)",
+    "Tek tohumlu üzümsü meyve (berry)",
+    "Kabuklu yemiş",
+    "Sebze"
+   ],
+   "a": "Tek tohumlu üzümsü meyve (berry)",
+   "s": "Avokado, botanik olarak tohumu saran iç katmanı neredeyse görünmeyen, tek tohumlu bir üzümsü meyve (berry) olarak tanımlanıyor. Kocaman çekirdeğine rağmen şeftali ya da kiraz gibi sert çekirdekli (drupe) meyvelerden sayılmıyor.",
+   "u": "https://en.wikipedia.org/wiki/Avocado",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "rockets-san-diego-kurulus-1967",
+   "tip": "Takım",
+   "konu": "Houston Rockets",
+   "t": "Rockets aslında San Diego’da doğdu",
+   "s": "Rockets 1967’de San Diego Rockets adıyla kuruldu; ad, şehrin “hareket hâlindeki şehir” temasını ve General Dynamics’in Atlas füzesi çalışmalarını onurlandıran bir yarışmayla seçildi. Takım 1971’de 5,6 milyon dolara satılıp Houston’a taşındı; uzay endüstrisiyle tanınan Houston’da isim daha da anlam kazandı.",
+   "u": "https://en.wikipedia.org/wiki/Houston_Rockets",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kareem-alti-mvp-rekoru",
+   "tip": "Oyuncu",
+   "konu": "Kareem Abdul-Jabbar",
+   "t": "Rekor 6 MVP ödülü",
+   "s": "Kareem Abdul-Jabbar Bucks ve Lakers’ta geçen 20 sezonunda (1969–1989) rekor 6 MVP ödülü ve 6 şampiyonluk kazandı. “Skyhook” atışıyla bilinen oyuncunun 38.387 sayılık kariyer rekoru, 7 Şubat 2023’te LeBron James geçene kadar yaklaşık 34 yıl ayakta kaldı.",
+   "u": "https://en.wikipedia.org/wiki/Kareem_Abdul-Jabbar",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "curry-402-ucluk-oybirligi-mvp",
+   "tip": "Oyuncu",
+   "konu": "Stephen Curry",
+   "t": "Bir sezonda 402 üçlük",
+   "s": "Stephen Curry 2015–16 normal sezonunda 402 üçlükle rekor kırdı ve NBA tarihinde oy birliğiyle seçilen ilk MVP oldu. Aynı sezon Golden State Warriors 73 galibiyet 9 mağlubiyetle sezonu tamamladı.",
+   "u": "https://en.wikipedia.org/wiki/Stephen_Curry",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

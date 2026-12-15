@@ -26,3 +26,6 @@ Biletix, Passo, Bubilet, Mobilet; İKSV; mekânların kendi siteleri (Zorlu PSM,
 
 ## Çıktı
 `docs/ortak-icerik-formati.md` formatında `content/<tarih>/istanbul.json`. Tüm metinler Türkçe.
+
+## Dil
+Metinleri İngilizceden kelime kelime çevirme; anlamı doğal Türkçeyle yaz. Kurallar ve örnekler: `docs/turkce-dil-rehberi.md`.

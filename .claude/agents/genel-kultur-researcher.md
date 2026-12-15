@@ -32,3 +32,6 @@ Araştırmaya başlamadan **`data/bilgi-gecmisi.json`** dosyasını oku. Oradaki
 "sn": [{"id":"…","konu":"Jaws (1975)","t":"…","s":"…","u":"https://…","src":"…"}],
 "gb": [{"id":"ahtapot-uc-kalp","q":"Bir ahtapotun kaç kalbi var?","c":["1","2","3","8"],"a":"3","s":"…","u":"https://…","src":"…"}]
 ```
+
+## Dil
+Metinleri İngilizceden kelime kelime çevirme; anlamı doğal Türkçeyle yaz. Kurallar ve örnekler: `docs/turkce-dil-rehberi.md`.

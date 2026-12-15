@@ -39,6 +39,10 @@ Kurallar:
 - `priority`: 1 = mutlaka oku, 2 = ilginç, 3 = arşiv.
 - Görsellerde telif sahibine kaynak verilir; görsel dosyası indirilmez, link verilir.
 
+## Dil: doğal Türkçe, çeviri kokmasın
+
+Tüm metinler kaynaktaki anlamı aktaran doğal Türkçeyle yazılır; kelime kelime çeviri yapılmaz. Kurallar, terim listesi, anadil kontrolü ve önce/sonra örnekleri: `docs/turkce-dil-rehberi.md`.
+
 ## Özet kuralı: kaynağa gitmeden ana bilgi
 
 hilal "Kaynağa git"e tıklamadan haberin ne olduğunu, somut detaylarını ve kendisi için ne anlama geldiğini okuyabilmeli. Başlık + tek genel cümle yetmez.

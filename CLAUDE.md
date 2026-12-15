@@ -12,6 +12,12 @@ Bu repo hilal'in (İstanbul'da yaşayan UI/UX tasarımcı) günlük sitesini ve 
   - `ist` öğelerinde `d`: etkinlik ne (sanatçı/yönetmen, tür, içerik), kaynakta varsa bilet/fiyat/son gün.
 - Ayrıntı ve örnek: `docs/ortak-icerik-formati.md` > "Özet kuralı".
 
+## Türkçe: çeviri değil, doğal Türkçe
+- Kaynaklar İngilizce olsa da metin kelime kelime çevrilmez; anlam aktarılır ve bir Türk editörün yazacağı gibi doğal Türkçe yazılır (Türkçe söz dizimi, kısa cümleler, birebir deyim/fiil çevirisi yok, gereksiz edilgen yok).
+- Yerleşik Türkçe terimi kullan; ürün/özellik adları ve Türkçesi oturmamış terimler orijinal kalır.
+- Yayından önce her metni İngilizceye bakmadan baştan oku (anadil kontrolü) ve takılan cümleyi yeniden kur.
+- Ayrıntı, örnek listesi ve önce/sonra örnekleri: `docs/turkce-dil-rehberi.md`. Bu kurala bütün alanlar (`t`, `s`, `k`, `w`, `d`, `tr`, `q`, NBA metinleri) dahil.
+
 ## Genel kültür, garip bilgiler, NBA bilgi köşesi (her gün zorunlu)
 - `mz`: 5 müzik genel kültür bilgisi (gruplar, şarkılar, üyeler). `sn`: 5 sinema & dizi bilgisi. `gb`: 5 garip bilgi, tahmin sorusu biçiminde (`q`, `c` şıklar, `a` cevap, `s` açıklama). `nf`: 3 NBA oyuncu/takım bilgisi, **ilki Houston Rockets**.
 - Ayrıntı: `.claude/agents/genel-kultur-researcher.md` ve `.claude/agents/nba-researcher.md`.

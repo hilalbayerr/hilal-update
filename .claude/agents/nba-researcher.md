@@ -27,3 +27,6 @@ nba.com (skorlar, puan durumu, highlights), ESPN, The Athletic, Basketball-Refer
 
 ## Çıktı
 `docs/ortak-icerik-formati.md` formatında `content/<tarih>/nba.json`. Tüm metinler Türkçe.
+
+## Dil
+Metinleri İngilizceden kelime kelime çevirme; anlamı doğal Türkçeyle yaz. Kurallar ve örnekler: `docs/turkce-dil-rehberi.md`.

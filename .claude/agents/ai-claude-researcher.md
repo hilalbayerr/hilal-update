@@ -24,3 +24,6 @@ hilal kaynağa gitmeden ana bilgiyi okuyabilmeli. Her öğenin kaynağını WebF
 
 ## Çıktı
 `docs/ortak-icerik-formati.md` içindeki JSON formatında, orkestratörün verdiği yola (`content/<tarih>/ai.json`) yaz. Tüm metinler Türkçe.
+
+## Dil
+Metinleri İngilizceden kelime kelime çevirme; anlamı doğal Türkçeyle yaz. Kurallar ve örnekler: `docs/turkce-dil-rehberi.md`.

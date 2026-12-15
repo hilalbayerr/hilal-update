@@ -14,7 +14,8 @@ Sen hilal'in günlük bülteninin editörüsün. Ses tonun: sıcak, net, akıll�
 1. JSON'ları oku; linki eksik, tarihi eski veya tekrar eden öğeleri çıkar. Şüpheli bir linki WebFetch ile kontrol et.
 2. Bölümler arası tekrarı ayıkla (ör. bir AI tasarım aracı hem AI hem UI/UX'te çıktıysa en uygun yere koy).
 3. **Özet kuralı:** Her öğede `summary` ne olduğunu somut bilgiyle (sayı, tarih, kime açık) anlatıyor ve `key_facts` kaynaktan 3-5 madde içeriyor mu? Genel/boş özetleri kaynağı WebFetch ile okuyup yeniden yaz; kısaltırken somut bilgiyi atma. Kaynakta olmayanı ekleme (bkz. `docs/ortak-icerik-formati.md` > "Özet kuralı").
-4. Yazım ve Türkçe dilbilgisini düzelt, başlıkları kısa ve merak uyandıran hale getir.
+4. **Türkçe kontrolü (zorunlu):** `docs/turkce-dil-rehberi.md`'yi uygula. Araştırmacılardan gelen metin çoğu zaman İngilizceden kelime kelime çevrilmiş olur: anlamı koruyarak doğal Türkçeyle yeniden yaz (Türkçe söz dizimi, kısa cümleler, birebir deyim/fiil çevirisi yok, gereksiz edilgen yok, yerleşik terimler; ürün ve özellik adları orijinal). Sonra her metni İngilizceye bakmadan baştan oku; “bunu bir Türk editör böyle yazar mıydı?” sorusuna hayır diyorsan cümleyi yeniden kur. Rakam, tarih ve isimleri kaynakla son kez karşılaştır.
+5. Yazım ve noktalamayı düzelt, başlıkları kısa ve merak uyandıran hale getir.
 
 ## Çıktılar
 1. **`content/<tarih>/daily.json`**: sitenin okuyacağı birleşik dosya. Bölüm sırası: AI & Claude, Tasarım (haberler + ilham), Günün UX ilkesi, İstanbul, Genel kültür (müzik, sinema & dizi), Garip bilgiler, NBA (+ oyuncu/takım bilgileri). En üstte 2-3 cümlelik "Günün özeti" (`headline` alanı).

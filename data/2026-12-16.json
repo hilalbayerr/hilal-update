@@ -1,0 +1,439 @@
+{
+ "edition": "2026-12-16",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude Code'la artık sesli konuşabiliyorsun",
+   "s": "Anthropic 15 Aralık'ta Claude Code'a sesli sohbeti beta olarak ekledi. Web'de ve masaüstü uygulamasında bir oturum açıp “Talk to Claude”a basınca Claude'la konuşarak çalışabiliyorsun; Claude istediğini yapıp sana sesli olarak durumu anlatıyor. Pro, Max, Ultra ve Team planlarında açık.",
+   "k": [
+    "Özellik Claude Code'un web ve masaüstü sürümlerinde çalışıyor.",
+    "Hem bulutta hem de kendi bilgisayarındaki oturumlarda kullanılabiliyor.",
+    "Başlatmak için oturumda “Talk to Claude” seçeneğine basman yeterli.",
+    "Pro, Max, Ultra ve Team planlarında beta; duyuruda Enterprise ve ücretsiz plan geçmiyor.",
+    "Kurulum ayrıntıları masaüstü belgelerindeki “Talk to Claude in a voice call” bölümünde."
+   ],
+   "w": "Ekranda tasarımla uğraşırken elini klavyeye götürmeden Claude'a kod değişikliği yaptırabilirsin.",
+   "src": "Claude değişiklik günlüğü · 15 Aralık",
+   "u": "https://claude.com/changelog/voice-conversations-in-claude-code"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude Code artık MCP sunucularından gelen olaylara tepki verebiliyor",
+   "s": "15 Aralık'ta duyurulan MCP events betasıyla Claude Code, olay yayınlayan MCP sunucularına abone olup bir olay geldiğinde kendiliğinden harekete geçebiliyor. Anthropic'in verdiği örnek, bir derlemenin bitmesi. Özellik isteğe bağlı ve şimdilik Pro, Max ve Ultra planlarında.",
+   "k": [
+    "Açmak için Claude Code v2.1.345 veya üstünü yerel terminalde CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 ortam değişkeniyle başlatmak gerekiyor.",
+    "Yalnızca olay sunan MCP sunucularıyla çalışıyor.",
+    "Özellik beta; Anthropic davranışın değişebileceğini söylüyor.",
+    "Geri bildirim, claude-code GitHub deposunda açılan bir issue ile isteniyor."
+   ],
+   "w": "Figma ya da derleme araçlarından gelen bir sinyalle Claude'un işi kendiliğinden devralması, tasarım-kod akışında bekleme süresini kısaltabilir.",
+   "src": "Claude değişiklik günlüğü · 15 Aralık",
+   "u": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+  },
+  {
+   "lab": "Claude",
+   "t": "Kurumsal Claude Desktop'ta Design ve Slides genel kullanıma açıldı",
+   "s": "Claude'la tasarım (ör. wireframe) ve sunum hazırlama, 15 Aralık itibarıyla kuruluşların kendi altyapısında yönettiği Claude Desktop (3P) kurulumlarında da genel kullanıma açıldı. Çıktı doğrudan artifact içinde düzenlenebiliyor; yöneticiler markanın renk, tipografi ve logo kurallarını içeren bir tasarım sistemini Claude'a verebiliyor. Aynı gün profiller ve kullanıcı adları da Ultra'nın yanı sıra Max planına geldi.",
+   "k": [
+    "Yöneticiler Enterprise Admin Console'da Organization settings > Desktop 3P > Capabilities altından önce Artifacts'ı, sonra Design ve/veya Slides'ı açıyor.",
+    "Tasarım sistemi kuruluşa eklenti (plugin) olarak paylaşılabiliyor.",
+    "Kullanıcılar kendi tasarım sistemlerini Settings > Design systems'ten ekleyebiliyor.",
+    "Profiller ve kullanıcı adları (beta) artık Max abonelerine de açık.",
+    "Bir gün önce ayrı claude.ai/design sitesi kapanmış, Claude Design sohbetin içine taşınmıştı."
+   ],
+   "w": "Şirket bilgisayarında çalışsan bile marka kurallarına uyan wireframe ve sunumları aynı sohbetten çıkarabilirsin.",
+   "src": "Claude değişiklik günlüğü · 15 Aralık",
+   "u": "https://claude.com/changelog/design-and-slides-desktop-3p-generally-available"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "OpenAI Skydive: ChatGPT Mac'i gerçek zamanlı kullanıyor",
+   "s": "OpenAI 14 Aralık'ta, ChatGPT masaüstü uygulamasına ekranını görüp bilgisayarını gerçek zamanlı kullanan Skydive'ı ekledi. Yazarak ya da konuşarak komut veriyorsun, çalışırken izleyip istediğin an yönünü değiştirebiliyorsun. OpenAI'ye göre mevcut bilgisayar kullanımı özelliğinden 17 ila 26 kat hızlı; şimdilik yalnızca macOS'ta.",
+   "k": [
+    "OSWorld 2.1 testinde görevler 11 dakika yerine yaklaşık 2 dakikada, benzer doğrulukla bitti.",
+    "Pro kullanıcılarına (AEA, Birleşik Krallık ve İsviçre hariç) ve tüm Business Premium kullanıcılarına açılıyor; Windows desteği yakında.",
+    "Haftalık kullanım planına göre değişiyor: Pro 100'de yaklaşık 5, Pro 200'de yaklaşık 10 saat.",
+    "Ekran görüntüsü, video ve mikrofon sesi saklanmıyor; mesaj gönderme ya da dosya silme gibi adımlardan önce birkaç saniye duraklıyor.",
+    "Escape'e iki kez basarak ya da ekrandaki düğmeyle durdurulabiliyor."
+   ],
+   "w": "Türkiye'den Pro ile hemen denenebilir; Figma'da tekrar eden düzenleme işlerini sesli komutla devretmenin ilk ciddi örneklerinden biri.",
+   "src": "OpenAI · 14 Aralık",
+   "u": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Google'dan sabah özeti hazırlayan Gemini ajanı ve Gemini 4 Live",
+   "s": "Google 14 Aralık'ta Gemini uygulamasına ayrı bir “Agent” sekmesi ekledi: ajan Gmail, Takvim, Drive ve Fotoğraflar'a bağlanıp her sabah kişisel bir özet hazırlıyor, arka planda web görevleri yürütüyor. Yeni Gemini 4 Live modeliyle gelen sesli ve görüntülü mod ise 70'ten fazla dilde dünya genelinde Android ve iOS'a açılıyor. Ajan şimdilik ABD, Kanada, Avustralya ve Güney Kore'de.",
+   "k": [
+    "Ajan, gün içinde acil bir şey olmadıkça sessiz kalıyor; öncelikleri, takvim çakışmalarını ve önemli e-postaları sabah özetinde topluyor.",
+    "Arka plan görevleri Google Cloud'da donanımla yalıtılmış sanal makinelerde çalışıyor; mesaj gönderme ya da satın alma gibi kritik adımlar onay istiyor.",
+    "Gemini 4 Live'da kamerayı gösterip ya da ekranı paylaşıp bir görev başlatılıyor; telefonu kilitlesen de görev sürüyor.",
+    "Diğer ülkelere ajanın gelecek yılın başında gelmesi bekleniyor; Gemini 4 Live şimdiden her yerde."
+   ],
+   "w": "Gemini 4 Live Türkiye'de de kullanılabildiği için ekran paylaşıp tasarım karşılaştırmalarını doğrudan Docs'a kaydettirmeyi bugün deneyebilirsin.",
+   "src": "The Decoder · 14 Aralık",
+   "u": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Kling 4.5 Preview: tek seferde 45 saniyelik video",
+   "s": "Kuaishou'nun Kling AI'ı 14 Aralık'ta Kling 4.5 Preview'ü yayınladı; aboneler artık tek seferde 3 ila 45 saniyelik video üretebiliyor. Yeni Draft Mode önce ucuz 480p önizleme çıkarıyor, beğenilen çekimler sonra 1080p'de işleniyor. Model metinden ve görselden video üretiyor.",
+   "k": [
+    "Altı farklı en-boy oranı destekleniyor.",
+    "Kamera hareketi, karmaşık aksiyon ve yüz ifadesi, duraklama, beden dili gibi oyunculuk ayrıntıları iyileştirildi.",
+    "Çekim sırası, bakış açısı ve anlatı temposu komutla kontrol edilebiliyor.",
+    "Çok dilli diyalog, dudak senkronu, aksan ve sahneye uygun müzik ile ses efekti destekleniyor.",
+    "Kling'e göre platform 100 milyondan fazla kullanıcıya ve 50 bin kurumsal müşteriye ulaştı."
+   ],
+   "w": "Portfolyo ya da sunum için hareketli konsept videolarını önce ucuz taslakla deneyip sonra yüksek çözünürlükte almak maliyeti düşürür.",
+   "src": "TechNode · 15 Aralık",
+   "u": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "Ajanlı arayüzlerde “Onayla” düğmesi yetmez",
+   "s": "SAP'nin Tasarım Direktörü Arin Bhowmick 15 Aralık'ta UX Collective'de, insan denetimli AI'ın çoğu zaman yalnızca denetim görüntüsü verdiğini yazdı. Claude Code kullanıcılarının izin isteklerinin yüzde 97'sini onayladığı verisini örnek gösteriyor. Ona göre denetim tek tıklık onay değil, ürünün içine yerleştirilmiş bir karar verme süreci olmalı.",
+   "k": [
+    "Ajan işe başlamadan hedefi ve sınırları teyit etmeli, tıpkı bir tasarım eleştirisinin brief'le başlaması gibi.",
+    "Yalnızca geri alınamaz, pahalı ya da başkalarını etkileyen adımlarda durup sormalı; gerisi kolayca geri alınabilmeli.",
+    "Kullanıcı ajanı her an, her cihazdan durdurabilmeli ya da yönlendirebilmeli.",
+    "Kritik kurallar ajanın hafızasına bırakılmamalı, ürün tarafından uygulanmalı.",
+    "Ajanın kullanıcıyı ne sıklıkla bölebileceği bir “kesinti bütçesi”yle sınırlanmalı."
+   ],
+   "w": "AI ajanlı bir ürün tasarlıyorsan onay akışlarını bu beş maddeyle hemen gözden geçirebilirsin.",
+   "src": "UX Collective · 15 Aralık",
+   "u": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Prompt kutusu yeni komut satırı: AI özellikleri neden bulunamıyor",
+   "s": "Kai Wong 15 Aralık'ta UX Collective'de, AI özelliklerinin büyük kısmının kullanıcılar varlığından haberdar olmadığı için kullanılmadığını anlatıyor. CIO'nun aktardığı bir Banyan Software anketine göre AI özelliği ekleyen şirketlerin yüzde 51'i, müşterilerinin dörtte birinden azının bu özellikleri kullandığını söylüyor. Yazar boş bir prompt kutusunu eski komut satırının dönüşü olarak görüyor.",
+   "k": [
+    "Jakob Nielsen'in araştırmasında AutoCAD kullanıcıları ortalama 367 komut tahmin edebilmiş; programda yaklaşık 2.000 komut var.",
+    "Yazara göre bulunamayan bir özellik “sıfır dolar kazandırır”; keşfedilebilirlik doğrudan gelire dokunuyor.",
+    "Başlıktaki 40 yıllık çözüm, hikâyelerle özelliği tanıtmaya işaret ediyor.",
+    "Kapak görseli 1986'nın yeşil ekran komut satırıyla 2026'nın prompt kutusunu yan yana koyuyor."
+   ],
+   "w": "Tasarladığın AI özelliklerinde boş bir giriş alanı yerine örnek komutlar ve öneri kartlarıyla keşfedilebilirliği artırmak için iyi bir dayanak.",
+   "src": "UX Collective · 15 Aralık",
+   "u": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "It's Nice That okurları yılın 25 marka kimliğini seçti",
+   "s": "It's Nice That 14 Aralık'ta, okurlarının seçtiği 2026'nın en iyi 25 marka kimliği hikâyesini yayınladı. Listenin başında Porto Rocha'nın Tinder için yaptığı, markanın yaklaşık on yıl sonraki ilk yenilenmesi var. Onu JKR'ın KFC'si, Six Frost'un Rapha'sı, Blanca Doba'nın Bare Earth kimliği ve Apple Music'in yenilenmesi izliyor.",
+   "k": [
+    "Liste editörlerin değil, okurların seçimiyle oluştu.",
+    "Sayfada sıralama açıkça numaralandırılmıyor, ilk beş listedeki sırayla veriliyor.",
+    "Tinder'ın yenilenmesi, markanın yaklaşık on yıldır ilk büyük kimlik değişikliği.",
+    "Toplam 25 marka hikâyesi derlendi."
+   ],
+   "w": "Yılın en çok konuşulan kimlik çalışmalarını tek listede görüp kendi moodboard'una ekleyebilirsin.",
+   "src": "It's Nice That · 14 Aralık",
+   "u": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Figma'da hazır bağlayıcılar artık Community'de",
+   "s": "Figma 14 Aralık'ta öne çıkan bağlayıcıları (connector) Figma Community'de aranabilir ve gezilebilir hale getirdi. Bağlayıcılar diğer araçlardan bağlamı Figma ajanının çalışmasına taşıyor ve güncellemeleri geri gönderebiliyor. Design, FigJam, Slides, Specs ve Make'in hepsinde çalışıyor.",
+   "k": [
+    "Denemek için bağlayıcının Community sayfasında “Try in”e basıp bir Figma dosyası seçmek yeterli; ilk seferde ilgili servise giriş yapılıyor.",
+    "Ajan sohbetinden de eklenebiliyor: + > Connectors > Manage.",
+    "Aynı gün Figma, IP kısıtlı servislerin izin listesine eklenebilmesi için giden IP aralıklarını da yayınladı; bu tüm planlarda geçerli.",
+    "Sürüm notunda bağlayıcılar için plan kısıtı belirtilmiyor."
+   ],
+   "w": "Jira, Notion gibi araçlardaki bağlamı Figma ajanına doğrudan verip brief'i elle kopyalamaktan kurtulabilirsin.",
+   "src": "Figma sürüm notları · 14 Aralık",
+   "u": "https://releasebot.io/updates/figma"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Figma ajanı artık prototip kurabiliyor, hareket değişkenleri geldi",
+   "s": "Figma 10 Aralık'ta prototiplemeye AI desteği ekledi: Figma ajanı karelerden bağlantılarıyla birlikte prototip kurabiliyor, mevcut prototipleri düzenleyebiliyor ve etkileşimli bileşen setleri oluşturabiliyor. Figma'nın MCP sunucusu sayesinde Codex ve Cursor gibi dış ajanlar da prototip okuyup düzenleyebiliyor ve etkileşimleri koda dönüştürebiliyor.",
+   "k": [
+    "Yeni hareket değişkenleri (motion variables) bir etkileşimin süresini, yumuşatmasını ve gecikmesini belirliyor.",
+    "Prototipe bırakılan hareket örnekleri (motion instances) tetikleyici gerekmeden otomatik oynayıp döngüye giriyor.",
+    "Dış ajanlar MCP üzerinden bağlantılı prototipleri oluşturabiliyor, okuyabiliyor ve düzenleyebiliyor.",
+    "Sürüm notunda hangi planlara açık olduğu belirtilmiyor."
+   ],
+   "w": "Tekrarlayan prototip bağlantılarını ajana bırakıp animasyon zamanlamalarını değişkenlerle tutarlı yönetebilirsin.",
+   "src": "Figma sürüm notları · 10 Aralık",
+   "u": "https://releasebot.io/updates/figma"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "NN/g: UX'te AI kullanımı için 6 temel yetkinlik",
+   "s": "Nielsen Norman Group'tan Tanner Kohler 11 Aralık'ta, AI'ı sık kullanmanın onu iyi kullanmak anlamına gelmediğini söyleyerek UX profesyonelleri için altı yetkinlik tanımladı: doğru görevi seçmek, doğru aracı seçmek, doğru bağlamı vermek, işi ajanlara devretmek, ajanları başarıya hazırlamak ve AI'ın işini kontrol etmek. Her bölüm küçük bir “başlamak için” adımıyla bitiyor.",
+   "k": [
+    "Görevleri ne sıklıkla yapıldıklarına ve ne kadar hassasiyet istediklerine göre haritala; önce sık yapılan, düşük hassasiyetli işleri otomatikleştir.",
+    "Planlama için güçlü, uygulama için daha hafif modeller kullanarak token tasarrufu yap.",
+    "Prompt mühendisliğinden bağlam mühendisliğine geç; alakasız bağlam çıktıyı bozabilir.",
+    "Ajanlara yalnızca gereken erişimi ver, süreçleri ve kalite standartlarını tekrar kullanılabilir skill'lere yaz.",
+    "Çıktının sorumluluğu sende; iddiaları kaynakla doğrula, ajan güven kazandıkça manuel kontrolü azalt."
+   ],
+   "w": "Kendi AI iş akışını bu altı başlıkla değerlendirip bu hafta tekrar eden bir görevi ajana devretmeyi deneyebilirsin.",
+   "src": "Nielsen Norman Group · 11 Aralık",
+   "u": "https://www.nngroup.com/articles/ai-ux-getting-started/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 11,
+   "t": "Seri Konum Etkisi",
+   "d": "Kullanıcılar bir dizideki ilk ve son öğeleri en iyi hatırlar. Kavramı Hermann Ebbinghaus ortaya attı; baştakilerin iyi hatırlanmasına ilk olma (primacy), sondakilerin iyi hatırlanmasına yenilik (recency) etkisi deniyor. Ortadaki öğeler hem kısa süreli hem uzun süreli bellekte daha zayıf kalıyor.",
+   "tr": "Bugün bir menüde ya da sekme çubuğunda en önemli iki eylemi en başa ve en sona taşı, daha az kritik olanları ortaya al.",
+   "u": "https://lawsofux.com/serial-position-effect/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "NYK",
+  "an": "Knicks",
+  "hs": 107,
+  "as": 113,
+  "res": "Mağlubiyet",
+  "time": "Son maç · 14 Aralık (ABD) iç saha · dün gece maç yoktu",
+  "venue": "Toyota Center, Houston",
+  "star": "Kevin Durant 27 sayı 9 ribaund · Amen Thompson 26 sayı 17 ribaund 6 asist · Knicks’te Mikal Bridges 30 sayı · sıradaki maç: Bucks, Toyota Center, 17 Aralık Perşembe 04:30 TSİ",
+  "rec": "Sezon: 19 G – 7 M",
+  "u": "https://bleacherreport.com/articles/25545404-knicks-beat-rockets-box-score-stats-highlights-brunson-durant-kat-bridges-top-players",
+  "games": [
+   [
+    "SAS",
+    "CLE",
+    117,
+    113,
+    "Wembanyama 39 sayı"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Etkinlik",
+   "time": "10:00–19:00",
+   "t": "43. İstanbul Kitap Fuarı · Fantastik ve Bilimkurgu Günü",
+   "p": "TÜYAP Fuar ve Kongre Merkezi, Büyükçekmece",
+   "d": "12-20 Aralık'taki fuarın bugünkü tema günü fantastik edebiyat ve bilimkurgu; yarın yaratıcılık ve tasarım günü. 22 ülkeden 56'sı yabancı 710 yayınevi, 150 binden fazla kitap ve 500'ü aşkın etkinlik var. Öğrenci, öğretmen, çocuk, emekli ve engelli ziyaretçiler ücretsiz; en yakın durak Metrobüs Beylikdüzü.",
+   "u": "https://frpnet.net/haberler/edebiyat-haberleri/43-uluslararasi-istanbul-kitap-fuari-2026-basladi"
+  },
+  {
+   "k": "Konser",
+   "time": "19:00",
+   "t": "Terasta Caz · Mert Gider Trio",
+   "p": "İstanbul Kitapçısı Kadıköy, teras",
+   "d": "Her çarşamba düzenlenen caz serisinin bu haftaki konuğu Mert Gider Trio. Kaynakta ücret bilgisi yok.",
+   "u": "https://kultur.istanbul/bu-hafta-istanbulda-neler-var-94/"
+  },
+  {
+   "k": "Konser",
+   "time": "20:30",
+   "t": "Kayhan Kalhor & Erdal Erzincan",
+   "p": "Mall of İstanbul · Moi Sahne, Başakşehir",
+   "d": "İranlı kemençe ustası Kayhan Kalhor ile bağlama virtüözü Erdal Erzincan aynı sahnede. Biletinial'da biletler 877 TL'den başlıyor; fiyatlar değişmiş olabilir.",
+   "u": "https://konserbilet.com/etkinlikler/kayhan-kalhor-and-erdal-erzincan-mall-of-istanbul-biletinial-moi-sahne-2026-12-16-biletinial"
+  },
+  {
+   "k": "Sergi",
+   "time": "Gün boyu",
+   "t": "Mutluluk Garanti!",
+   "p": "Taksim Sanat, Beyoğlu",
+   "d": "Marcus Graf'ın küratörlüğünde 24 çağdaş sanatçı, mutluluğu ve ütopyayı tüketim kültürü üzerinden sorguluyor. Sergi 10 Ocak 2027'ye kadar açık.",
+   "u": "https://kultur.istanbul/bu-hafta-istanbulda-neler-var-94/"
+  },
+  {
+   "k": "Sergi",
+   "time": "Gün boyu",
+   "t": "Manuel Çıtak: Kendine Ait Bir Ada",
+   "p": "İstanbul Modern, Karaköy",
+   "d": "Fotoğrafçı Manuel Çıtak'ın sergisi İstanbul Modern'de 23 Mayıs 2027'ye kadar görülebiliyor.",
+   "u": "https://www.cumhuriyet.com.tr/kultur-sanat/istanbul-da-kultur-ve-sanat-rotasi-bu-haftanin-etkinlikleri-dolu-dolu-2558735"
+  }
+ ],
+ "mz": [
+  {
+   "id": "wham-last-christmas-36-yil-sonra-bir-numara",
+   "konu": "Wham! · Last Christmas",
+   "t": "36 yıl ikinci sırada bekledi",
+   "s": "George Michael'ın yazıp ürettiği “Last Christmas” 3 Aralık 1984'te çıktı ama İngiltere'de Band Aid'in “Do They Know It's Christmas?” şarkısı yüzünden beş hafta 2 numarada kaldı. Listenin zirvesine ancak 1 Ocak 2021'de çıktı; o güne kadar İngiltere'de 1 numara olmamış en çok satan single'dı. 2023 ve 2024'te üst üste iki yıl Noel bir numarası olan ilk şarkı oldu.",
+   "u": "https://en.wikipedia.org/wiki/Last_Christmas",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "u2-feedback-the-hype-okul-ilani",
+   "konu": "U2",
+   "t": "Bir okul panosu ilanıyla kuruldu",
+   "s": "U2, 1976'da Dublin'de 14 yaşındaki Larry Mullen Jr.'ın Mount Temple okulunun panosuna müzisyen arayan bir ilan asmasıyla kuruldu; ilk prova 25 Eylül'de onun mutfağında yapıldı. Grup önce Feedback, sonra The Hype adını kullandı. “U2” adını altı seçenekli bir listeden punk müzisyen Steve Averill önerdi; grup en az sevmediği isim olduğu için seçti. U2'nin 22 Grammy ödülü var.",
+   "u": "https://en.wikipedia.org/wiki/U2",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "saturday-night-fever-24-hafta-bir-numara",
+   "konu": "Bee Gees · Saturday Night Fever",
+   "t": "24 hafta kesintisiz 1 numara",
+   "s": "15 Kasım 1977'de çıkan Saturday Night Fever film müziği, Ocak-Temmuz 1978 arasında ABD listesinde 24 hafta üst üste 1 numarada kaldı ve dünyada 40 milyondan fazla sattı. Bee Gees'in “Stayin' Alive”, “How Deep Is Your Love” ve “Night Fever” şarkılarını içeren albüm, Yılın Albümü Grammy'sini kazanan tek disko albümü. Thriller'a kadar müzik tarihinin en çok satan albümüydü.",
+   "u": "https://en.wikipedia.org/wiki/Saturday_Night_Fever_(soundtrack)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "tarkan-simarik-holly-valance-kiss-kiss",
+   "konu": "Tarkan · Şımarık",
+   "t": "İngilizce cover'ı İngiltere'de 1 numara oldu",
+   "s": "Sezen Aksu'nun sözlerini yazdığı “Şımarık” 1997'de Tarkan'ın Ölürüm Sana albümünde çıktı; Belçika'nın Valonya bölgesinde 1, Fransa, Hollanda, İsveç ve İsviçre'de 3 numaraya yükseldi. Şarkının İngilizce versiyonu “Kiss Kiss”, Holly Valance'ın ilk single'ı olarak 2002'de İngiltere listesine ilk haftasında 143.408 satışla 1 numaradan girdi.",
+   "u": "https://en.wikipedia.org/wiki/%C5%9E%C4%B1mar%C4%B1k",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "police-every-breath-you-take-gozetim",
+   "konu": "The Police · Every Breath You Take",
+   "t": "Aşk şarkısı sanılan gözetim şarkısı",
+   "s": "Sting, 1983'te çıkan “Every Breath You Take”i Jamaika'daki Goldeneye malikânesinde, Ian Fleming'in yazı masasında yazdı. Şarkı ABD Billboard Hot 100'de 8 hafta 1 numarada kaldı. Sting aklında “Big Brother”, gözetim ve kontrol olduğunu, sözlerin ne kadar karanlık olduğunu sonradan fark ettiğini söyledi. BMI, 2019'da onu yaklaşık 15 milyon çalınmayla radyo tarihinin en çok çalınan şarkısı ilan etti.",
+   "u": "https://en.wikipedia.org/wiki/Every_Breath_You_Take",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "its-a-wonderful-life-telif-yenilenmedi",
+   "konu": "Şahane Hayat / It's a Wonderful Life (1946)",
+   "t": "Gişede zarar etti, telif hatasıyla klasik oldu",
+   "s": "Frank Capra'nın 1946 filmi gişede yaklaşık 3,3 milyon dolar topladı ama başa baş noktası 6,3 milyon dolardı ve RKO 525 bin dolar zarar yazdı. Beş Oscar adaylığından hiçbirini alamadı. 1974'te bir yazım hatası yüzünden telifi yenilenmeyince kamu malı oldu; televizyonlar ücretsiz yayınlamaya başladı ve film 1976'dan itibaren Noel klasiğine dönüştü.",
+   "u": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "die-hard-sinatra-rolu-reddetti",
+   "konu": "Zor Ölüm / Die Hard (1988)",
+   "t": "Rol önce sözleşme gereği Sinatra'ya teklif edildi",
+   "s": "Die Hard, Roderick Thorp'un 1979 romanı Nothing Lasts Forever'dan uyarlandı. Roman, Frank Sinatra'nın başrolünü oynadığı 1968 filmi The Detective'in devamı olduğu için McClane rolü sözleşme gereği önce Sinatra'ya teklif edildi, o da reddetti. Hans Gruber rolü, o sırada 40'lı yaşlarındaki Alan Rickman'ın ilk sinema filmiydi. Film dünyada yaklaşık 140 milyon dolar hasılat yaptı.",
+   "u": "https://en.wikipedia.org/wiki/Die_Hard",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "the-office-us-ilk-sezon-6-bolum",
+   "konu": "The Office (ABD)",
+   "t": "6 bölümlük ilk sezondan 201 bölüme",
+   "s": "Ricky Gervais ve Stephen Merchant'ın BBC dizisinden uyarlanan The Office, 24 Mart 2005'te NBC'de yalnızca 6 bölümlük bir sezonla başladı. Dizi 16 Mayıs 2013'e kadar dokuz sezon ve 201 bölüm sürdü. İkinci sezonuyla 2006'da En İyi Komedi Dizisi Emmy'sini kazandı; toplamda beş Primetime Emmy aldı.",
+   "u": "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "pulp-fiction-8-milyon-butce-altin-palmiye",
+   "konu": "Ucuz Roman / Pulp Fiction (1994)",
+   "t": "8 milyon dolarlık bütçe, Altın Palmiye ve 214 milyon dolar",
+   "s": "Quentin Tarantino'nun yaklaşık 8 milyon dolara çektiği Pulp Fiction, 1994 Cannes Film Festivali'nde Altın Palmiye'yi kazandı ve dünyada yaklaşık 213,9 milyon dolar hasılat yaptı. ABD'de 100 milyon doları geçen ilk Miramax filmi oldu. Tarantino ve Roger Avary En İyi Özgün Senaryo Oscar'ını paylaştı. Film yedi bölümü kronolojik olmayan bir sırayla anlatıyor.",
+   "u": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "love-actually-richard-curtis-ilk-film",
+   "konu": "Aşk Her Yerde / Love Actually (2003)",
+   "t": "Richard Curtis'in yönetmen olarak ilk filmi",
+   "s": "Love Actually, senarist Richard Curtis'in yönetmen olarak ilk filmi. Curtis'in ilk taslağında 14 hikâye vardı; dördü çıkarıldı ve film dokuz ayrı hikâyeyi iç içe anlatıyor. 40-45 milyon dolara çekilen film dünyada 252,6 milyon dolar hasılat yaptı. Downing Street 10'da geçen sahneler aslında Shepperton Stüdyoları'nda çekildi.",
+   "u": "https://en.wikipedia.org/wiki/Love_Actually",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "kutup-ayisi-derisi-siyah",
+   "q": "Kutup ayısının derisi ne renktir?",
+   "c": [
+    "Beyaz",
+    "Pembe",
+    "Siyah",
+    "Gri"
+   ],
+   "a": "Siyah",
+   "s": "Kutup ayısının derisi, burnu ve dudakları siyahtır ve ısıyı emer. Tüyleri aslında renksiz, şeffaf ve içi boştur; beyaz görünmeleri pigment olmamasından ve ışığı geri saçmalarından kaynaklanır. İçi boş tüyler ısıyı tutmaya ve suda yüzmeye yardım eder. Yetişkin erkekler 300-800 kilo gelir.",
+   "u": "https://en.wikipedia.org/wiki/Polar_bear",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "yer-fistigi-baklagil",
+   "q": "Doğru mu yanlış mı: Yer fıstığı botanik olarak bir kuruyemiş (nut) değil, baklagildir.",
+   "c": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "a": "Doğru",
+   "s": "Yer fıstığı bezelyenin de üyesi olduğu baklagiller (Fabaceae) familyasındandır, botanik anlamda kuruyemiş değildir. Döllenmeden sonra çiçeğin sapı toprağa doğru uzar ve kabuk toprağın altında gelişir. Anavatanı Güney Amerika; 2023'te dünya üretiminin yüzde 36'sını, yaklaşık 19,2 milyon tonla Çin yaptı.",
+   "u": "https://en.wikipedia.org/wiki/Peanut",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bebek-270-yetiskin-206-kemik",
+   "q": "Yeni doğan bir bebekte yaklaşık kaç kemik vardır?",
+   "c": [
+    "150",
+    "206",
+    "270",
+    "350"
+   ],
+   "a": "270",
+   "s": "Yeni doğan bir bebeğin iskeletinde yaklaşık 270 kemik bulunur. Büyüme sırasında bazı kemikler birbiriyle kaynaşır ve yetişkinlikte bu sayı yaklaşık 206'ya iner. Yani büyüdükçe kemik sayımız artmaz, aksine 60'tan fazla azalır.",
+   "u": "https://en.wikipedia.org/wiki/Human_skeleton",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "mauna-kea-dipten-everestten-uzun",
+   "q": "Deniz tabanındaki eteğinden zirvesine ölçüldüğünde Everest'ten daha uzun olan dağ hangisi?",
+   "c": [
+    "K2",
+    "Kilimanjaro",
+    "Mauna Kea",
+    "Aconcagua"
+   ],
+   "a": "Mauna Kea",
+   "s": "Hawaii'deki Mauna Kea deniz seviyesinden yalnızca 4.207 metre yükseklikte. Ama deniz tabanından ölçülen kuru yükseltisi 9.330 metre; bu, Everest'in deniz seviyesinden 8.849 metrelik yüksekliğini geçiyor. Bu yüzden bazı kaynaklar onu eteğinden zirvesine dünyanın en uzun dağı sayıyor. Zirvesinde 13 gözlemevi var.",
+   "u": "https://en.wikipedia.org/wiki/Mauna_Kea",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "ay-yilda-3-8-cm-uzaklasiyor",
+   "q": "Ay, Dünya'dan her yıl yaklaşık ne kadar uzaklaşıyor?",
+   "c": [
+    "Hiç uzaklaşmıyor",
+    "Yaklaşık 3,8 cm",
+    "Yaklaşık 38 cm",
+    "Yaklaşık 3,8 m"
+   ],
+   "a": "Yaklaşık 3,8 cm",
+   "s": "Ay ile Dünya arasındaki ortalama mesafe her yıl yaklaşık 38,3 milimetre artıyor. Bu, Apollo görevlerinin 1969-1972 arasında ve Sovyet Lunokhod araçlarının Ay'a bıraktığı aynalara lazer gönderilip dönüş süresi ölçülerek bulunuyor; atışların yüzde 78'i Apollo 15 bölgesine yapılıyor. Gelgit etkisi Dünya'nın gününü de her yüzyılda milisaniyelerle uzatıyor.",
+   "u": "https://en.wikipedia.org/wiki/Tidal_acceleration",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "calvin-murphy-78-serbest-atis-rockets",
+   "tip": "Oyuncu",
+   "konu": "Calvin Murphy · Rockets",
+   "t": "1,75 metrelik serbest atış ustası",
+   "s": "1,75 metre boyundaki Calvin Murphy 1970-1983 arasında tüm kariyerini San Diego/Houston Rockets'ta geçirdi. 1980-81 sezonunda 215 serbest atışın 206'sını sokarak yüzde 95,8 ile o dönemin NBA rekorunu kırdı ve 78 serbest atışı art arda isabetle bitirdi. 1993'te Onur Listesi'ne girdi; Rockets 23 numaralı formasını emekli etti.",
+   "u": "https://en.wikipedia.org/wiki/Calvin_Murphy",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kobe-bryant-81-sayi-raptors",
+   "tip": "Oyuncu",
+   "konu": "Kobe Bryant",
+   "t": "Raptors'a 81 sayı",
+   "s": "Kobe Bryant 22 Ocak 2006'da Toronto Raptors'a karşı 81 sayı attı; Lakers maçı 122-104 kazandı ve bu, Wilt Chamberlain'in 100 sayısından sonra NBA tarihinin en yüksek tek maç skorlarından biri oldu. Bryant 1996 draftında Charlotte Hornets tarafından 13. sıradan seçilmiş, ardından Vlade Divac karşılığında Lakers'a takas edilmişti. Lakers 8 ve 24 numaralı formalarını 18 Aralık 2017'de emekli etti.",
+   "u": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "dirk-nowitzki-21-sezon-tek-takim",
+   "tip": "Oyuncu",
+   "konu": "Dirk Nowitzki",
+   "t": "Tek takımda rekor 21 sezon",
+   "s": "Dirk Nowitzki 1998-2019 arasında 21 sezonun hepsini Dallas Mavericks'te oynadı; bu, bir oyuncunun tek takımda geçirdiği en uzun süre olarak NBA rekoru. 1998 draftında Milwaukee Bucks tarafından 9. sıradan seçilip Dallas'a takas edilmişti. 2007'de normal sezon MVP'si olan ilk Avrupalı oyuncu oldu, 2011'de Finaller MVP'si seçildi ve kariyerini 31.560 sayıyla bitirdi.",
+   "u": "https://en.wikipedia.org/wiki/Dirk_Nowitzki",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

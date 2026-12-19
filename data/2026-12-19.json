@@ -1,0 +1,460 @@
+{
+ "edition": "2026-12-19",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Anthropic, Claude'un yeni dil modeli geliştirme işlerine yardım etmesini kısıtlıyor",
+   "s": "Anthropic 18 Aralık'ta, yapay zekâ araştırmalarında Claude kullanımına yeni sınırlar getirdiğini açıkladı. Bir sonraki Opus modelinden itibaren Claude; büyük dil modellerinin ön eğitimi, eğitim verisi, tokenizer, model mimarisi ve ölçekleme gibi işlerde yardım etmeyi reddedecek. Amaç, yeni modellerin bu alanda Claude Opus 5.5'in çok ötesine geçmesini engellemek.",
+   "k": [
+    "Engellenen bir istek, uygulamalarda otomatik olarak daha eski bir Claude modeline aktarılıyor ve bu durum kullanıcıya açıkça gösteriliyor; API geliştiricileri bu geçişi kendileri açabiliyor.",
+    "Finans modelleri, öneri sistemleri ve dolandırıcılık tespiti gibi dil modeli dışındaki makine öğrenmesi işleri hedefte değil, ama bazı meşru işlerin yanlışlıkla engellenebileceği kabul ediliyor.",
+    "Claude Fable 5.2'den beri modellere, bu konularda gelişmelerini sınırlayan eğitim değişiklikleri ekleniyor; kodlama puanları bundan etkilenmemiş.",
+    "Anthropic bir sonraki büyük ön eğitim çalışmasını en az altı hafta erteledi ve yeni modelleri araştırmada kullanmadan önce 14 günlük bir bekleme süresini deniyor.",
+    "Duyuruyu Anthropic'in Sorumlu Ölçekleme Yetkilisi Sam McCandlish yazdı."
+   ],
+   "w": "Claude ile gündelik tasarım ve kod işlerin etkilenmiyor; ama bir isteğin neden daha eski bir modele düştüğünü görürsen sebebi bu.",
+   "src": "Anthropic · 18 Aralık",
+   "u": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude'un tarayıcısı artık kayıtlı şifrelerle siteye kendisi giriş yapabiliyor",
+   "s": "Claude'un bulut tarayıcısına 18 Aralık'ta kayıtlı giriş özelliği geldi (beta). Bir tarayıcı görevinde siteye giriş yaparken 'Bir dahaki sefere kaydet'i seçersen Claude sonraki ziyaretlerde o siteye kendisi giriş yapabiliyor. Özellik şimdilik yalnızca ABD'de, Pro, Max ve Ultra planlarında kademeli olarak açılıyor.",
+   "k": [
+    "Şifreyi tarayıcı giriyor ve şifre alanları Claude'a gösterilmiyor.",
+    "Kayıtlı şifreler varsayılan olarak geçiş anahtarınla (passkey) kilitli ve her girişi sen onaylıyorsun; 'Her zaman izin ver' seçilirse anahtarı Anthropic tutuyor.",
+    "Birçok banka ve tek oturum açma (SSO) sağlayıcısının girişi kaydedilemiyor.",
+    "Aynı gün gelen diğer yeniliklerle Claude, onayınla iki adımlı doğrulama kodunu bulup girebiliyor; PIN ve API anahtarları da sohbet yerine güvenli bir formdan giriliyor."
+   ],
+   "w": "Claude'a rakip analizi ya da ürün içi gezinti yaptırırken her seferinde giriş bilgisi vermen gerekmeyecek; Türkiye'ye açıldığında işine yarar.",
+   "src": "Claude Changelog · 18 Aralık",
+   "u": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude yüz yüze konuşmalarda sesli tercümanlık yapıyor",
+   "s": "Claude'un mobil uygulamasına 17 Aralık'ta canlı çeviri geldi (beta). Farklı dil konuşan iki kişi aynı telefonu kullanıyor, Claude da ikisi için konuşulanı sesli olarak çeviriyor. Özellik iPhone ve Android'de, Pro, Max ve Ultra planlarında, sesli modun desteklediği 50 dilin hepsinde çalışıyor.",
+   "k": [
+    "Başlatmak için uygulamayı güncelleyip sohbette örneğin 'Fransızca konuşan biriyle konuşmama yardım et' demen yeterli.",
+    "Karşındakine Claude'un çeviri yaptığını söylemen öneriliyor.",
+    "Claude hata yapabileceği için önemli bilgileri ayrıca kontrol etmen tavsiye ediliyor.",
+    "Bireysel hesaplara açık; ayrı bir uygulama gerekmiyor."
+   ],
+   "w": "Yabancı müşteri ya da kullanıcı görüşmelerinde ve seyahatte, ayrı bir çeviri uygulaması açmadan konuşabilirsin.",
+   "src": "Claude Changelog · 17 Aralık",
+   "u": "https://claude.com/changelog/claude-translates-face-to-face-conversations"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "ChatGPT Apple Watch'a geldi, kişisel ajan Dots bilekte",
+   "s": "OpenAI 18 Aralık'ta Apple Watch için ChatGPT uygulamasını yayınladı. Uygulama, OpenAI'ın eylülde DevDay'de tanıttığı kişisel ajanlar Dots'a saatten erişim sağlıyor: Dot'una mesaj atabiliyor, onu arayabiliyor ve eski sohbetlerini görebiliyorsun. watchOS 26 ve ücretli bir ChatGPT hesabı gerekiyor.",
+   "k": [
+    "Dot; Slack gibi uygulamalarında arama yapabiliyor, Apple'ın Ev, Kişiler, Anımsatıcılar ve Alarmlar uygulamalarına bağlanabiliyor.",
+    "Alışveriş listesine ürün ekleme, kişi güncelleme, alarm kurma ve Ev üzerinden ışıkları açıp kapama gibi işleri yapıyor.",
+    "Dot'u gösteren birkaç saat kadranı arasından seçim yapılabiliyor.",
+    "Dots dünya genelinde Plus, Pro ve tüm Business planlarında var, Enterprise'da varsayılan olarak açık; ücretsiz kullanıcılara kapalı."
+   ],
+   "w": "Küçük ekranda bir AI ajanıyla etkileşimin nasıl tasarlandığını görmek için iyi bir örnek: sesli komut, kadran ve kısa yanıtlar.",
+   "src": "Engadget · 18 Aralık",
+   "u": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Meta'nın yeni ses modeli Muse Realtime Voice milisaniyeler içinde yanıt veriyor",
+   "s": "Meta 17 Aralık'ta, sesli komutları dinleyip sesli yanıt üreten Muse Realtime Voice modelini tanıttı. Model birkaç yüz milisaniye içinde konuşmaya başlıyor ve 70'ten fazla dili destekliyor, ancak açılışta yalnızca 11 dilde üretim düzeyinde güvenilir. Geliştiriciler modele Meta Model API üzerinden erişebiliyor.",
+   "k": [
+    "AA Speech-to-Speech Index'te 87 puan aldı; Google'ın Gemini Live modelleri biraz daha yüksek puan alsa da yaklaşık iki ve beş kat daha pahalı.",
+    "Kullanıcı sözünü bitirmeden araya girmemesi için yanıt gecikmesi ayarlanabiliyor.",
+    "Karmaşık soruları arka planda daha büyük bir dil modeline yönlendirirken konuşmayı sürdürebiliyor.",
+    "API'de 200'den fazla hazır ses de sunuluyor."
+   ],
+   "w": "Sesli arayüz tasarlıyorsan 'ne zaman söz almalı' sorusu artık ayarlanabilir bir değişken; konuşma akışını tasarlarken bunu hesaba kat.",
+   "src": "SiliconANGLE · 17 Aralık",
+   "u": "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Mistral 5 Flash, Çin dışında geliştirilen en güçlü açık model oldu",
+   "s": "Mistral 18 Aralık'ta açık ağırlıklı Mistral 5 Flash ve Nano modellerini önizleme olarak yayınladı. Flash, Artificial Analysis zekâ endeksinde 40 puanla önceki büyük modeli Large 4'ü 14 puan geride bırakıyor ve Çin dışında geliştirilen en iyi açık model konumunda. Fiyatı milyon girdi token'ı için 0,21 dolar.",
+   "k": [
+    "Nano 95 milyar parametreli ve tek bir H100 ya da H200'de çalışıyor; Flash 422 milyar parametreli.",
+    "İkisi de metin ve görsel alıyor, 1 milyon token'lık bağlam penceresi ve üç akıl yürütme seviyesi sunuyor.",
+    "Ağırlıklar Hugging Face'te; modeller Mistral API ve OpenRouter üzerinden de kullanılabiliyor.",
+    "Lisans değiştirilmiş MIT: yıllık geliri 1 milyar doları aşan şirketlerin ayrı anlaşma yapması gerekiyor.",
+    "Claude Fable 5.2 gibi kapalı modeller aynı endekste (65) hâlâ açık ara önde."
+   ],
+   "w": "Kendi bilgisayarında ya da şirket sunucusunda çalışan ucuz bir model arayan ekipler için yeni ve ciddi bir seçenek.",
+   "src": "The Decoder · 18 Aralık",
+   "u": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Tasarım haberi",
+   "t": "Adobe, Photoshop ve Lightroom'a üretken yapay zekâyı kapatma düğmesi ekledi",
+   "s": "Adobe 16 Aralık'ta Photoshop ve Lightroom'a tüm üretken yapay zekâ özelliklerini tek seferde kapatan bir ayar ekledi. Photoshop 28.1, Lightroom Classic 16.1 ya da Lightroom 10.1'e güncelleyip Tercihler'de 'Enable generative AI features' kutusunun işaretini kaldırman yeterli. Illustrator ve InDesign ocakta, Premiere ve After Effects baharda geliyor.",
+   "k": [
+    "Kapanan araçlar arasında Photoshop'taki Generative Fill ve Generative Expand ile Lightroom'daki Generative Remove var.",
+    "Select Subject ve Masking gibi üretken olmayan AI araçları çalışmaya devam ediyor.",
+    "Kapatılan araçlar Photoshop'ta gri olarak görünmeye devam ediyor, Lightroom'da gri ya da gizli.",
+    "Ayar varsayılan olarak açık; kapatmak mevcut AI meta verisini silmiyor ve üçüncü taraf eklentileri etkilemiyor.",
+    "Kurumsal yöneticilere uygulamalar genelinde kontrol de gelecek."
+   ],
+   "w": "Müşterin ya da işin 'AI kullanılmadı' şartı koyuyorsa artık bunu Adobe araçlarında tek ayarla garanti edebilirsin.",
+   "src": "Creative Boom · 16 Aralık",
+   "u": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "NN/g 2026'da en çok okunan 10 UX makalesini açıkladı",
+   "s": "Nielsen Norman Group 18 Aralık'ta 2026'nın en çok okunan 10 makalesini yayınladı. Listenin başında 'State of UX 2026' var: sektör işten çıkarmalar ve AI abartısının ardından toparlanıyor, öne çıkmak artık işe somut etki göstermekten geçiyor. Listenin neredeyse tamamı AI'ın tasarım işini nasıl değiştirdiğiyle ilgili.",
+   "k": [
+    "İkinci sırada 'Tasarım süreci ölmedi, sıkıştı' var: AI işi hızlandırıyor ama deneyimli tasarımcılar süreci bırakmıyor.",
+    "'UX-Context Design' makalesi, araştırma çıktısının insanlara yönelik dokümandan AI'ı yönlendiren derli toplu bağlama kaydığını anlatıyor.",
+    "Sentetik kullanıcılar ile 604 gerçek katılımcının karşılaştırıldığı çalışmada AI aynı sonuca ulaştı ama yanıtları çok daha az çeşitliydi.",
+    "Listede site içi chatbot tasarımı için 10 kural ve 'AI'ı insanlaştırmak bir tuzak' makalesi de var."
+   ],
+   "w": "Yıl sonu okuma listen hazır: kendi pratiğinde AI'ı nereye koyduğunu bu 10 yazıyla gözden geçirebilirsin.",
+   "src": "NN/g · 18 Aralık",
+   "u": "https://www.nngroup.com/articles/top-articles-2026/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Dezeen 2026'nın en iyi tasarımlarını seçti",
+   "s": "Dezeen editörleri 17 Aralık'ta yılın en iyi tasarımlarını seçti; listede mobilyadan aydınlatmaya, otomobilden enstalasyona 11 iş var. IKEA'nın köpük kullanmadan yapılan şişme koltuğu PS 2026, 12.060 parçalı Sagrada Família Lego seti ve kendini onaran canlı miselyumdan bir elbise öne çıkanlar arasında.",
+   "k": [
+    "Sabine Marcelis'in CC-Tapis için yaptığı Roll, reçine kenarlı ve tafting yünlü bir halı-kanepe karışımı.",
+    "Jaguar'ın elektrikli Type 01'i, markanın bilerek tartışma yaratacak şekilde tasarladığı bir otomobil olarak listede.",
+    "Issey Miyake'nin pli sürecinden artan sıkıştırılmış kâğıt rulolarından yaptığı mermer desenli mobilyalar da seçildi.",
+    "Mülteci kampları ve afet bölgeleri için düz paket ahşap oyun sistemi Playrise, Etiyopya ve Mısır'da kurulacak."
+   ],
+   "w": "Yılın malzeme ve form eğilimlerini tek sayfada görüp moodboard'una ilham toplayabilirsin.",
+   "src": "Dezeen · 17 Aralık",
+   "u": "https://dezeen.com/2026/12/17/best-designs-2026-review"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Basel'in yeni şehir markası: Ren'in kıvrımından doğan bir B",
+   "s": "Zürihli ajans Made Identity'nin tasarladığı Basel şehir markası 5 Aralık'ta tanıtıldı. Şehrin turizm ofisi ve kanton girişimleri gibi her biri kendi logosunu kullanan kurumlar artık tek bir markada birleşiyor. Logodaki B harfi, Ren Nehri'nin şehrin içinden geçerken yaptığı kıvrımdan biçimleniyor.",
+   "k": [
+    "Kıvrım; kampanya görsellerindeki tekrar eden logo şeritleri gibi başka öğelerde de kullanılıyor.",
+    "Siyah-beyaz temele üç renk ekleniyor: eski şehrin kumtaşı, tramvayları ve panjurlarından gelen 'Root' ve 'Grien' ile Ren'den gelen 'Rhy'.",
+    "Yazı karakteri Basler Sans, İsviçreli dökümhane Optimo ile Basel Grotesk genişletilerek yapıldı.",
+    "Sistem, Basel Okulu ve İsviçre Stili'ne birkaç katmanda saygı duruşu olarak tanımlanıyor."
+   ],
+   "w": "Tek bir coğrafi motifin logodan ikonlara kadar bütün sisteme nasıl yayıldığını görmek için iyi bir vaka.",
+   "src": "Creative Boom · 15 Aralık",
+   "u": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Kettle's Yard 70. yılı için noktalı bir '70' ile kutlanıyor",
+   "s": "Cambridge Üniversitesi'ne bağlı modern sanat galerisi Kettle's Yard'ın 2027'deki 70. yılı için DNCO bir alt marka tasarladı. Kimliğin merkezinde kenarlardan kırpılabilen, kabartma ya da kesim olarak basılabilen ve dijitalde canlanan noktalı bir '70' var. Ekip el yazısı ve kolaj yerine çemberi ortak tema olarak seçti.",
+   "k": [
+    "Etiketlerdeki yuvarlak delikler ve afişlerdeki çemberler tüm sistemde tekrar ediyor.",
+    "Logo hareket hâlinde, galerideki Spiral of Stones'tan ilham alan yavaş açılmalar ve hafif dönüşlerle ortaya çıkıyor.",
+    "Renk paletleri 2027'nin üç sergisinden geliyor: lila-lacivert, mercan-bordo ve gök mavisi-orman yeşili.",
+    "Proje Creative Boom'da 16 Aralık'ta yayımlandı; tasarım direktörü Katy Angus."
+   ],
+   "w": "Yıldönümü markası, ana kimliği bozmadan sıcak bir alt sistem kurmanın güzel bir örneği; hareketli logo fikri de ilham verici.",
+   "src": "Creative Boom · 16 Aralık",
+   "u": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Grand Central'daki Palladino's restoranının kimliği garın Art Deco mimarisinden",
+   "s": "Crown Creative, New York'taki Grand Central Terminali'nde bulunan et ve deniz ürünleri restoranı Palladino's için yeni bir kimlik tasarladı; proje 18 Aralık'ta yayımlandı. Kalkan biçimli arma, garın 1918 tarihli bir yemek menüsündeki arma ile New York polis rozetini birleştiriyor; restoranın kurucusu Joe Palladino eski bir polis.",
+   "k": [
+    "Art Deco çizgiler, ışınsal motifler ve süslü çerçeveler garın mimarisinden, raylarından ve zemin işlemelerinden alındı.",
+    "Tipografi eski metro tabelalarından besleniyor: serifli büyük harfler ve el yazısı.",
+    "Palet koyu mücevher tonları, gece mavisi, pudra mavisi vurgular ve sıcak inci nötrlerden oluşuyor.",
+    "Ekip, steakhouse klişesi olan koyu kırmızılardan ve kalın, sert yazılardan bilerek kaçındı.",
+    "Kimlik menülerden üniformalara, paket servisten yön bulma tabelalarına kadar uygulandı."
+   ],
+   "w": "Bir mekânın kendi arşivinden ve mimarisinden görsel dil çıkarmak, İstanbul'daki tarihî mekân projelerinde de kullanabileceğin bir yöntem.",
+   "src": "Design Week · 18 Aralık",
+   "u": "https://www.designweek.co.uk/crown-creative-looks-to-grand-central-architecture-for-palladinos-brand-identity/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 14,
+   "t": "Hedef Gradyanı Etkisi",
+   "d": "Bir hedefe yaklaştıkça ona ulaşma isteğimiz artar. Davranışçı Clark Hull 1932'de bu hipotezi ortaya attı; 1934'teki deneyinde düz bir koridordaki farelerin yiyeceğe yaklaştıkça giderek daha hızlı koştuğunu gördü. Arayüzlerde de kullanıcılar bir görevin sonuna yaklaştıkça hızlanır; görevde ilerlediklerini görmek, hatta yapay bir ilerleme hissi bile onları görevi bitirmeye motive eder.",
+   "tr": "Bugün çok adımlı bir form ya da onboarding akışına net bir ilerleme göstergesi ekle; ilk adımı 'tamamlandı' olarak başlatmanın (ör. 4 adımdan 1'i hazır) bitirme oranını nasıl etkileyebileceğini düşün.",
+   "u": "https://lawsofux.com/goal-gradient-effect/"
+  }
+ ],
+ "nba": {
+  "home": "MEM",
+  "hn": "Grizzlies",
+  "away": "HOU",
+  "an": "Rockets",
+  "hs": 104,
+  "as": 131,
+  "res": "Galibiyet",
+  "time": "Dün gece · 18 Aralık (ABD) deplasman",
+  "venue": "FedExForum, Memphis",
+  "star": "Alperen Şengün 25 sayı 7 asist · Marcus Smart 22 sayı · Kevin Durant ve Amen Thompson 16'şar sayı · Rockets maçı baştan sona önde götürdü, fark 32'ye çıktı · sıradaki maç: Raptors, Scotiabank Arena, 20 Aralık Pazar 23:30 TSİ",
+  "rec": "Sezon: 21 G – 7 M",
+  "u": "https://www.actionnews5.com/2026/12/19/sengun-has-25-points-seven-assists-rockets-rout-grizzlies-131-104/",
+  "games": [
+   [
+    "TOR",
+    "GSW",
+    115,
+    112,
+    "Bu sabah · Raptors 3 sayı farkla"
+   ],
+   [
+    "LAL",
+    "MIN",
+    131,
+    116,
+    "Bu sabah · Dončić ve Reaves toplam 77 sayı"
+   ],
+   [
+    "PHX",
+    "MIL",
+    119,
+    113,
+    "Bu sabah"
+   ],
+   [
+    "BOS",
+    "UTA",
+    144,
+    129,
+    "Bu sabah"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "20:00",
+   "t": "Mazowsze · Polonya'nın Renkleri",
+   "p": "AKM Türk Telekom Opera Salonu, Taksim",
+   "d": "Polonya Ulusal Halk Şarkıları ve Dansları Topluluğu Mazowsze, Türkiye'deki ilk konserinde 150'yi aşkın sanatçıyla (koro, bale ve senfoni orkestrası) sahnede. Şef Jacek Boniecki; programda Polonya halk müziği ile Chopin, Moniuszko ve Kilar'ın eserleri var. Arayla yaklaşık 2 saat 15 dakika.",
+   "u": "https://www.haberkenti.com/mazowsze-turkiye-konseri-19-aralikta-akmde-yapilacak"
+  },
+  {
+   "k": "Konser",
+   "time": "20:30",
+   "t": "Grup Abdal",
+   "p": "Babylon",
+   "d": "Grup Abdal 19 Aralık akşamı Babylon'da konser veriyor. Biletler partner satıcılar üzerinden satılıyor.",
+   "u": "https://www.ticketle.com.tr/grup-abdal-istanbul-tickets-19-12-2026/event/815985"
+  },
+  {
+   "k": "Konser",
+   "time": "21:00",
+   "t": "Model",
+   "p": "JJ Arena",
+   "d": "Model, JJ Arena'da konser veriyor. Biletler 7.950 TL'den başlıyor; fiyatlar satıcıya göre değişebiliyor.",
+   "u": "https://www.ticketle.com.tr/model-istanbul-tickets-19-12-2026/event/820021"
+  },
+  {
+   "k": "Sergi",
+   "time": "10:00–19:00",
+   "t": "Anselm Reyle: The Imaginary",
+   "p": "Dirimart Dolapdere, Beyoğlu",
+   "d": "Alman sanatçı Anselm Reyle'nin resimlerini ve seramik heykellerini bir araya getiren sergi 24 Ocak 2027'ye kadar sürüyor. Salı-cumartesi 10:00-19:00, pazar 12:00-19:00.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  },
+  {
+   "k": "Sergi",
+   "time": "12:00–18:30",
+   "t": "40 Yılda Bir · Koray Ariş ve Murat Morova",
+   "p": "Galeri Nev İstanbul, İstiklal Caddesi",
+   "d": "Galeri Nev'in 40. yılı için düzenlediği 18 aylık dizinin ikinci sergisi; ahşap ve deriden heykelleriyle bilinen Koray Ariş ile galerinin 2000'lerden beri sanatçısı Murat Morova'yı buluşturuyor. 31 Aralık'a kadar, cumartesi 12:00-18:30.",
+   "u": "https://www.oggusto.com/sanat/sergi/istanbul-sergileri"
+  }
+ ],
+ "mz": [
+  {
+   "id": "prince-sembol-isim-1993",
+   "konu": "Prince",
+   "t": "Adını telaffuz edilemeyen bir sembolle değiştirdi",
+   "s": "Asıl adı Prince Rogers Nelson olan Prince, 1993'te plak şirketi Warner Bros. ile yaşadığı anlaşmazlık sırasında sahne adı olarak okunamayan bir sembol seçti. Hayranlar buna 'Love Symbol' dedi, basın da ona 'eskiden Prince olarak bilinen sanatçı' (TAFKAP) demeye başladı. Warner ile yayın sözleşmesi bitince 2000'de yeniden Prince adına döndü.",
+   "u": "https://en.wikipedia.org/wiki/Prince_(musician)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bowie-isim-monkees-davy-jones",
+   "konu": "David Bowie",
+   "t": "Bowie adı, bir Monkees üyesiyle karışmamak için",
+   "s": "8 Ocak 1947'de Londra'da David Jones adıyla doğan şarkıcı, 1960'ların ortasında The Monkees'in Davy Jones'uyla sürekli karıştırıldığı için yeni bir ad aradı. 19. yüzyıl Amerikalı öncüsü James Bowie'yi ve onun adıyla anılan Bowie bıçağını seçti; bu adla ilk single'ı Ocak 1966'da çıktı. Bowie dünyada 100 milyondan fazla plak sattı.",
+   "u": "https://en.wikipedia.org/wiki/David_Bowie",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bob-marley-legend-965-hafta",
+   "konu": "Bob Marley · Legend",
+   "t": "Tüm zamanların en çok satan reggae albümü",
+   "s": "Bob Marley and the Wailers'ın 7 Mayıs 1984'te çıkan derlemesi Legend, tüm zamanların en çok satan reggae albümü; dünyada yaklaşık 27 milyon kopya sattı. Kasım 2026 itibarıyla Billboard 200'de 965 hafta kaldı; bu, listenin tarihindeki en uzun ikinci süre ve Pink Floyd'un The Dark Side of the Moon'undan sonra 900 haftayı geçen ikinci albüm.",
+   "u": "https://en.wikipedia.org/wiki/Legend_(Bob_Marley_and_the_Wailers_album)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "baris-manco-isim-savas-agabey",
+   "konu": "Barış Manço",
+   "t": "Adı savaşın bitişini kutlamak için Barış kondu",
+   "s": "2 Ocak 1943'te Üsküdar'da doğan Barış Manço'ya ailesi, İkinci Dünya Savaşı'nın sonunu kutlamak için 'Barış' adını verdi; ağabeyinin adı ise Savaş'tı. 1988'den itibaren TRT 1'de sekiz yıl süren '7'den 77'ye' programı için yaklaşık 150 ülkeyi gezdi. 1995'te Kurtalan Ekspres'le Japonya turnesine çıktı, tek canlı albümü Live in Japan bu turneden doğdu.",
+   "u": "https://en.wikipedia.org/wiki/Bar%C4%B1%C5%9F_Man%C3%A7o",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "sertab-everyway-2003-167-puan",
+   "konu": "Sertab Erener · Everyway That I Can",
+   "t": "Eurovision'u iki puan farkla kazandı",
+   "s": "Sertab Erener 24 Mayıs 2003'te Riga'daki Eurovision'u 'Everyway That I Can' ile 167 puanla kazandı; zaferi, son oylardan Slovenya'nın puanları ikinci sıradakinden iki puan farkla getirdi. Müziğini Sertab Erener ile Demir Demirkan, sözlerini Demirkan yazdı. Şarkı, hiç Türkçe sözü olmayan ilk Türkiye temsilcisiydi ve Türkiye, Yunanistan ve İsveç'te listelerin zirvesine çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Everyway_That_I_Can",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "pamuk-prenses-1937-yedi-mini-oscar",
+   "konu": "Pamuk Prenses ve Yedi Cüceler (1937)",
+   "t": "Bir büyük, yedi minik Oscar heykelciği",
+   "s": "Disney'in 1937 yapımı Pamuk Prenses, ilk tam uzunlukta selüloit (cel) animasyon filmi. Yapım sırasında sektörde 'Disney'in Çılgınlığı' diye alay edildi; Walt Disney finansman için evini ipotek etti. Film 1938'in en çok hasılat yapan filmi oldu ve 1939'daki 11. Oscar töreninde Disney'e Shirley Temple'ın elinden bir tam boy, yedi minyatür heykelcik verildi.",
+   "u": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "forrest-gump-hanks-maas-yerine-pay",
+   "konu": "Forrest Gump (1994)",
+   "t": "Tom Hanks maaş yerine hasılattan pay aldı",
+   "s": "Tom Hanks, Forrest Gump için sabit ücret yerine filmin hasılatından yüzde almayı seçti; o ve yönetmen Robert Zemeckis bu anlaşmadan 40'ar milyon dolar kazandı. 55 milyon dolarlık film dünyada yaklaşık 678 milyon dolar hasılat yaptı ve En İyi Film dahil 6 Oscar aldı. Rol ilk olarak John Travolta'ya önerilmişti; o, bunun yerine Pulp Fiction'ı çekti.",
+   "u": "https://en.wikipedia.org/wiki/Forrest_Gump",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "ghostbusters-belushi-icin-yazildi",
+   "konu": "Hayalet Avcıları / Ghostbusters (1984)",
+   "t": "Senaryo aslında John Belushi için yazılmıştı",
+   "s": "Dan Aykroyd, Hayalet Avcıları'nı kendisi ve John Belushi oynasın diye yazdı; Belushi Mart 1982'de ölünce rol Bill Murray'e geçti. Aykroyd'un ilk taslağı zaman ve uzayda geçen, daha karanlık bir hikâyeydi; yönetmen Ivan Reitman pahalı bulup New York'a taşıdı. Ray Parker Jr.'ın tema şarkısı 1984'te Billboard Hot 100'de üç hafta bir numarada kaldı.",
+   "u": "https://en.wikipedia.org/wiki/Ghostbusters",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "sopranos-cbs-psikiyatrist-sorusu",
+   "konu": "The Sopranos (1999-2007)",
+   "t": "CBS'in tek itirazı: psikiyatriste gitmesi şart mı?",
+   "s": "The Sopranos ilk olarak 'annesiyle sorunları olan, terapiye giden bir mafyacı' hakkında bir sinema filmi olarak düşünüldü. Fox pilot senaryoyu görünce vazgeçti; CBS ise suça itiraz etmeyip 'psikiyatriste gitmesi şart mı?' diye sordu. Pilotu HBO finanse etti; dizi 1999-2007 arasında 86 bölüm sürdü ve 21 Primetime Emmy kazandı.",
+   "u": "https://en.wikipedia.org/wiki/The_Sopranos",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "harry-potter-1-sahneler-iki-kez",
+   "konu": "Harry Potter ve Felsefe Taşı (2001)",
+   "t": "Taşın adının geçtiği sahneler iki kez çekildi",
+   "s": "Film ABD, Hindistan ve Filipinler'de 'Sorcerer's Stone' adıyla gösterildi; bu yüzden taşın adının geçtiği sahneler her iki isimle ayrı ayrı çekildi. J.K. Rowling oyuncuların İngiliz ve İrlandalı olmasını şart koştu. Yönetmenlik için önce Steven Spielberg görüşüldü, sonunda Chris Columbus çekti; 125 milyon dolarlık film ilk gösterimde 974 milyon dolar hasılat yaptı.",
+   "u": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone_(film)",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "emu-savasi-1932-avustralya",
+   "q": "Avustralya ordusu 1932'de hangi hayvanlara karşı 'savaş' açtı ve kaybetti?",
+   "c": [
+    "Kangurular",
+    "Emular",
+    "Tavşanlar",
+    "Develer"
+   ],
+   "a": "Emular",
+   "s": "1932'de Batı Avustralya'nın Campion bölgesinde ekinlere zarar veren yaklaşık 20.000 emuya karşı, iki Lewis makineli tüfeğiyle donatılmış askerler gönderildi. Komutan Meredith'in raporuna göre 9.860 mermi atıldı ve 986 emu öldürüldü. Operasyon emu nüfusunu neredeyse hiç etkilemedi; 1934'te ödül sistemi çok daha etkili oldu.",
+   "u": "https://en.wikipedia.org/wiki/Emu_War",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "zurafa-yedi-boyun-omuru",
+   "q": "Bir zürafanın boynunda kaç omur vardır?",
+   "c": [
+    "7",
+    "14",
+    "21",
+    "32"
+   ],
+   "a": "7",
+   "s": "Zürafanın boynunda da insanınki gibi 7 omur var; memelilerin sınırı bu. Boyun, omur sayısı arttığı için değil, her biri 28 santimi aşan omurların uzaması sayesinde 2,4 metreye kadar ulaşıyor. Yetişkin zürafalar 4,3-5,7 metre boyunda; yaklaşık 45 santimlik dilleri siyah renkte.",
+   "u": "https://en.wikipedia.org/wiki/Giraffe",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "deniz-yildizi-kol-ucu-goz",
+   "q": "Deniz yıldızının ışığı algılayan göz lekeleri nerededir?",
+   "c": [
+    "Ağzının çevresinde",
+    "Her kolunun ucunda",
+    "Sırtının ortasında",
+    "Hiç yoktur"
+   ],
+   "a": "Her kolunun ucunda",
+   "s": "Deniz yıldızlarının her kolunun ucunda, 80 ile 200 arasında basit gözcükten (ocellus) oluşan bir göz lekesi var. Merkezî bir beyinleri olmadığı düşünülür; ağız çevresinde bir sinir halkası ve kollar boyunca uzanan sinirleri var. Bazı türler midelerini vücut dışına çıkarıp midyenin kabuğuna sokarak avlarını sindiriyor; 1.900'den fazla türü yaşıyor.",
+   "u": "https://en.wikipedia.org/wiki/Starfish",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "simsek-30000-derece-saniyede-44",
+   "q": "Dünyada saniyede ortalama kaç şimşek çakar?",
+   "c": [
+    "Yaklaşık 4",
+    "Yaklaşık 44",
+    "Yaklaşık 440",
+    "Yaklaşık 4.400"
+   ],
+   "a": "Yaklaşık 44",
+   "s": "Dünya genelinde saniyede ortalama 44 (±5) şimşek çakıyor. Bir şimşeğin çevresindeki hava yaklaşık 30.000 °C'ye kadar ısınıyor; ana boşalma kanalındaki plazmanın sıcaklığı 27.800 °C'yi aşabiliyor. Bu ani ısınma havayı patlarcasına genişletiyor ve gök gürültüsü buradan doğuyor.",
+   "u": "https://en.wikipedia.org/wiki/Lightning",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "sinekkusu-kalp-1260-atis",
+   "q": "Bir sinekkuşunun kalbi dakikada en fazla kaç kez atabilir?",
+   "c": [
+    "Yaklaşık 120",
+    "Yaklaşık 400",
+    "Yaklaşık 1.260",
+    "Yaklaşık 5.000"
+   ],
+   "a": "Yaklaşık 1.260",
+   "s": "Mavi gerdanlı sinekkuşunun kalp atışı dakikada yaklaşık 1.260'a çıkabiliyor. Sinekkuşları havada asılı dururken büyük türlerde saniyede yaklaşık 12, küçüklerde 99'a kadar kanat çırpıyor. En küçük türü olan arı sinekkuşu 5-6 santim boyunda ve 2 gramdan hafif.",
+   "u": "https://en.wikipedia.org/wiki/Hummingbird",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "moses-malone-rockets-iki-mvp-587",
+   "tip": "Oyuncu",
+   "konu": "Moses Malone · Rockets",
+   "t": "Rockets formasıyla iki MVP, kırılmayan bir ribaund rekoru",
+   "s": "Moses Malone 1974'te Utah Stars tarafından seçilerek liseden doğrudan profesyonel basketbola geçen modern dönemin ilk oyuncusu oldu. Houston Rockets'la 1979 ve 1982'de NBA'in en değerli oyuncusu seçildi. 1978-79'da Rockets formasıyla topladığı 587 hücum ribaundu hâlâ tek sezon NBA rekoru; kariyerde 6.731 hücum ribaundu da rekor.",
+   "u": "https://en.wikipedia.org/wiki/Moses_Malone",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "spud-webb-1986-smac-170",
+   "tip": "Oyuncu",
+   "konu": "Spud Webb",
+   "t": "1,70 metreyle smaç yarışmasını kazandı",
+   "s": "1,70 metre boyundaki Spud Webb, 1986'da Dallas'taki Reunion Arena'da düzenlenen smaç yarışmasını kazandı; finalde Atlanta Hawks'taki takım arkadaşı ve son şampiyon Dominique Wilkins'i iki tam 50 puanla geçti. Webb, 1985 draftında Detroit Pistons tarafından 4. turda 87. sıradan seçilmiş, sezon öncesinde takımdan çıkarılmıştı.",
+   "u": "https://en.wikipedia.org/wiki/Spud_Webb",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "magic-1980-final-pivot-42-sayi",
+   "tip": "Oyuncu",
+   "konu": "Magic Johnson · 1980 Finali",
+   "t": "Çaylak oyun kurucu pivotta oynayıp 42 sayı attı",
+   "s": "1980 NBA Finali'nin 6. maçında Kareem Abdul-Jabbar ayak bileği sakatlığı yüzünden oynayamayınca, 2,06 metrelik çaylak oyun kurucu Magic Johnson pivotta ilk beşte başladı. 20 yaşındaki Johnson 42 sayı, 15 ribaund ve 7 asistle oynadı; Lakers Philadelphia'da 123-107 kazanıp seriyi 4-2 aldı ve Johnson finallerin en değerli oyuncusu seçildi.",
+   "u": "https://en.wikipedia.org/wiki/1980_NBA_Finals",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

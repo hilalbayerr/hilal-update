@@ -1,0 +1,504 @@
+{
+ "edition": "2026-12-22",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude Opus 5.6 ve Sonnet 5.6 çıktı; ücretsiz planın yeni modeli Sonnet 5.6",
+   "s": "Anthropic 21 Aralık'ta iki yeni modelini birlikte yayımladı: Claude Opus 5.6 ve Claude Sonnet 5.6. İkisi de bir önceki sürümle aynı fiyattan sunuluyor. Ücretli planlar iki modele de erişiyor, ücretsiz planda ise varsayılan model artık Sonnet 5.6.",
+   "k": [
+    "API fiyatı milyon token başına Opus 5.6'da 4 dolar girdi, 20 dolar çıktı; Sonnet 5.6'da bunun yarısı.",
+    "Anthropic'in testlerinde Sonnet 5.6, tasarım hatalarını Sonnet 5.5'e göre yüzde 34 daha fazla düzeltti ve 1.048 slayt düzenlemesinin hepsini doğru yaptı.",
+    "Opus 5.6'nın görme ve mekân algısı gelişti; arayüz kodlama, yoğun grafikleri okuma ve 3D model üretmede daha iyi.",
+    "Uygun Pro, Max, Ultra, Team ve Enterprise planlarında kullanım kotası, Türkiye saatiyle 4 Ocak 03.00'e kadar 2 katına kadar çıkıyor.",
+    "AutomationBench testinde ise yüzde 71 ile Gemini 4 Neon önde; Opus 5.6 yüzde 63'te kaldı."
+   ],
+   "w": "Arayüz prototipi ya da sunum hazırlarken Claude'dan daha az hatalı çıktı bekleyebilirsin; yılbaşına kadar artan kota da denemek için iyi bir fırsat.",
+   "src": "Anthropic · 21 Aralık",
+   "u": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude 3D Builds: nesneyi anlat, Claude 3D modelini tasarlasın",
+   "s": "Anthropic 21 Aralık'ta Claude 3D Builds'i beta olarak açtı. Bir açıklama, fotoğraf, eskiz ya da CAD dosyasıyla başlıyorsun; Claude da üzerinde oynayabileceğin, test edip üretebileceğin bir 3D model tasarlıyor. Pro, Max ve Ultra planlarında web, masaüstü, iOS ve Android'de kullanılabiliyor.",
+   "k": [
+    "Modeli Claude'a yazarak ya da kendin müdahale ederek değiştirebiliyorsun.",
+    "Dayanım testi, parçanın nereden bükülüp kırılabileceğine dair bir ön tahmin veriyor; yük taşıyan parçaları gerçek hayatta da denemek gerekiyor.",
+    "3D baskı için STL ve 3MF, diğer CAD programları için STEP dosyası alınabiliyor.",
+    "Parça listesi ve adım adım yapım talimatı da hazırlıyor.",
+    "Açmak için sohbette 3D Builds'i istemek ya da Artifacts bölümünde + düğmesinden seçmek yeterli."
+   ],
+   "w": "CAD bilmeden bir ürün fikrini ya da portfolyon için fiziksel bir objeyi eskizden 3D baskıya kadar götürebilirsin.",
+   "src": "Claude changelog · 21 Aralık",
+   "u": "https://claude.com/changelog/design-3d-parts-in-claude"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude'un 'anayasası' yenilendi: daha kısa ve ekip çalışmasını da kapsıyor",
+   "s": "Anthropic 21 Aralık'ta, Claude'un nasıl bir karaktere sahip olması ve nasıl davranması gerektiğini anlatan metnin ikinci sürümünü yayımladı. İlk sürüm Ocak 2026'da çıkmıştı. Yeni metin belirgin biçimde daha kısa; şirket, günlük kullanımda büyük bir fark beklemiyor.",
+   "k": [
+    "Yeni bir bölüm, Claude'un başka AI ajanlarıyla birlikte çalışırken nasıl davranacağını anlatıyor: iş birliği yapacak, kural dışı davranışa katılmayacak ve bunu bir insana bildirecek.",
+    "Metin artık Claude'un rolü ve karakteri üzerine kurulu; güvenlik yine ilk sırada.",
+    "Claude'un rolü artık 'AI collaborator' (yapay zekâ çalışma arkadaşı) diye adlandırılıyor.",
+    "Anthropic, metin için şirket dışından 100'den fazla kişiyle görüştü ya da geri bildirim aldı.",
+    "Metin CC0 lisansıyla yayımlandı, yani herkes serbestçe kullanabiliyor."
+   ],
+   "w": "AI özellikli bir ürüne ses tonu ve davranış ilkesi yazman gerekirse, serbestçe kullanabileceğin ayrıntılı bir örnek metin var.",
+   "src": "Anthropic · 21 Aralık",
+   "u": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic, yeni modelini AI geliştirmede kullanmadan önce 14 gün bekledi",
+   "s": "Anthropic, AI'ın kendi kendini geliştirmesine 'hız sınırı' koyan denemesinin sonuçlarını 21 Aralık'ta paylaştı. Kurala göre yeni bir öncü model, ilk 14 gün güvenlik çalışmalarında kullanılabiliyor ama daha güçlü modeller geliştirmek için kullanılamıyor. Amaç, insanların her yeni modeli inceleyecek zaman bulması.",
+   "k": [
+    "Kural, eğitimi 3 Aralık'ta biten ve şirket içinde 'Model 8' denen modele uygulandı.",
+    "Yetenek geliştirme işleri Model 8'in kullanımının yalnızca yüzde 0,3'ünü oluşturdu; önceki modelde bu oran yüzde 12'ydi.",
+    "Birkaç küçük ihlal yaşandı; şirket bunların çoğunlukla kasıtsız olduğunu söylüyor.",
+    "En büyük bedel gecikmenin kendisi oldu; çalışma düzeni aksadı."
+   ],
+   "w": "Kullandığın AI araçlarının ne kadar hızlı değişeceğini, yalnızca teknolojinin değil bu tür kararların da belirleyeceğini gösteriyor.",
+   "src": "Anthropic · 21 Aralık",
+   "u": "https://www.anthropic.com/news/piloting-a-speed-limit"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "OpenAI'dan GPT-Ada: düzenlenebilir 3D dünyalar kuran deneysel model",
+   "s": "OpenAI 21 Aralık'ta, kısmen oyun geliştirme için tasarlanan deneysel kodlama modeli GPT-Ada'yı tanıttı. Model, tamamen düzenlenebilir 3D dünyalar kurabiliyor; hareket ve ışık gibi kararlar sanatçıda kalıyor. Şimdilik yalnızca seçilmiş şirket ve araştırma kurumları, Voyager adlı erken erişim programıyla kullanabiliyor.",
+   "k": [
+    "Tanıtım için iki haftada iki oyun hazırlandı: Critterz ve Bite Size Town.",
+    "Critterz, Mac ve Windows için şimdiden indirilebiliyor; Bite Size Town'ın da yakında ücretsiz çıkacağı söyleniyor.",
+    "Bir sanatçının birkaç gün ile bir hafta arasında yapacağı ayrıntılı bir nesne dört saatte tamamlandı.",
+    "Ekip ardından her biri farklı parçalanan yaklaşık 600 nesne daha üretti.",
+    "Stüdyolar, modeli Codex'te kullanmak için Voyager formuyla başvurabiliyor."
+   ],
+   "w": "AI araçları tek kare görsel üretmekten, sonradan elle düzenleyebileceğin sahneler kurmaya geçiyor; 3D ve etkileşimli işlerde rolün daha çok yön vermek olacak.",
+   "src": "The Decoder · 21 Aralık",
+   "u": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "New York'ta AI ile üretilen içerik kaynağını belli etmek zorunda olacak",
+   "s": "New York Valisi Kathy Hochul iki yapay zekâ yasasını imzaladı; haber 21 Aralık'ta yayımlandı. İlk yasa, üretken AI geliştiren şirketlerden eğitim verilerinin özetini internette yayımlamalarını istiyor. İkincisi, AI ile üretilen ya da düzenlenen içeriğe kaynağını gösteren üst veri (metadata) eklenmesini zorunlu kılıyor.",
+   "k": [
+    "Şirketler verinin kendisini değil, yalnızca özetini açıklamak zorunda.",
+    "Özetlerde modeldeki önyargılar ve özel veri kullanılıp kullanılmadığı da yer alacak.",
+    "Büyük platformlar bu üst veriyi silemeyecek, tespit ettiklerinde kullanıcıya göstermek zorunda kalacak.",
+    "Habere göre özetler, bir sanatçının eserinin kullanıldığını kanıtlamasına tek başına pek yardımcı olmuyor."
+   ],
+   "w": "'Bu içerik AI ile üretildi' etiketi birçok platformda arayüzün standart bir parçası olabilir; bunu anlaşılır biçimde göstermek bir tasarım işi.",
+   "src": "The Decoder · 21 Aralık",
+   "u": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Google Cloud çalışanlarının silinen yazısı: AI yanıtları web'in 25 yıllık düzenini bozuyor",
+   "s": "İki Google Cloud çalışanı, sonradan silinen bir yazıda arama motorlarıyla siteler arasındaki 25 yıllık anlaşmanın bozulduğunu yazdı. Eskiden arama motorları siteleri tarıyor, karşılığında ziyaretçi gönderiyordu. AI ise içeriği özetleyip tek yanıt verdiği için siteye tıklayan azalıyor. Google bu görüşü resmen reddediyor.",
+   "k": [
+    "Yazarlar, sayfaların botlar için sade bir Markdown kopyasının hazırlanmasını öneriyor.",
+    "Örneklerinde bir ürün sayfası yaklaşık 150 KB'lık HTML'den 2 KB'lık Markdown'a iniyor.",
+    "JavaScript ağırlıklı sayfalar birçok AI botuna boş görünüyor.",
+    "Yazarlar, bu yöntemin işe yaradığına dair henüz az kanıt olduğunu kabul ediyor; Google'ın resmî önerisi hâlâ normal HTML."
+   ],
+   "w": "Portfolyonun AI aramalarında da görünmesini istiyorsan, metinlerinin JavaScript çalışmadan okunabildiğini kontrol et.",
+   "src": "The Decoder · 21 Aralık",
+   "u": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "UX Collective: Moda tasarımcıları neden pikselle değil kumaşla eskiz yapıyor?",
+   "s": "Mehtab Badwal'ın 21 Aralık'ta yayımlanan yazısına göre, prototipi hangi malzemeyle yaptığın aklına gelecek çözümleri de belirliyor. Moda tasarımcısı kumaşı bedene yerleştirince pilenin nasıl düştüğünü görüyor. Dijital ekipler ise çoğu zaman her sorunu aynı araçla çözmeye çalışıyor.",
+   "k": [
+    "Yazarın kendi örneği: bir sohbet ürününde temiz wireframe'ler tempo sorununu gizledi; sorun ancak gerçek süre ve sessizliklerle yapılan canlı diyalogda ortaya çıktı.",
+    "Mozilla, Firefox'un 'Report Broken Site' özelliğini doğrudan Android'de kurunca Figma prototipinde görünmeyen sorunları fark etti.",
+    "Önerilen test: önce sorunun nasıl hissettirdiğini tanımla (ağır, ritmik gibi), sonra kullandığın aracın bu hissi verip veremediğine bak.",
+    "Wireframe yerleşim sorunlarında işe yarıyor ama ağırlık, ritim ve his konusunda yetersiz kalıyor."
+   ],
+   "w": "Sesli, sohbet tabanlı ya da animasyonlu bir akış tasarlıyorsan statik ekran yerine erkenden çalışan bir prototip denemek sana zaman kazandırır.",
+   "src": "UX Collective · 21 Aralık",
+   "u": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "UX Collective: Tasarımcının sonunu AI değil, ego getirir",
+   "s": "Seton Hall Üniversitesi'nde tasarım profesörü olan Michael Buckley, 22 Aralık tarihli yazısında AI'ın mesleği bitirmediğini, zaten var olan zayıflıkları ortaya çıkardığını savunuyor. Ona göre asıl soru AI'ın iyi iş çıkarıp çıkarmadığı değil, müşterilerin neden onu tercih ettiği.",
+   "k": [
+    "Tasarımcılar bir yandan AI'ın kalitesini küçümsüyor, bir yandan da yerlerini almasından korkuyor.",
+    "Mesleki yargı ile kişisel zevk sık sık karışıyor; eleştiri de yetkinliğe saldırı gibi algılanıyor.",
+    "İyi tasarım çoğu zaman göze çarpmıyor, bu yüzden değerini anlatmak zor.",
+    "AI, müşteriye beğenene kadar yeniden üretme imkânı veriyor ama kimse onun fikrine itiraz etmiyor."
+   ],
+   "w": "Bir kararını savunurken 'böyle daha güzel' yerine kullanıcıya ne kazandırdığını anlatmak, seni AI çıktısından ayıran şey olabilir.",
+   "src": "UX Collective · 22 Aralık",
+   "u": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Tasarımda 2026'nın özeti: insan emeğini kanıtlama yılı",
+   "s": "WE AND THE COLOR, 20 Aralık'ta yılın en önemli tasarım gelişmelerini derledi. Dirk Petzold'un ana fikri şu: AI ile üretmek ucuzladıkça, bir işi gerçekten insanın yaptığını gösterebilmek değer kazandı. Yazıda araçlar, iş piyasası, tipografi ve erişilebilirlikten rakamlar var.",
+   "k": [
+    "NN/g'nin 521 UX çalışanıyla yaptığı ankette AI'ın iş süresine etkisi 5 üzerinden 4,2 puan aldı; ancak açık uçlu yorumların yüzde 69'u olumsuzdu.",
+    "Design Better raporuna göre tasarımcıların yüzde 28'inin ekibi küçüldü, yüzde 23'ününki büyüdü; yüzde 57'si kariyeri için endişeli.",
+    "Avrupa'nın dijital erişilebilirlik standardı EN 301 549, eylülde WCAG 2.1'den WCAG 2.2'ye geçti.",
+    "Pantone 2027'nin rengini Aqua Splash (14-4812) olarak açıkladı.",
+    "Creative Boom'un 2027 font listesinde birinci sırayı Klim'in Söhne'si aldı."
+   ],
+   "w": "Yıl sonu portfolyo güncellemende eskizlerini ve karar sürecini göstermek için iyi bir gerekçe; WCAG 2.2'yi de kontrol listene ekle.",
+   "src": "WE AND THE COLOR · 20 Aralık",
+   "u": "https://weandthecolor.com/the-year-in-review-the-biggest-design-news-in-2026/214007"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Oreo'nun yeni logosu ortaya çıktı: daha düz, daha yuvarlak",
+   "s": "Oreo'nun 2027'deki büyük yenilenmesi öncesinde yeni logosu 17 Aralık'ta yemek hesaplarının paylaşımlarıyla ortaya çıktı. Logo artık daha düz ve harfleri daha yuvarlak; yazı da kavis yapmak yerine dik duruyor. Ambalajın nasıl değişeceği henüz bilinmiyor.",
+   "k": [
+    "'O' harfleri daireye yaklaştı, 'R' daha yumuşak bir kıvrım aldı.",
+    "Oreo'nun sahibi Mondelez, eylülde yatırımcılara marka için 2027'de '360 derece' bir yenilenme planladığını söylemişti.",
+    "Planda yeni logo dışında daha iyi ambalaj, daha fazla fiyat seçeneği ve kalite iyileştirmeleri var.",
+    "Oreo 5 milyar dolarlık bir marka."
+   ],
+   "w": "Çok tanınan bir logoda hangi ayrıntının değişip hangisinin korunduğunu incelemek için güncel bir örnek.",
+   "src": "The Dieline · 17 Aralık",
+   "u": "https://thedieline.com/new-oreo-logo-unveiled-ahead-of-360-relaunch-in-2027/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Dezeen yılın en iyi 10 mimarlık ve tasarım sergisini seçti",
+   "s": "Dezeen 21 Aralık'ta 2026'nın öne çıkan 10 mimarlık ve tasarım sergisini listeledi. Listede Londra, New York, Venedik, Kopenhag ve Manchester'dan sergiler var. Dördü yeni yılda da bir süre açık kalıyor.",
+   "k": [
+    "New York MoMA'daki Architects of Liberation, Batı Afrika'nın 1950-1980 arası mimarisini anlatıyor; son gün 2 Ocak 2027.",
+    "İsveç'teki Vandalorum'da Aino ve Alvar Aalto'nun 300'den fazla objesi 24 Ocak'a kadar görülebiliyor.",
+    "Londra Design Museum'daki Simone Brewster sergisi 25 Ocak'a kadar sürüyor; mobilya, takı, heykel ve resim bir arada.",
+    "İsveç'te Artipelag'daki Inner Child, 100'den fazla tasarımcıyla oyun ve yaratıcılığı ele alıyor; 11 Nisan'a kadar açık."
+   ],
+   "w": "Yeni yılda bir Avrupa seyahati planlıyorsan rotana ekleyebileceğin tasarım sergileri hazır; gidemesen de ilham panon için iyi bir liste.",
+   "src": "Dezeen · 21 Aralık",
+   "u": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Microlino'nun üreticisinden üç metreden kısa bir SUV: Microverdi",
+   "s": "Baloncuk biçimli Microlino'yu üreten Micro, 21 Aralık'ta elektrikli Microverdi'yi tanıttı. Şirketin 'dünyanın en küçük SUV'si' dediği araç üç metreden kısa ve yaklaşık bir buçuk metre yüksekliğinde. Üretimin 2027'nin sonlarında başlaması planlanıyor.",
+   "k": [
+    "Çıkarılabilir gövde ve tavan panelleri sayesinde üstü açık araca, buggy'ye ya da pikaba dönüşebiliyor.",
+    "Aynı modüler iskeletten 2,4 ile 3,4 metre arasında farklı araçlar üretilebiliyor.",
+    "8 ya da 15 kWh batarya seçenekleriyle menzil yaklaşık 100 ya da 200 km.",
+    "Hızı 45 km/s ile sınırlı hafif sürümün fiyatı 15.000 eurodan başlıyor; birçok Avrupa ülkesinde 16 yaşından itibaren kullanılabiliyor."
+   ],
+   "w": "Tek iskeletten birçok araç çıkarma fikri, bir tasarım sisteminde az bileşenle çok ekran kurmanın fiziksel karşılığı gibi.",
+   "src": "Dezeen · 21 Aralık",
+   "u": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "UX Collective: GTA 6 ve AI'ın tasarlayamadığı şey",
+   "s": "Ürün tasarımcısı Nassos Kappa, 15 Aralık tarihli yazısında iyi tasarımın aynı odada tartışan insanlardan çıktığını savunuyor. Çıkış noktası, The Game Awards'ta Yılın Oyunu seçilen GTA 6. Yapımcı Take-Two'nun CEO'su, oyunun yapımında üretken AI'ın hiç rol almadığını söylüyor.",
+   "k": [
+    "GTA 6, dokuz adaylıktan sekiz ödülle ayrıldı.",
+    "Yazar AI'ı her gün kullanıyor: yirmi kadar fikri günler yerine on dakikada üretebildiğini anlatıyor.",
+    "Bir toplantıda AI ile hızlıca yaptığı bildirim rozeti prototipi tartışmayı bitirmedi, tersine daha verimli hale getirdi.",
+    "Vardığı sonuç: hazırlığı ve yazıya dökmeyi AI yapabilir, fikri tasarıma dönüştüren konuşma insanlarda kalır."
+   ],
+   "w": "AI prototipini son karar olarak değil, ekipte tartışma başlatacak malzeme olarak toplantıya götürmeyi deneyebilirsin.",
+   "src": "UX Collective · 15 Aralık",
+   "u": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675"
+  }
+ ],
+ "ux": [
+  {
+   "n": 17,
+   "t": "Occam'ın Usturası",
+   "d": "Aynı sonucu eşit derecede iyi açıklayan seçenekler arasından en az varsayım gerektireni seç. Tasarımdaki karşılığı şu: Karmaşıklığı azaltmanın en iyi yolu onu baştan eklememektir. Her öğeyi tek tek sorgula, işlevi bozmadan çıkarabildiğin kadarını çıkar. İlke adını 14. yüzyıl İngiliz düşünürü Ockhamlı William'dan alıyor.",
+   "tr": "Bugün üzerinde çalıştığın bir ekrandan sırayla birer öğe gizle ve ana görevin hâlâ tamamlanıp tamamlanmadığına bak; eksikliği hissedilmeyen her öğeyi çıkar.",
+   "u": "https://lawsofux.com/occams-razor/"
+  }
+ ],
+ "nba": {
+  "home": "TOR",
+  "hn": "Raptors",
+  "away": "HOU",
+  "an": "Rockets",
+  "hs": 108,
+  "as": 106,
+  "res": "Mağlubiyet",
+  "time": "Son maç · 20 Aralık Pazar (ABD) deplasman",
+  "venue": "Scotiabank Arena, Toronto",
+  "star": "Rockets dün gece oynamadı. Son maçta Alperen Şengün 26 sayı, 10 ribaund, 7 asist; Fred VanVleet 6 üçlükle 22, Kevin Durant 21 sayı · sıradaki maç: 76ers deplasmanı, 24 Aralık Perşembe 03:30 TSİ",
+  "rec": "Sezon: 21 G – 8 M",
+  "u": "https://nerdsports.com/2026/12/20/raptors-rockets-murray-boyles-game-recap/",
+  "games": [
+   [
+    "PHX",
+    "MIN",
+    119,
+    113,
+    "Dün gece · Devin Booker 40, LaMelo Ball (MIN) 39 sayı"
+   ],
+   [
+    "CLE",
+    "NYK",
+    107,
+    100,
+    "Dün gece · Sam Merrill 8 üçlükle 26 sayı"
+   ],
+   [
+    "CHA",
+    "PHI",
+    107,
+    96,
+    "Dün gece · Rockets'ın sıradaki rakibi kaybetti"
+   ],
+   [
+    "ORL",
+    "SAC",
+    136,
+    103,
+    "Dün gece · Desmond Bane 30 sayı"
+   ],
+   [
+    "MEM",
+    "NOP",
+    102,
+    90,
+    "Dün gece · Cedric Coward 18 sayı"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "20:00",
+   "t": "Pelin Halkacı Akın & İris Şentürker",
+   "p": "CRR Konser Salonu, Harbiye",
+   "d": "Keman ve piyano resitali: Beethoven'in 5 numaralı 'İlkbahar' ve 7 numaralı sonatları ile Richard Strauss'un keman sonatı. Yaklaşık 80 dakika sürüyor; biletler 66 TL'den başlıyor, Biletix'te.",
+   "u": "https://oazis.app/tr/event/pelin-halkaci-akin-iris-senturker"
+  },
+  {
+   "k": "Sinema",
+   "time": "20:00",
+   "t": "Sihirli Eldivenler (Los guantes mágicos)",
+   "p": "Sinematek/Sinema Evi, Kadıköy",
+   "d": "Arjantinli yönetmen Martín Rejtman'ın 2003 yapımı komedi-dramı. Sevgilisinden ayrılmak üzere olan taksi şoförü Alejandro, işini bırakıp plastik eldiven yatırımına ortak oluyor.",
+   "u": "https://sinematek.kadikoy.bel.tr/takvim"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:30",
+   "t": "Bir Aile Provası: Yaşayın Gitsin",
+   "p": "AKM Tiyatro Salonu, Taksim",
+   "d": "Annesinin anıları ve kız kardeşinin ilgisizliği arasında kendini yeniden bulmaya çalışan Figen'in hikâyesini anlatan komedi. Hasibe Eren ve Devin Özgür Çınar da oyuncular arasında. 90 dakika, 13 yaş ve üzeri; biletler Biletix'te.",
+   "u": "https://akmistanbul.gov.tr/tr/etkinlik/bir-aile-provasi-yasayin-gitsin"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:30",
+   "t": "Bengi İdil Uras ile Beng Beng Show",
+   "p": "DasDas, Ataşehir",
+   "d": "Bengi İdil Uras'ın sahne arkasında yaşananları eğlenceli bir dille anlattığı komedi gösterisi. Bilet fiyatları 750 TL ile 1.850 TL arasında, Mobilet'te.",
+   "u": "https://konserbilet.com/etkinlikler/bengi-idil-uras-ile-beng-beng-show-dasdas-istanbul-2026-12-22-mobilet"
+  },
+  {
+   "k": "Sergi",
+   "time": "10:00–19:00",
+   "t": "Cumhuriyetin Kamera Arkası",
+   "p": "Pera Müzesi, Beyoğlu",
+   "d": "1920'lerden 1950'lerin başına İstanbul'un gündelik hayatını ve foto muhabirliğinin perde arkasını gösteren arşiv sergisi. 20 binden fazla basın fotoğrafından yola çıkıyor; 28 Mart 2027'ye kadar açık.",
+   "u": "https://www.peramuzesi.org.tr/sergi/cumhuriyetin-kamera-arkasi/1325"
+  },
+  {
+   "k": "Sergi",
+   "time": "12:00–20:00",
+   "t": "Düşbükey (son gün)",
+   "p": "AKM Müzik Platformu, Taksim",
+   "d": "Hatice Altan'ın, tiyatro yönetmeni Yücel Erten'in sahnelediği oyunlardan esinlenen resimleri. Sergi bugün kapanıyor; AKM'de akşam oyununa gideceksen öncesinde uğrayabilirsin.",
+   "u": "https://indigodergisi.com/2026/12/akm-bu-hafta-14-20-aralik/"
+  }
+ ],
+ "mz": [
+  {
+   "id": "aretha-franklin-respect-otis-redding",
+   "konu": "Aretha Franklin · Respect",
+   "t": "Bu marşı aslında bir erkek yazdı",
+   "s": "'Respect'i Otis Redding 1965'te bir erkeğin ağzından söyledi. Aretha Franklin 14 Şubat 1967'de şarkıyı bir kadının sözlerine dönüştürerek yeniden kaydetti; harf harf söylenen 'R-E-S-P-E-C-T' bölümü de onun sürümüyle geldi. Şarkı ABD'de bir numara oldu, iki Grammy aldı ve 2021'de Rolling Stone'un tüm zamanların en iyi 500 şarkısı listesinde ilk sıraya çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Respect_(song)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "louis-armstrong-wonderful-world-1000-kopya",
+   "konu": "Louis Armstrong · What a Wonderful World",
+   "t": "ABD'de önce 1.000 kopya bile satmadı",
+   "s": "Armstrong şarkıyı Ağustos 1967'de Las Vegas'ta, gece 2'de başlayan bir kayıtta söyledi. Plak şirketinin başkanı Larry Newton yavaş temposunu beğenmeyip kaydı durdurmaya kalkınca stüdyodan çıkarıldı, sonra da plağı tanıtmadı. Şarkı ABD'de 1.000'den az sattı ama Nisan 1968'de İngiltere'de bir numara oldu.",
+   "u": "https://en.wikipedia.org/wiki/What_a_Wonderful_World",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "foo-fighters-isim-ufo-tek-basina-album",
+   "konu": "Foo Fighters",
+   "t": "Grup sanılan ilk albümü tek kişi çaldı",
+   "s": "Nirvana'nın davulcusu Dave Grohl, Ekim 1994'te 15 şarkısını kaydederken bir gitar bölümü dışında bütün enstrümanları kendisi çaldı. Kayıtları kendi adıyla değil, bir grup sanılsın diye Foo Fighters adıyla çıkarmak istedi. Bu ad, İkinci Dünya Savaşı'nda tanımlanamayan uçan cisimler için kullanılan bir terimdi.",
+   "u": "https://en.wikipedia.org/wiki/Foo_Fighters",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "band-aid-do-they-know-24-saat-studyo",
+   "konu": "Band Aid · Do They Know It's Christmas?",
+   "t": "Bir günde kaydedildi, 8 milyon sterlin topladı",
+   "s": "Bob Geldof ve Midge Ure bu şarkıyı Etiyopya'daki kıtlık için yazdı. Yapımcı Trevor Horn, Londra'daki stüdyosunu 25 Kasım 1984'te 24 saatliğine ücretsiz verdi; Sting, Bono ve Boy George da kayda katıldı. Şarkı İngiltere'de ilk haftasında yaklaşık bir milyon sattı ve bir yılda 8 milyon sterlin topladı.",
+   "u": "https://en.wikipedia.org/wiki/Do_They_Know_It%27s_Christmas%3F",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "gorillaz-mtv-sanal-grup-1998",
+   "konu": "Gorillaz",
+   "t": "Çizgi karakterlerden oluşan grup, MTV izlerken doğdu",
+   "s": "Blur'ün solisti Damon Albarn ile çizer Jamie Hewlett, Gorillaz'ı 1998'de Londra'da kurdu. MTV izlerken gördükleri yapay gruplardan sıkılıp daha ilginç bir 'yapay grup' yaratmaya karar verdiler. Grubun dört üyesi de kurgusal: 2-D, Murdoc Niccals, Noodle ve Russel Hobbs.",
+   "u": "https://en.wikipedia.org/wiki/Gorillaz",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "polar-express-tom-hanks-alti-rol",
+   "konu": "Kutup Ekspresi / The Polar Express (2004)",
+   "t": "Tom Hanks tek filmde altı rol oynadı",
+   "s": "10 Kasım 2004'te ABD'de vizyona giren filmde Tom Hanks, ana karakter dahil altı rolü hareket yakalama tekniğiyle canlandırdı; çocuğun sesi ise Daryl Sabara'nın. Film 165-170 milyon dolarla o güne kadarki en pahalı animasyondu. Yeniden gösterimlerle birlikte dünyada 329 milyon dolar hasılat yaptı.",
+   "u": "https://en.wikipedia.org/wiki/The_Polar_Express_(film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "ruhlarin-kacisi-on-yasindaki-kiz",
+   "konu": "Ruhların Kaçışı / Spirited Away (2001)",
+   "t": "On yaşındaki bir kız için yapıldı",
+   "s": "Hayao Miyazaki filmi, arkadaşının on yaşındaki kızını düşünerek yaptı. Ruhların Kaçışı 2002'de Berlin'de Altın Ayı'yı paylaştı, 2003'te En İyi Animasyon Oscar'ını kazandı. Japonya'da 19 yıl boyunca tüm zamanların en çok hasılat yapan filmiydi; rekoru 2020'de Demon Slayer: Mugen Train kırdı.",
+   "u": "https://en.wikipedia.org/wiki/Spirited_Away",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kis-uykusu-altin-palmiye-cehov",
+   "konu": "Kış Uykusu (2014)",
+   "t": "Altın Palmiyeli film bir Çehov öyküsünden doğdu",
+   "s": "Nuri Bilge Ceylan'ın filmi, 2014'te Cannes'da Altın Palmiye'yi kazandı. Ceylan senaryoyu eşi Ebru Ceylan'la birlikte, Çehov'un 'Karım' öyküsünden ve Dostoyevski'nin Karamazov Kardeşler'inden esinlenerek yazdı. 196 dakikayla o yıl yarışmanın en uzun filmiydi; jüri başkanı Jane Campion filmi 'ustaca' buldu.",
+   "u": "https://en.wikipedia.org/wiki/Winter_Sleep_(film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "mash-final-106-milyon-izleyici",
+   "konu": "M*A*S*H (1972-1983)",
+   "t": "Finalini 106 milyon kişi izledi",
+   "s": "Kore Savaşı'nda bir sahra hastanesini anlatan dizinin son bölümü 28 Şubat 1983'te CBS'te yayımlandı. Ortalama 105,97 milyon kişiyle ABD televizyon tarihinin en çok izlenen dizi bölümü oldu. Bölümü, başrol oyuncusu Alan Alda yönetti; toplam izleyici rekorunu ancak 2010'da Super Bowl geçebildi.",
+   "u": "https://en.wikipedia.org/wiki/Goodbye,_Farewell_and_Amen",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kuzularin-sessizligi-bes-buyuk-oscar",
+   "konu": "Kuzuların Sessizliği / The Silence of the Lambs (1991)",
+   "t": "Beş büyük Oscar'ın hepsini aldı",
+   "s": "Film, En İyi Film, Yönetmen, Erkek Oyuncu, Kadın Oyuncu ve Uyarlama Senaryo Oscar'larını birlikte kazandı. Hannibal Lecter rolü önce Sean Connery'ye teklif edildi, o reddedince Anthony Hopkins'e gitti. Clarice rolünü de Michelle Pfeiffer ve Meg Ryan geri çevirdi. 19 milyon dolarlık film 272,7 milyon dolar kazandı.",
+   "u": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "ren-geyigi-goz-kisin-mavi",
+   "q": "Ren geyiğinin gözünün içindeki yansıtıcı tabaka kışın hangi renge döner?",
+   "c": [
+    "Kırmızı",
+    "Mavi",
+    "Yeşil",
+    "Beyaz"
+   ],
+   "a": "Mavi",
+   "s": "Arktik ren geyiklerinde retinanın arkasındaki yansıtıcı tabaka yazın altın rengi, kışın ise mavi. Bu değişimin, aylarca süren kış karanlığında daha iyi görmelerini ve avcıları fark etmelerini sağladığı düşünülüyor. Ren geyiği ayrıca dişisinin de normalde boynuz çıkardığı tek geyik türü.",
+   "u": "https://en.wikipedia.org/wiki/Reindeer",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "en-buyuk-col-antarktika",
+   "q": "Dünyanın en büyük çölü hangisi?",
+   "c": [
+    "Sahra",
+    "Gobi",
+    "Antarktika",
+    "Arabistan Çölü"
+   ],
+   "a": "Antarktika",
+   "s": "Bir yeri çöl yapan sıcaklık değil, yağışın azlığı. Antarktika yaklaşık 14,2 milyon kilometrekareyle ilk sırada, onu 13,9 milyonla Arktik izliyor. 9,2 milyon kilometrekarelik Sahra ise ancak üçüncü. Antarktika'nın iç platosuna yılda yalnızca 50 mm kadar yağış düşüyor.",
+   "u": "https://en.wikipedia.org/wiki/Desert",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "iskocya-ulusal-hayvani-unicorn",
+   "q": "İskoçya'nın ulusal hayvanı hangisi?",
+   "c": [
+    "Kızıl geyik",
+    "Tek boynuzlu at",
+    "Altın kartal",
+    "İskoç sığırı"
+   ],
+   "a": "Tek boynuzlu at",
+   "s": "İskoçya'nın ulusal hayvanı efsanevi bir yaratık olan tek boynuzlu at (unicorn). 1603'ten önce İskoç krallarının armasını iki tek boynuzlu at taşıyordu. Bugünkü Birleşik Krallık armasında da İngiltere'yi aslan, İskoçya'yı tek boynuzlu at temsil ediyor.",
+   "u": "https://en.wikipedia.org/wiki/National_symbols_of_Scotland",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "westray-en-kisa-ucus-53-saniye",
+   "q": "Dünyanın en kısa tarifeli uçuşunun rekor süresi ne kadar?",
+   "c": [
+    "53 saniye",
+    "4 dakika",
+    "9 dakika",
+    "15 dakika"
+   ],
+   "a": "53 saniye",
+   "s": "İskoçya'nın Orkney adalarındaki Westray ile Papa Westray arasında yalnızca 2,7 kilometre var. Loganair'in bu hattaki uçuşu tarifede bir buçuk dakika görünüyor, havada geçen süre ise bir dakikaya yakın. Rekor 53 saniyeyle pilot Stuart Linklater'a ait.",
+   "u": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "pluton-adini-11-yasinda-kiz-koydu",
+   "q": "Plüton'a bu adı kim önerdi?",
+   "c": [
+    "Albert Einstein",
+    "11 yaşında bir öğrenci",
+    "Bir gazete okurları anketi",
+    "Walt Disney"
+   ],
+   "a": "11 yaşında bir öğrenci",
+   "s": "Clyde Tombaugh 18 Şubat 1930'da Plüton'u keşfettikten sonra adı, Oxford'da yaşayan 11 yaşındaki Venetia Burney önerdi. Plüton, Güneş'in çevresini yaklaşık 248 yılda dolaşıyor; yani keşfinden bu yana daha bir turunu tamamlamadı. 2006'da gezegen tanımı değişince 'cüce gezegen' sayıldı.",
+   "u": "https://en.wikipedia.org/wiki/Pluto",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "tip": "Takım",
+   "id": "tomjanovich-heart-of-a-champion",
+   "konu": "Rudy Tomjanovich · Rockets",
+   "t": "'Bir şampiyonun yüreğini asla hafife almayın'",
+   "s": "Tomjanovich, oyuncu olarak bütün NBA kariyerini Rockets'ta geçirdi ve beş kez All-Star seçildi. Aralık 1977'de sahadaki bir kavgayı ayırmaya koşarken yediği yumruk yüzünden beş ay oynayamadı. Koç olarak takımı 1994 ve 1995'te şampiyon yaptı; ünlü 'Don't ever underestimate the heart of a champion' sözünü ikinci şampiyonluktan sonra söyledi.",
+   "u": "https://en.wikipedia.org/wiki/Rudy_Tomjanovich",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "tip": "Oyuncu",
+   "id": "jokic-41-sira-taco-bell-reklami",
+   "konu": "Nikola Jokić",
+   "t": "Seçildiği an ekranda taco reklamı vardı",
+   "s": "Denver Nuggets, Jokić'i 2014 draftında 41. sıradan seçti. ESPN o sırada Taco Bell reklamı yayımladığı için seçim yalnızca ekranın altındaki yazı bandında göründü. Jokić 2021, 2022 ve 2024'te MVP oldu; bu ödülü alan en düşük sıradan seçilmiş oyuncu. 2023'te de Nuggets'a ilk şampiyonluğunu kazandırdı.",
+   "u": "https://en.wikipedia.org/wiki/Nikola_Joki%C4%87",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "tip": "Takım",
+   "id": "lakers-1972-33-mac-galibiyet-serisi",
+   "konu": "Los Angeles Lakers · 1971-72",
+   "t": "33 maç üst üste kazandılar",
+   "s": "Lakers'ın 1971-72 sezonundaki 33 maçlık galibiyet serisi, 9 Ocak 1972'de Milwaukee Bucks'a 120-104 kaybettikleri maçla sona erdi. Takım normal sezonu 69 galibiyet 13 mağlubiyetle bitirdi ve finalde New York Knicks'i 4-1 yenerek şampiyon oldu.",
+   "u": "https://en.wikipedia.org/wiki/1971%E2%80%9372_Los_Angeles_Lakers_season",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

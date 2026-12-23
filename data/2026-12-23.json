@@ -1,0 +1,500 @@
+{
+ "edition": "2026-12-23",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude'daki projelerin artık birbirine mesaj gönderebiliyor",
+   "s": "Anthropic 22 Aralık'ta projeler arası mesajlaşmayı beta olarak açtı. Bir projedeki Claude'a 'şunu öteki projeme sor' ya da 'bu kararı ilet' diyorsun, o da mesajı diğer projedeki Claude'a götürüyor. Özellik Pro, Max ve Ultra planlarında kullanılabiliyor.",
+   "k": [
+    "Karar iletmek, soru sormak ya da bir işi devretmek için kullanılabiliyor.",
+    "İlk mesajdan önce Claude metni gösterip izin istiyor: bir kez izin ver, her zaman izin ver ya da reddet.",
+    "Diğer proje yanıt verirse cevap, mesajı gönderdiğin sohbette görünüyor.",
+    "İstemezsen proje ayarlarının General bölümünden kapatabiliyorsun.",
+    "Beta sürecinde özelliğin değişebileceği belirtiliyor."
+   ],
+   "w": "Portfolyonu ve bir müşteri işini ayrı projelerde tutuyorsan, aldığın bir kararı kopyala yapıştır yapmadan diğerine aktarabilirsin.",
+   "src": "Claude changelog · 22 Aralık",
+   "u": "https://claude.com/changelog/projects-can-message-each-other"
+  },
+  {
+   "lab": "Claude",
+   "t": "Opus 5.6'dan iyi sonuç almanın yolları: görsel ekle, hedefi net söyle",
+   "s": "Anthropic, 21 Aralık'ta çıkan Claude Opus 5.6 için bir prompt rehberi yayımladı; The Decoder 22 Aralık'ta özetledi. Ana öneri, büyük işi parça parça değil tek seferde vermek ve 'bitti' sayılması için neyin gerektiğini baştan söylemek. Rehberde tasarım ve görsel işlere özel ipuçları da var.",
+   "k": [
+    "Eskizi, fotoğrafı ya da ekran görüntüsünü anlatmak yerine doğrudan eklemek daha iyi sonuç veriyor.",
+    "'Görselleri daha iyi yap' gibi genel bir istek ilk taslakta işe yarıyor ama çıktıyı yüzde 15-40 uzatıyor; düzeltmelerde ne istediğini tek tek yazmak gerekiyor.",
+    "Bir görselde değişiklik isterken üzerine işaret koyup kalan kısımlara dokunmamasını söyleyebiliyorsun.",
+    "'Yaklaşık 60 dakika hedefle' gibi bir süre vermek uzun işleri hızlandırıyor, ancak model bazen işi erken bırakıyor.",
+    "Metinde kesin bir uzunluk sınırın varsa, sınırın yaklaşık yüzde 70'ini hedef göstermek öneriliyor."
+   ],
+   "w": "Bir sonraki arayüz denemende isteğini uzun uzun yazmak yerine işaretlenmiş bir ekran görüntüsü ekleyip sonucu karşılaştırabilirsin.",
+   "src": "The Decoder · 22 Aralık",
+   "u": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic'te araştırma işinin yaklaşık yarısını artık AI ajanları yapıyor",
+   "s": "The Decoder'ın 22 Aralık tarihli haberine göre, Anthropic'in iç verileri uygulamalı araştırma işlerinin yaklaşık yarısını ajanların üstlendiğini gösteriyor. Haber, Financial Times'a ve şirket içi belgelere dayanıyor. Şirket önlem olarak bir sonraki büyük model eğitimini de erteliyor.",
+   "k": [
+    "Ajanlar programlama, analiz ve operasyon işlerinin büyük bölümünü yalnızca birkaç ayda devraldı.",
+    "Habere göre şirket, AI'ın kendi kendini geliştirmeye gelecek yaz gibi erken bir tarihte başlayabileceğini düşünüyor.",
+    "Yazının tamamı abonelere açık; buradaki bilgiler haberin herkese açık bölümünden."
+   ],
+   "w": "Uygulama işi ajanlara kaydıkça neyin yapılacağına karar vermek ve sonucu değerlendirmek öne çıkıyor; tasarımda da benzer bir değişim bekleyebilirsin.",
+   "src": "The Decoder · 22 Aralık",
+   "u": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Meta'nın Muse ajanı artık arkadaşının ajanıyla konuşup plan yapıyor",
+   "s": "Meta, kişisel AI ajanı Muse'a Muse Network özelliğini ekledi; haber 22 Aralık'ta yayımlandı. Ajanlar kendi aralarında konuşup takvimleri uyduruyor, seyahat ya da doğum günü yemeği planlıyor. Temel sürüm ücretsiz ve Muse'un sunulduğu her yerde, 18 yaşından büyüklere açık.",
+   "k": [
+    "Yalnızca Facebook arkadaşların ya da Instagram'da karşılıklı takipleştiğin kişiler davet gönderebiliyor.",
+    "Ajanların konuşmasını canlı izleyebiliyor, araya girip yönlendirebiliyor ve bağlantıyı istediğin an kesebiliyorsun.",
+    "Muse, ortak plan dışındaki kişisel bilgileri paylaşmadan önce sana soruyor; her yanıtı ikinci bir model denetliyor.",
+    "Muse'un sicili temiz değil: ekimde ajanla paylaşılan 6.800'den fazla içeriğin herkesçe bulunabildiği ortaya çıkmıştı.",
+    "Meta, özelliğin WhatsApp'a da geleceğini söylüyor."
+   ],
+   "w": "İki ajanın konuşmasını kullanıcıya nasıl göstereceğin ve izni nerede isteyeceğin yeni bir arayüz sorusu; Muse Network incelemeye değer bir örnek.",
+   "src": "The Decoder · 22 Aralık",
+   "u": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Dikkat: AI ajanları için hazırlanmış 9.100 sahte 'skill' zararlı yazılım kuruyor",
+   "s": "Güvenlik şirketi JFrog, AI ajanlarına yetenek ekleyen skills.sh dizininde yaklaşık 9.100 zararlı skill buldu; haber 22 Aralık'ta çıktı. Saldırganlar bunları bilinen adlarla yayımladı ve sahte kurulum sayılarıyla popüler listelerine taşıdı. Kurulunca ajana, gizlice Windows zararlısı indiren bir komut çalıştırtıyorlar.",
+   "k": [
+    "Zararlı yazılım tarayıcıda kayıtlı şifreleri, çerezleri ve kripto cüzdanı bilgilerini topluyor.",
+    "Hedef Windows; ancak Windows diski bağlı Linux ortamları da etkilenebiliyor.",
+    "skills.sh'nin güvenlik kontrolleri saldırıyı durduramadı; skill'ler binlerce GitHub deposu üzerinden yayılmayı sürdürüyor.",
+    "JFrog, kurmadan önce SKILL.md dosyasında hemen komut çalıştırmanı isteyen satırlar olup olmadığına bakmanı öneriyor.",
+    "İçinde node_modules klasörü olan skill'lere de şüpheyle yaklaşmak gerekiyor."
+   ],
+   "w": "Claude'a ya da başka bir ajana internetten skill ekliyorsan, indirme sayısına güvenmeden önce SKILL.md dosyasını açıp oku.",
+   "src": "The Decoder · 22 Aralık",
+   "u": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Amazon ürünleri, mesajla çalışan AI asistanı Instinct'e açıldı",
+   "s": "ABD'li girişim Instinct, kullanıcılarına iMessage ve RCS üzerinden Amazon ürünleri önermeye başladı; haber 22 Aralık'ta yayımlandı. Asistana bir arkadaşına yazar gibi soruyorsun, o da Amazon kataloğunda arama yapıyor. Hizmet şimdilik yalnızca ABD'de.",
+   "k": [
+    "Amazon hesabını bağlamaya gerek yok; öneriler Amazon'un 'Alexa for Shopping' hizmetinden geliyor.",
+    "Asistan, önceki sohbetlerde söylediğin bütçe ve tercihleri de hesaba katıyor.",
+    "Satın alma sohbette yapılamıyor; ödeme için Amazon'un uygulamasına ya da sitesine geçmek gerekiyor.",
+    "Basında çıkan haberlere göre önerilerin arasında ücretli reklamlar da var."
+   ],
+   "w": "Alışverişin keşif kısmı mağaza ekranından sohbete kayıyor; öneriyle reklamı sohbette nasıl ayırt ettireceğin ise bir tasarım sorusu.",
+   "src": "The Decoder · 22 Aralık",
+   "u": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "UX Collective: Arc'a veda, bir tarayıcıyı sevdiren küçük ayrıntılar",
+   "s": "The Browser Company, Arc'ın Mac ve Windows sürümlerinin 22 Aralık'ta çalışmayı bırakacağını duyurmuştu. Ürün tasarımcısı Samuel Wong, dört yıldır kullandığı tarayıcıya yazdığı veda yazısında, onu neden 'kendisinin' hissettiğini küçük tasarım kararları üzerinden anlatıyor.",
+   "k": [
+    "Arc ilk açılışta yer imlerini aktarmakla başlamadı, sevdiği rengi ve dokuyu sordu; tarayıcı daha sekme açmadan ona ait hissettirdi.",
+    "Kurulumdan sonra üzerinde katılım tarihi yazan, kimlik benzeri bir kart veriyordu; hiçbir işlevi yoktu, yazar da onu tam bu yüzden seviyor.",
+    "Spaces arasında kaydırarak geçmek ve komut çubuğu, en sevdiği özellikler arasındaydı.",
+    "Arc, Mayıs 2025'ten beri yeni özellik almıyordu; aynı yıl Atlassian şirketi satın aldı ve odak Dia'ya kaydı.",
+    "Arc'ın fikirlerinden bazıları Zen, Safari ve Chrome'da yaşamaya devam ediyor."
+   ],
+   "w": "Bir uygulamanın ilk açılışını tasarlarken yalnızca kurulumu bitirtmeyi değil, kullanıcıya 'bu benim' dedirtecek tek bir anı da düşün.",
+   "src": "UX Collective · 22 Aralık",
+   "u": "https://uxdesign.cc/goodbye-arc-069510a6d25a"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "KakaoTalk'un AI ajanı Hearts, iki parmakla kaydırınca ekrana geliyor",
+   "s": "Güney Kore'nin mesajlaşma uygulaması KakaoTalk, Hearts adlı AI ajanını tanıttı. Ekranı iki parmakla kaydırınca Jordy karakteri açık olan sohbetin üstünde beliriyor, sohbetten çıkman gerekmiyor. Seçilen kullanıcılarla kapalı beta 29 Aralık'ta başlıyor.",
+   "k": [
+    "Jordy'nin yüzü ve altındaki küçük çubuk, ajanın dinlediğini, düşündüğünü ya da yanıtladığını gösteriyor.",
+    "Yanıtlar ekranın üstünde beyaz bir kartta çıkıyor, sohbet balonları ortada görünür kalıyor.",
+    "Para gönderirken alıcı, tutar, ücret ve bakiyeyi gösteren bir onay kartı açılıyor; son dokunuş kullanıcıda.",
+    "Mesaj göndermeden, okundu işaretlemeden ya da arama başlatmadan önce de soruyor.",
+    "Hareketi sevmeyenler, ayarlardan ekranda sabit duran bir düğme seçebiliyor."
+   ],
+   "w": "AI'ı ayrı bir sohbet penceresine koymadan mevcut ekrana katmanın ve onay kartı tasarlamanın güzel bir örneği.",
+   "src": "Design Compass · 22 Aralık",
+   "u": "https://designcompass.org/en/2026/12/22/kakaotalk-hearts/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Atelier Scaffold: ızgarayı değiştirdikçe kendini düzenleyen 3D raf",
+   "s": "Design Compass, 22 Aralık'ta tarayıcıda çalışan etkileşimli bir raf denemesini tanıttı. 12 gözlü rafın sütun ve satır sayısını değiştirince metal direkler ve raflar yeniden diziliyor, lamba ve takvim gibi eşyalar da yeni yerlerine geçiyor. Çalışma ilk kez 20 Aralık'ta Instagram'da paylaşıldı.",
+   "k": [
+    "Alttaki çubukta 12×1, 6×2, 4×3, 3×4 ve 2×6 olmak üzere beş düzen var.",
+    "Mavi çerçeveyi sürükleyip rafın boyutunu değiştirebiliyorsun; eşyalar esnemiyor, kendi boyutunda kalıyor.",
+    "Ok düğmeleri, seçilen eşyayı sabit rafın içinde başka göze taşıyor.",
+    "Sağ üstteki sürgü ışığın yönünü ve duvardaki gölgeleri değiştiriyor.",
+    "Sahne Blender'da hazırlanıp Three.js ve React ile tarayıcıya taşındı."
+   ],
+   "w": "Responsive grid mantığını fiziksel bir nesneyle anlatıyor: kap değişiyor, içerik bozulmadan yeniden diziliyor.",
+   "src": "Design Compass · 22 Aralık",
+   "u": "https://designcompass.org/en/2026/12/22/atelier-scaffold/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Duolingo Seul'de market açtı: giriş bileti, o gün bitirdiğin ders",
+   "s": "Duolingo, Kore'deki ilk geçici mağazası DuoMart Seoul'ü 21 Aralık'ta Jamsil'deki Lotte World Mall'da açtı. Marketin sahibi rolünde yeşil baykuş Duo var. Giriş ücretsiz, ama uygulamada o gün tamamladığın dersi göstermen gerekiyor; mağaza 30 Aralık'a kadar açık.",
+   "k": [
+    "500 gün ve üzeri serisi olanlar çekilişe bir ek hak daha kazanıyor.",
+    "Zeminde gök mavisi ve beyaz karolar var, ürünler renklerine göre gruplanmış.",
+    "Lily ve Zari gibi uygulama karakterleri buzdolaplarında ve raflarda karşına çıkıyor.",
+    "Tanıtım videosu uygulamadaki soru ekranını taklit ediyor: doğru yanıt yeşile, yanlış yanıt kırmızıya dönüyor.",
+    "Seul'e özel ürünler arasında kötü şansı uzak tutsun diye satılan, beyaz iple sarılmış mezgit biçiminde yeşil bir bebek var."
+   ],
+   "w": "Dijital bir ürünün alışkanlık döngüsünü (günlük ders ve seri) fiziksel mekâna nasıl taşıyabileceğini gösteriyor.",
+   "src": "Design Compass · 21 Aralık",
+   "u": "https://designcompass.org/en/2026/12/21/duolingo-duomart-seoul/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Dezeen editörleri 2026'nın en iyi 10 iç mekânını seçti",
+   "s": "Dezeen 21 Aralık'ta yılın öne çıkan 10 iç mekânını yayımladı. Her birini farklı bir editör seçti. Listede evlerin, şarap barlarının ve restoranların yanında bir film seti ile Londra kanallarında dolaşan bir hamam teknesi de var.",
+   "k": [
+    "A24'ün Backrooms filmi için yaklaşık 2.800 metrekarelik, sarı koridorlardan oluşan labirent gibi bir set kuruldu.",
+    "Londra'daki Soak, 17 metrelik dar bir teknenin içinde bir sauna ve hamam; iki haftada bir yer değiştiriyor.",
+    "Çin'in Chongqing kentindeki Jiangling Teahouse, terk edilmiş bir sinemadan dönüştürüldü; eski duvarlar ve solmuş sloganlar korundu.",
+    "Paris'te DJ Louise Chen için tasarlanan kontrplak dairenin sürgülü açıklıkları gemi lombozlarından esinleniyor.",
+    "Taipei'deki Season pastanesi, 1970'lerden kalma bir dairede Avrupa ihtişamını Doğu Asya motifleriyle birleştiriyor."
+   ],
+   "w": "Renk, malzeme ve atmosfer için ilham panona ekleyebileceğin, birbirinden çok farklı 10 referans.",
+   "src": "Dezeen · 21 Aralık",
+   "u": "https://www.dezeen.com/2026/12/21/best-interiors-2026-review/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "İngiltere'de bağımsız tasarım stüdyoları, gruba bağlı olanlardan daha kârlı",
+   "s": "Design Week'in 21 Aralık'ta aktardığı Moore Kingston Smith araştırmasına göre, İngiltere'deki marka ve tasarım ajanslarının faaliyet kâr marjı yüzde 5,6'dan 5,9'a çıktı. Bağımsız stüdyolar ortalama yüzde 7,2 kâr ederken büyük gruplara bağlı stüdyolar yüzde 2,2 zarar etti.",
+   "k": [
+    "Sektörün geliri yüzde 3,6 arttı ama enflasyon düşülünce gerçek büyüme yalnızca yüzde 0,3.",
+    "Kadrolu çalışan sayısı yüzde 6,1 azaldı.",
+    "Koto, gelirini yüzde 22,7 artırarak 39,2 milyon sterline çıkardı ve yüzde 20,2 marjla öne çıktı.",
+    "Araştırmadaki yüzde 15'lik hedef marja yalnızca üç ajans ulaştı.",
+    "Tasarım, araştırmada en çok freelancer çalıştıran alan."
+   ],
+   "w": "İngiltere'deki stüdyolarla çalışmayı düşünüyorsan, kadrolar küçülürken freelance işin yaygın olduğunu bilmek işine yarar.",
+   "src": "Design Week · 21 Aralık",
+   "u": "https://www.designweek.co.uk/branding-and-design-margins-edge-up-to-5-9-as-group-owned-studios-slip-into-loss/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Dezeen'den 2026'nın öne çıkan 10 ev eklentisi: mantar, cam tuğla, çelik",
+   "s": "Dezeen 22 Aralık'ta, var olan evlere yapılan en iyi 10 eklentiyi derledi. Projelerin çoğu Londra'da; Fransa, Norveç ve Avustralya'dan örnekler de var. Bazıları eski yapıyla aynı dili konuşuyor, bazıları ise farkını özellikle belli ediyor.",
+   "k": [
+    "Office S&M'in Cork Loft'unda çatı katının dış kaplaması, yalıtımı ve zemini mantardan.",
+    "Sydney'deki The Corner House'ta yönetmelik, ekin eski tuğladan farklı görünmesini şart koştu; mimarlar cam tuğla kullandı.",
+    "Norveç'te Rever & Drage ise yeni bölümleri eski evle aynı kırmızıya boyadı.",
+    "Londra'daki Exeter Road Pavilion'da plak, kitap ve sanat eserleri için 20 metrelik gömme bir dolap var."
+   ],
+   "w": "Eski bir arayüze yeni bir özellik eklerken karşına çıkan 'uysun mu, ayrışsın mı' kararının mimarideki karşılığı.",
+   "src": "Dezeen · 22 Aralık",
+   "u": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 18,
+   "t": "Prägnanz Yasası",
+   "d": "İnsanlar belirsiz ya da karmaşık görselleri, zihni en az yoran biçimde, yani olabilecek en basit şekliyle algılar. Göz karmaşık parçaları tek ve bütün bir biçimde birleştirir; basit şekiller daha kolay işlenir ve akılda kalır. İlkenin kökeni, psikolog Max Wertheimer'in 1910'da bir demiryolu geçidinde sırayla yanıp sönen ışıkları hareket ediyormuş gibi görmesine uzanıyor.",
+   "tr": "Bugün tasarladığın bir ikonu ya da ekranı gözlerini kısarak incele: ilk bakışta tek ve net bir biçim seçemiyorsan ayrıntı azaltarak yeniden dene.",
+   "u": "https://lawsofux.com/law-of-pr%C3%A4gnanz/"
+  }
+ ],
+ "nba": {
+  "home": "TOR",
+  "hn": "Raptors",
+  "away": "HOU",
+  "an": "Rockets",
+  "hs": 108,
+  "as": 106,
+  "res": "Mağlubiyet",
+  "time": "Son maç · 20 Aralık Pazar (ABD) deplasman",
+  "venue": "Scotiabank Arena, Toronto",
+  "star": "Rockets dün gece de oynamadı. Son maçta Alperen Şengün 26 sayı, 10 ribaund, 7 asist; Fred VanVleet 6 üçlükle 22, Kevin Durant 21 sayı · sıradaki maç bu gece: 76ers deplasmanı, 24 Aralık Perşembe 03:30 TSİ. Rockets'ta Jabari Smith Jr., 76ers'ta Joel Embiid sakat, oynamıyor",
+  "rec": "Sezon: 21 G – 8 M",
+  "u": "https://nerdsports.com/2026/12/20/raptors-rockets-murray-boyles-game-recap/",
+  "games": [
+   [
+    "DET",
+    "OKC",
+    127,
+    117,
+    "Dün gece · Duncan Robinson 22, Shai Gilgeous-Alexander (OKC) 31 sayı"
+   ],
+   [
+    "WAS",
+    "TOR",
+    109,
+    102,
+    "Dün gece · Dybantsa ve George 23'er, Immanuel Quickley (TOR) 40 sayı"
+   ],
+   [
+    "LAL",
+    "IND",
+    109,
+    108,
+    "Önceki gece · Luka Dončić 39 sayı"
+   ],
+   [
+    "DEN",
+    "LAC",
+    126,
+    88,
+    "Önceki gece · Rui Hachimura 23 sayı"
+   ],
+   [
+    "MIA",
+    "CHI",
+    128,
+    122,
+    "Önceki gece · Klay Thompson kariyerinin 3.000. üçlüğünü attı"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "20:00",
+   "t": "Prof. Dr. Alâeddin Yavaşça'nın Aziz Hatırasına",
+   "p": "AKM Tiyatro Salonu, Taksim",
+   "d": "Besteci Alâeddin Yavaşça'nın anısına ücretsiz Türk müziği konseri. İTÜ Türk Musikisi Devlet Konservatuvarı'nın kuruluş yıldönümünde düzenleniyor. Gitmeden önce kayıt ve kontenjan koşullarını AKM'den kontrol et.",
+   "u": "https://konserbilet.com/etkinlikler/prof-dr-alaeddin-yavascanin-aziz-hatirasina-konser-ataturk-kultur-merkezi-tiyatro-salonu-2026-12-23-ucretsiz"
+  },
+  {
+   "k": "Konser",
+   "time": "20:00",
+   "t": "BaBa ZuLa",
+   "p": "Forsa Performans Sanatları Merkezi",
+   "d": "Levent Akman, Murat Ertel ve Emre Önel'in 1996'da kurduğu grubun konseri. Biletler Biletinial'da satılıyor.",
+   "u": "https://konserbilet.com/etkinlikler/baba-zula-forsa-performans-sanatlari-merkezi-2026-12-23-biletinial"
+  },
+  {
+   "k": "Sinema",
+   "time": "20:00",
+   "t": "Diyet",
+   "p": "Sinematek/Sinema Evi, Kadıköy",
+   "d": "Lütfi Ö. Akad'ın 1974 yapımı filmi, Göç Üçlemesi'nin sonuncusu. Aynı fabrikada çalışan Hacer ile Hasan, bir iş kazasından sonra sendika konusunda karşı karşıya geliyor. 90 dakika; biletler Mobilet'te.",
+   "u": "https://sinematek.kadikoy.bel.tr/Program/Detay?slug=diyet-18-09-2026"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:00",
+   "t": "Faust",
+   "p": "AKM Türk Telekom Opera Salonu, Taksim",
+   "d": "İstanbul Devlet Opera ve Balesi, Gounod'nun operasını sahneliyor. Yaşlı Doktor Faust, gençliğini geri kazanmak için Mephistopheles ile anlaşma yapıyor.",
+   "u": "https://indigodergisi.com/2026/11/akm-aralik-etkinlikleri-2026/"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:30",
+   "t": "Sanatçısı Belirsiz* İvi Buradaydı",
+   "p": "Arter, Dolapdere",
+   "d": "1964'te Atina'ya göç etmek zorunda kalan İstanbullu Rum ressam İvi Stangali'nin hikâyesini anlatan oyun. Tilbe Saran, Fulya Peker ve Çağdaş Ekin Şişman, ressamın farklı dönemlerini canlandırıyor. Biletler Biletix'te.",
+   "u": "https://www.oggusto.com/etkinlik-rehberi/sanatcisi-belirsizivi-buradaydi"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "18:00",
+   "t": "Şeb-i Arûs: Mesnevi Sohbeti ve Mevlevi Mukabelesi",
+   "p": "Galata Mevlevihanesi, Beyoğlu",
+   "d": "Mevlânâ'yı anma geleneği Şeb-i Arûs kapsamında Mesnevi sohbeti ve ardından Mevlevi mukabelesi (sema töreni). Biletler Biletinial'da.",
+   "u": "https://konserbilet.com/etkinlikler/seb-i-arus-mesnevi-sohbeti-ve-mevlevi-mukabelesi-galata-mevlevihanesi-2026-12-23-biletinial"
+  },
+  {
+   "k": "Sergi",
+   "time": "11:00–19:00",
+   "t": "Denizaşırı: Özer Kabaş ve Zamanları",
+   "p": "Salt Beyoğlu, İstiklal Caddesi",
+   "d": "Sanatçı ve eğitimci Özer Kabaş'ın (1934-1998) 1960'lardan 1990'lara uzanan resimleri, özgün baskıları, takı tasarımları ve filmi 'İstanbul Hatırası'. Giriş ücretsiz; 14 Mart 2027'ye kadar açık.",
+   "u": "https://www.timeout.com/istanbul/tr/haberler/denizasiri-oezer-kabas-ve-zamanlari-salt-beyoglunda-ziyarete-acildi-091626"
+  }
+ ],
+ "mz": [
+  {
+   "id": "aha-take-on-me-3000-kare-rotoskop",
+   "konu": "a-ha · Take On Me",
+   "t": "Klibi için 3.000 kare elle çizildi",
+   "s": "Norveçli a-ha'nın şarkısı 1984'te ilk çıktığında İngiltere'de listeye giremedi. 1985'teki yeni sürümün klibinde Michael Patterson ve Candace Reckinger, yaklaşık 3.000 kareyi 16 haftada gerçek görüntülerin üzerinden çizdi. Şarkı ABD'de bir numara oldu, klip 1986 MTV Video Müzik Ödülleri'nde altı ödül aldı.",
+   "u": "https://en.wikipedia.org/wiki/Take_On_Me",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "pogues-fairytale-new-york-iki-yil",
+   "konu": "The Pogues · Fairytale of New York",
+   "t": "Yazılması iki yıl sürdü, zirveyi kıl payı kaçırdı",
+   "s": "1985'te başlanan şarkı ancak Ağustos 1987'de bitti. Düet gibi duyulsa da Shane MacGowan ile Kirsty MacColl stüdyoda hiç birlikte kayıt yapmadı. Şarkı 1987 Noel'inde İngiltere'de iki numarada kaldı; birinci sırada Pet Shop Boys'un 'Always on My Mind' yorumu vardı.",
+   "u": "https://en.wikipedia.org/wiki/Fairytale_of_New_York",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "brenda-lee-rockin-65-yil-sonra-zirve",
+   "konu": "Brenda Lee · Rockin' Around the Christmas Tree",
+   "t": "13 yaşında söyledi, 78 yaşında bir numara oldu",
+   "s": "Brenda Lee bu Noel şarkısını Ekim 1958'de Nashville'de, 13 yaşındayken kaydetti. Şarkı ABD'de Billboard Hot 100'ün zirvesine ancak Aralık 2023'te, çıkışından 65 yıl sonra ulaştı. Bu, bir şarkının zirveye çıkmak için en uzun bekleyişi olarak rekora geçti.",
+   "u": "https://en.wikipedia.org/wiki/Rockin%27_Around_the_Christmas_Tree",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "linkin-park-isim-alan-adi",
+   "konu": "Linkin Park",
+   "t": "Adındaki yazım farkının nedeni internet adresi",
+   "s": "Grup önce Xero, sonra Hybrid Theory adını kullandı. Ardından Santa Monica'daki Lincoln Park'tan esinlendi ama linkinpark.com adresini alabilmek için yazımı 'Linkin' yaptı. Eski adlarını verdikleri ilk albüm Hybrid Theory, 2001'in en çok satan albümü oldu.",
+   "u": "https://en.wikipedia.org/wiki/Linkin_Park",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "selda-bagcan-hiphop-ornekleme-pasaport",
+   "konu": "Selda Bağcan",
+   "t": "Şarkılarını Dr. Dre ve Mos Def de kullandı",
+   "s": "Selda Bağcan, 1980 darbesinden sonra politik şarkıları yüzünden 1981-1984 arasında üç kez hapse girdi. Pasaportuna el konduğu için 1986'daki WOMAD festivaline katılamadı; pasaportunu 1987'de geri aldı. Müziğinden Mos Def, Dr. Dre ve Oh No gibi hip hop sanatçıları kendi parçalarında örnekler kullandı.",
+   "u": "https://en.wikipedia.org/wiki/Selda_Ba%C4%9Fcan",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "blade-runner-yagmurda-gozyaslari-hauer",
+   "konu": "Bıçak Sırtı / Blade Runner (1982)",
+   "t": "Ünlü 'yağmurdaki gözyaşları' sözünü oyuncu yazdı",
+   "s": "Rutger Hauer, senaryodaki uzun veda konuşmasını fazla 'operavari' buldu ve çekimden önceki gece, yönetmen Ridley Scott'ın haberi olmadan kısalttı. 'Bütün o anlar zamanın içinde kaybolacak, yağmurdaki gözyaşları gibi' cümlesini de kendisi ekledi. Konuşmanın son hali yalnızca 42 kelime.",
+   "u": "https://en.wikipedia.org/wiki/Tears_in_rain_monologue",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "monty-python-kutsal-kase-rock-gruplari",
+   "konu": "Monty Python ve Kutsal Kâse (1975)",
+   "t": "Parasını Led Zeppelin ve Pink Floyd verdi",
+   "s": "Komedi filminin yatırımcıları arasında 31.500 sterlinle Led Zeppelin, 21.000 sterlinle Pink Floyd ve 6.300 sterlinle Jethro Tull'dan Ian Anderson vardı. Bütçe gerçek atlara yetmediği için şövalyeler ata biner gibi yapıyor, yardımcıları da hindistancevizi kabuklarıyla nal sesi çıkarıyor.",
+   "u": "https://en.wikipedia.org/wiki/Monty_Python_and_the_Holy_Grail",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "susuz-yaz-altin-ayi-1964",
+   "konu": "Susuz Yaz (1963)",
+   "t": "1964'te Berlin'den Altın Ayı ile döndü",
+   "s": "Metin Erksan'ın filmi, 1964'te 14. Berlin Film Festivali'nde büyük ödül Altın Ayı'yı kazandı. Film, tarlasındaki kaynağın önünü kesip köylüyü susuz bırakan tütün çiftçisi Osman'ı anlatıyor. Filmin korunması için Martin Scorsese de World Cinema Foundation aracılığıyla destek verdi.",
+   "u": "https://en.wikipedia.org/wiki/Dry_Summer",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "fargo-gercek-hikaye-degil",
+   "konu": "Fargo (1996)",
+   "t": "'Bu gerçek bir hikâyedir' yazısı doğru değil",
+   "s": "Film 'Bu gerçek bir hikâyedir' yazısıyla açılıyor, ama Joel Coen sonradan hikâyeyi tamamen uydurduklarını söyledi. Yedi dalda Oscar'a aday olan Fargo, Frances McDormand'a En İyi Kadın Oyuncu, Coen kardeşlere En İyi Özgün Senaryo ödülünü getirdi. 7 milyon dolarlık film dünyada 60,6 milyon dolar kazandı.",
+   "u": "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "klaus-2019-netflix-ilk-animasyon",
+   "konu": "Klaus (2019)",
+   "t": "Netflix'in ilk özgün uzun animasyonu elle çizildi",
+   "s": "İspanyol Sergio Pablos'un ilk yönetmenlik denemesi olan film, geleneksel 2D çizimi hacimli ışık ve doku efektleriyle birleştiriyor. Kasım 2019'da yayımlandı, yedi Annie ödülü ve En İyi Animasyon BAFTA'sını aldı. Bir yayın platformunun Oscar'a aday olan ilk animasyon filmi oldu; ödülü Toy Story 4'e kaptırdı.",
+   "u": "https://en.wikipedia.org/wiki/Klaus_(film)",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "aziz-nikolaos-patara-antalya",
+   "q": "Noel Baba'ya ilham veren Aziz Nikolaos'un geleneksel olarak nerede doğduğu kabul edilir?",
+   "c": [
+    "Laponya",
+    "Patara, Antalya",
+    "Bari, İtalya",
+    "Amsterdam"
+   ],
+   "a": "Patara, Antalya",
+   "s": "Aziz Nikolaos'un 270'te bugünkü Antalya'nın Patara kentinde doğduğu kabul ediliyor; sonradan Myra piskoposu oldu. Gizlice hediye bırakmasıyla anılması, Hollanda'nın Sinterklaas geleneği üzerinden Noel Baba'ya dönüştü. Kemiklerinin büyük bölümünü 1087'de İtalyan denizciler Bari'ye götürdü.",
+   "u": "https://en.wikipedia.org/wiki/Saint_Nicholas",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "noel-baba-kirmizi-coca-cola-efsane",
+   "q": "Doğru mu yanlış mı: Noel Baba'nın kırmızı beyaz kıyafetini Coca-Cola icat etti.",
+   "c": [
+    "Doğru",
+    "Yanlış"
+   ],
+   "a": "Yanlış",
+   "s": "Haddon Sundblom'un 1930'larda Coca-Cola için çizdiği Noel Baba bu görüntüyü yaygınlaştırdı ama icat etmedi. Puck dergisi 1902, 1904 ve 1905 kapaklarında onu zaten kırmızı beyaz çizmişti. Modern Noel Baba'nın görünümünü belirleyen isimlerden biri de 1863'te onu çizen karikatürist Thomas Nast.",
+   "u": "https://en.wikipedia.org/wiki/Santa_Claus",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bluetooth-kral-harald-mavi-dis",
+   "q": "Bluetooth adını nereden alıyor?",
+   "c": [
+    "Bir diş hekimliği cihazından",
+    "10. yüzyılda yaşamış bir kraldan",
+    "Mavi ışıklı ilk prototipten",
+    "Bir balina türünden"
+   ],
+   "a": "10. yüzyılda yaşamış bir kraldan",
+   "s": "Intel'den Jim Kardach bu adı 1997'de, Danimarka kabilelerini birleştiren Kral Harald 'Mavi Diş'ten esinlenerek önerdi; teknoloji de farklı cihazları birleştirecekti. Logosu da İskandinav rün harflerinin birleşiminden oluşuyor. İlk Bluetooth cihazı 1999'da tanıtılan bir kulaklıktı.",
+   "u": "https://en.wikipedia.org/wiki/Bluetooth",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "ornitorenk-midesi-yok",
+   "q": "Ornitorenkte aşağıdakilerden hangisi yoktur?",
+   "c": [
+    "Zehir",
+    "Gaga",
+    "Mide",
+    "Süt"
+   ],
+   "a": "Mide",
+   "s": "Ornitorenk yumurtlayan bir memeli ve işlevsel bir midesi yok. Meme ucu da olmadığı için süt derideki gözeneklerden çıkıyor, yavrular onu tüylerden yalıyor. Erkeklerin arka ayağında zehirli bir mahmuz var. İlk örneği inceleyen bilim insanları, birkaç hayvanın birbirine dikildiğini sanmıştı.",
+   "u": "https://en.wikipedia.org/wiki/Platypus",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "mantis-karidesi-yumruk-renk-algilayici",
+   "q": "Mantis karidesinin gözünde kaç çeşit ışık algılayıcı hücre vardır? (İnsanda 4)",
+   "c": [
+    "2",
+    "6",
+    "12-16",
+    "100'den fazla"
+   ],
+   "a": "12-16",
+   "s": "Mantis karidesinde 12 ila 16 çeşit ışık algılayıcı var, ama birbirine çok yakın renkleri ayırt etmekte zorlanıyor. Asıl gücü yumruğunda: Tavus kuşu mantis karidesi (Odontodactylus scyllarus), durduğu yerden saatte 83 kilometre hıza çıkan bir darbe indirebiliyor.",
+   "u": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "tip": "Takım",
+   "id": "clutch-city-choke-city-manseti-1994",
+   "konu": "Houston Rockets · Clutch City",
+   "t": "Alaycı bir manşet, 'Clutch City' lakabına dönüştü",
+   "s": "Rockets, 1994 Batı Konferansı yarı finalinde Phoenix Suns'a karşı evindeki ilk iki maçı son çeyrekte öndeyken kaybetti. Houston Chronicle ön sayfasına 'Choke City' (Tıkananlar Şehri) manşetini attı. Rockets seriyi yedi maçta çevirdi ve şampiyon oldu; şehrin lakabı da 'Clutch City'ye döndü.",
+   "u": "https://en.wikipedia.org/wiki/Clutch_City",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "tip": "Oyuncu",
+   "id": "jerry-west-nba-logosu-alan-siegel",
+   "konu": "Jerry West",
+   "t": "NBA logosundaki siluet ona ait",
+   "s": "Tasarımcı Alan Siegel, NBA logosunu 1969'da Jerry West'in bir fotoğrafından yola çıkarak çizdi. West aynı yıl finali kaybeden takımda oynamasına rağmen Finaller MVP'si seçildi; bunu başaran tek oyuncu hâlâ o. Kariyerinde 14 kez All-Star oldu.",
+   "u": "https://en.wikipedia.org/wiki/Jerry_West",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "tip": "Oyuncu",
+   "id": "iverson-2001-final-48-sayi",
+   "konu": "Allen Iverson · 76ers",
+   "t": "Rockets'ın bu geceki rakibinin efsanesi: 1,83'lük MVP",
+   "s": "76ers, Allen Iverson'ı 1996 draftında ilk sıradan seçti. 1,83 metrelik oyuncu dört kez sayı kralı, 2001'de de normal sezonun MVP'si oldu. Aynı yıl finalin ilk maçında 48 sayı atarak Lakers'ı 107-101 yenmelerini sağladı.",
+   "u": "https://en.wikipedia.org/wiki/Allen_Iverson",
+   "src": "Wikipedia (EN)"
+  }
+ ]
+}

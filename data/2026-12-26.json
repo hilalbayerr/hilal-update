@@ -1,0 +1,503 @@
+{
+ "edition": "2026-12-26",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude'da yılbaşı hediyesi: 4 Ocak'a kadar iki kat kullanım",
+   "s": "Anthropic, ücretli Claude planlarında kullanım kotasını yılbaşı dönemi için fiilen ikiye katladı. 21 Aralık'ta başlayan kampanyada harcadığın kullanım, hem beş saatlik hem haftalık sınırından yarı yarıya düşüyor. Kampanya Türkiye saatiyle 4 Ocak 03:00'te bitiyor.",
+   "k": [
+    "Pro, Max, Ultra, Team ve kullanıcı başına ücretli Enterprise planlarında geçerli; ücretsiz plan kapsam dışında.",
+    "Bir şey açmana gerek yok, ama hesabının 21 Aralık'tan önce açılmış olması gerekiyor.",
+    "Web, masaüstü, mobil ve Claude Code'da işliyor; API kullanımını kapsamıyor.",
+    "Bir kerelik kota sıfırlama hakkının süresi 24 Aralık'ta doldu."
+   ],
+   "w": "Ücretli planın varsa, kotayı çok harcayan prototip ve tasarım denemelerini 4 Ocak'tan önceye alabilirsin.",
+   "src": "Claude Yardım Merkezi",
+   "u": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+  },
+  {
+   "lab": "Claude",
+   "t": "Claude Duet'te hangi modelin çalışacağını artık sen seçiyorsun",
+   "s": "Claude Duet, Claude'a bir insana yazar gibi mesaj attığın ve senin adına iş yapan uygulama. 21 Aralık'tan beri Pro, Max ve Ultra planlarında Ayarlar'dan hem modeli hem de işe ne kadar çaba harcayacağını seçebiliyorsun. Team planında bu, kurumun ayarlarına bağlı.",
+   "k": [
+    "Seçimin sohbetlerde ve senin başlattığın işlerde geçerli; özetler ve zamanlanmış görevler varsayılan ayarla çalışıyor.",
+    "Daha yüksek çaba düzeyleri kullanım kotanı daha hızlı tüketiyor.",
+    "Duet kendi bulut bilgisayarında çalıştığı için uygulamayı kapatsan da işe devam ediyor.",
+    "E-posta göndermek ya da ödeme yapmak gibi önemli adımlardan önce sana soruyor.",
+    "Duet ücretsiz planda kullanılamıyor."
+   ],
+   "w": "Basit işlerde düşük, tasarım araştırması gibi zor işlerde yüksek çaba seçerek kotanı daha dengeli kullanabilirsin.",
+   "src": "Claude · 21 Aralık",
+   "u": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic'in araştırma desteğinde tartışılan madde: Benzer iş yaparsak hak iddia edemezsin",
+   "s": "Anthropic, Claude'la geliştirilen bilimsel varsayımları sınayacak kurumlara destek veriyor. The Decoder'ın 24 Aralık tarihli haberine göre başvuranlar, Anthropic ileride benzer bir araştırmayı kendisi yaparsa hak talep etmeyeceğini baştan kabul ediyor.",
+   "k": [
+    "Başvurular gizli sayılmıyor; yayımlanmamış veri ve deney planları için de durum aynı.",
+    "Başvuruları Anthropic'in araştırmacıları, dışarıdan uzmanlar ve Claude değerlendirebiliyor.",
+    "Kurumlar kendi verilerinin, sonuçlarının ve buluşlarının sahibi olmaya devam ediyor.",
+    "Haberde, bu maddenin şirketi içinden çıkılması zor hak taleplerinden koruyor olabileceği de belirtiliyor."
+   ],
+   "w": "Bir programa ya da yarışmaya fikir gönderirken gizlilik ve benzer iş maddelerine önceden bakmak, tasarımcılar için de iyi bir alışkanlık.",
+   "src": "The Decoder · 24 Aralık",
+   "u": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Hollanda'da mahkeme Meta'nın AI gözlüklerinin satışını durdurdu",
+   "s": "Amsterdam'daki mahkeme, Meta'nın AI destekli akıllı gözlüklerini Hollanda'da satmayı hemen bırakmasına karar verdi. Şirket, ülkede yaşayanların görüntülerini işleyemeyecek ve AI eğitiminde kullanamayacak. The Decoder'ın 25 Aralık'ta aktardığına göre Meta karara itiraz edecek.",
+   "k": [
+    "Meta karara uymazsa 18 Ocak'tan itibaren günde 100 bin avro, en fazla 10 milyon avro ceza ödeyecek.",
+    "Mahkemeye göre göze çarpmayan tasarım ve kayıt ışığındaki sorunlar gizli çekimi kolaylaştırıyor.",
+    "Yüzleri pikselleri silerek gizlemek, verinin anonim sayılması için yeterli bulunmadı.",
+    "Satılmış gözlüklerin kullanımını kısıtlama talebi reddedildi.",
+    "Meta, gözlüklerdeki korumaların telefonlardakinden çok daha ileri olduğunu savunuyor."
+   ],
+   "w": "Küçük bir kayıt ışığının mahkeme konusu olması, 'şu an kayıttayım' gibi durum göstergelerinin ne kadar açık tasarlanması gerektiğini hatırlatıyor.",
+   "src": "The Decoder · 25 Aralık",
+   "u": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "ChatGPT'nin arama sonuçları kişiden kişiye neden değişiyor?",
+   "s": "OpenAI, ChatGPT'nin web'de arama yaparken kişisel bilgilerden nasıl yararlandığını anlattı. The Decoder'ın 25 Aralık tarihli haberine göre konumun, konuşmanın geri kalanı ve kayıtlı tercihlerin hem yapılan aramayı hem de cevabı değiştirebiliyor.",
+   "k": [
+    "Sonuçlar üç ölçüte göre sıralanıyor: konuyla ilgisi, güncelliği ve sorunun amacı.",
+    "Hafızayı kapatmak kişiselleştirmeyi tamamen bitirmiyor; konum ve özel talimatlar yine kullanılabiliyor.",
+    "Kişiselleştirilmemiş sonuç için geçici sohbet açıp ilk mesajdan önce 'Unpersonalized' seçeneğini işaretlemek gerekiyor.",
+    "Cihaz konumu varsayılan olarak kapalı, ama IP adresinden yaklaşık konum çıkarılıyor.",
+    "Bir sitenin sonuçlarda çıkması için OAI-SearchBot adlı tarayıcıya izin vermesi gerekiyor."
+   ],
+   "w": "ChatGPT'yle rakip ya da trend araştırması yaparken kişiselleştirilmemiş geçici sohbet, daha tarafsız sonuç almanı sağlayabilir.",
+   "src": "The Decoder · 25 Aralık",
+   "u": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "En iyi AI ajanı bile günlük işlerin üçte birine yakınını yapamıyor",
+   "s": "Google DeepMind, 12 modeli Gmail ve Slack gibi 35 uygulamanın kopyalarında günlük işlerle sınadı. The Decoder'ın 25 Aralık'ta aktardığı MultiVerse testinde ilk sıradaki GPT-6 Astra, işlerin yaklaşık yüzde 70'ini tamamlayabildi.",
+   "k": [
+    "Denemelerin yaklaşık yüzde 30'unda ajanlar, eksik bilgiyi kullanıcıya sormadan devam etti.",
+    "Örneğin bir akşam yemeğini ertelerken yeni saati sormak yerine takvimdeki alışılmış saati yazdılar.",
+    "Testteki işler birden fazla uygulamayı birlikte kullanmayı gerektiriyor."
+   ],
+   "w": "Bir AI akışı tasarlıyorsan, ajanın emin olmadığı yerde tahmin yürütmek yerine soru sorduğu bir adım eklemeyi unutma.",
+   "src": "The Decoder · 25 Aralık",
+   "u": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Nvidia ekibinden kodla 3D sahne kuran açık kaynak ajan",
+   "s": "Nvidia'daki bir ekip, kod yazarak Blender'da düzenlenebilir 3D sahneler kuran nano-code2video'yu açık kaynak olarak paylaştı. The Decoder'ın 25 Aralık'ta tanıttığı örnekte ajanlar, çamurlu suyu camından silen bir ralli arabası sahnesi hazırladı.",
+   "k": [
+    "Örnek sahne için 515 ajan 33 saat çalıştı; maliyeti yaklaşık 4.519 dolar oldu.",
+    "Ajanlar, herkesin kullanabildiği GPT-6.3 Astra modeliyle çalıştırıldı.",
+    "Ekip, kodu baştan yalın yazdıran ek beceriyle harcamanın yüzde 53 azaldığını söylüyor.",
+    "Rakamlar ekibin kendi açıklaması; bağımsız olarak doğrulanmadı."
+   ],
+   "w": "Sonuç düz video değil, düzenlenebilir bir Blender sahnesi; 3D ürün görseli hazırlayanlar için izlemeye değer ama şimdilik pahalı.",
+   "src": "The Decoder · 25 Aralık",
+   "u": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "NN/g'nin 2026'da en çok izlenen 10 UX videosu",
+   "s": "Nielsen Norman Group, yılın en çok ilgi gören 10 videosunu 25 Aralık'ta listeledi. İlk sırada, tek bir ekran yerine kullanıcının hedefine göre değişen yapılar tasarlamayı anlatan 'Outcome-Oriented Design' var. Videoların her biri 3-7 dakika.",
+   "k": [
+    "İkinci sıradaki video, Ritual.com'un renk ve görsel hiyerarşiyi nasıl kullandığını inceliyor.",
+    "Üçüncü video, beş görsel tasarım ilkesini Stripe'ın sitesi üzerinden gösteriyor.",
+    "Dördüncü video sekmelerin ne zaman ve nasıl kullanılacağını anlatıyor.",
+    "Listede nitel analizi AI'a bırakmanın neden ters tepebileceğini anlatan bir video da var."
+   ],
+   "w": "Hafta sonu kahveni içerken Stripe ve sekme videolarını izleyip pazartesi kendi ekranına uygulayabilirsin.",
+   "src": "NN/g · 25 Aralık",
+   "u": "https://www.nngroup.com/articles/top-videos-2026/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "UX Collective: 'İnsan eliyle yapıldı' demek marka olmaya yetmez",
+   "s": "25 yılı aşkın deneyimi olan UX tasarımcısı Dan Maccarone, 25 Aralık tarihli yazısında AI kullanmamayı marka vaadine dönüştürmenin zayıf bir strateji olduğunu savunuyor. Ona göre tasarımcının asıl değeri, aracın ürettiği işin iyisini kötüsünden ayırabilmesi.",
+   "k": [
+    "Müşterinin AI'la yaptığı kaba taslağı hafife almak yerine konuşmayı başlatan bir brief gibi kullanmayı öneriyor.",
+    "AI ile yapılan sitelerin birbirine benzediğini gösteren bir araştırmayı hatırlatıyor; durumu Bootstrap dönemine benzetiyor.",
+    "Göz tembelleşmesin diye ilk eskizi elle yapmayı ve AI çıktısının üzerinde düzeltme yapmayı tavsiye ediyor.",
+    "Başlangıç işlerini AI üstlendikçe yeni kıdemli tasarımcıların nasıl yetişeceğini sorguluyor."
+   ],
+   "w": "Portfolyonda hangi araçları kullanmadığını değil, hangi kararı neden verdiğini öne çıkarabilirsin.",
+   "src": "UX Collective · 25 Aralık",
+   "u": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "OKLCH: Paletindeki sarı neden maviyi bastırıyor?",
+   "s": "WE AND THE COLOR'ın 22 Aralık tarihli rehberi, HSL ile kurulan paletlerin neden dengesiz göründüğünü anlatıyor. HSL'de saf sarı da saf mavi de yüzde 50 açıklıkta görünüyor. Göze daha yakın ölçen Oklab'da ise sarının açıklığı 0,968, mavininki 0,452.",
+   "k": [
+    "Önerilen yol, renkleri rollerine göre gruplayıp her role tek bir açıklık değeri vermek.",
+    "Beyaz zeminde yazının 4,5:1 kontrastı tutturması için OKLCH açıklığının en fazla 0,55 olması gerekiyor.",
+    "#121212 gibi koyu bir zeminde ise açıklığın en az 0,61 olması gerekiyor.",
+    "oklch() güncel Chrome, Edge, Firefox ve Safari'de çalışıyor; Tailwind CSS v4'ün hazır paleti de OKLCH kullanıyor.",
+    "E-posta ve eski araçlar için hex karşılıklarını da saklamak öneriliyor."
+   ],
+   "w": "Tasarım sistemindeki renkleri OKLCH'ye çevirip açıklık değerlerini yan yana koyarsan, hangi tonun diğerlerinden koptuğunu hemen görürsün.",
+   "src": "WE AND THE COLOR · 22 Aralık",
+   "u": "https://weandthecolor.com/oklch-is-how-you-stop-your-yellow-from-shouting-down-your-blue/214036"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Google logosu bu yıl değişti, çoğumuz fark etmedik",
+   "s": "Google, on yılı aşkın aradan sonra ilk kez logosunu yeniledi ve yeni hâlini mayıs ayında kullanmaya başladı. Creative Bloq 24 Aralık'ta bunu 2026'nın en belli belirsiz logo değişimi olarak seçti: dört renk duruyor, harfler ise inceldi.",
+   "k": [
+    "Yeni harfler, 2025'te markanın ana yazı tipi olan Google Sans Flex'e dayanıyor.",
+    "Büyük ve küçük harfler arasındaki boy farkı azaldı, renkler biraz parlaklaştı.",
+    "'G' ve 'o' harfleri elle düzeltildi.",
+    "Değişiklik, bütün ürünleri tek bir kimlikte toplayan daha geniş bir yenilemenin parçası."
+   ],
+   "w": "Bilinen bir markada küçük oran ve renk düzeltmelerinin nasıl yapıldığını görmek için eski ve yeni logoyu üst üste koyup karşılaştırabilirsin.",
+   "src": "Creative Bloq · 24 Aralık",
+   "u": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "MVRDV'den elektriğini güneşten üreten bina: Sun Rock",
+   "s": "Hollandalı stüdyo MVRDV, Tayvan'ın devlet elektrik şirketi Taipower için cephesi güneş panelleriyle kaplı bir bina tasarladı. Dezeen'in 24 Aralık'ta tanıttığı yapıda 2.270 panel var; bina yılda yaklaşık bir milyon kilovatsaat elektrik üretiyor.",
+   "k": [
+    "Üretilen elektriğin neredeyse yarım milyon kilovatsaati fazla geliyor ve şebekeye veriliyor.",
+    "Yuvarlak biçimi güneşi en çok alacak şekilde belirlendi: güney yüzü eğimli, kuzey yüzü kubbeli.",
+    "İçeride ofisler, bakım atölyesi ve depo var.",
+    "'Data Room' adlı büyük avluda şirketin yeşil enerji üretimi canlı verilerle gösterilecek."
+   ],
+   "w": "Formun doğrudan veriden, yani güneşin açısından çıkması, 'biçim işlevi izler' fikrine güçlü ve güncel bir örnek.",
+   "src": "Dezeen · 24 Aralık",
+   "u": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Dezeen 2026'nın en iyi 10 tatil evini ve kulübesini seçti",
+   "s": "Dezeen'in 24 Aralık'ta yayımladığı seçki, İngiltere ormanlarından Tazmanya'daki özel bir adaya uzanıyor. Listede eski bir domuz ahırından dönüştürülen bir yazlık, sazdan çatılı misafir evleri ve helikopterle taşınan bir kulübe var.",
+   "k": [
+    "Tazmanya'daki Picnic Island Cabin hazır üretildi ve adaya helikopterle getirildi.",
+    "Yunanistan'daki Perma Serifos yamaca kısmen gömülü; yapımında arazinin kendi malzemesi de kullanıldı.",
+    "Ukrayna'daki Hata-Mazanka, geleneksel beyaz badanalı evlerin sazdan çatısını büyütüp camla sarıyor.",
+    "Hollanda'daki House on a Dune'da yatak odaları bodrumda, yaşam alanı kumullara bakan giriş katında."
+   ],
+   "w": "Doğal doku, sakin palet ve az eşyalı mekân arıyorsan ilham panon için hazır bir seçki.",
+   "src": "Dezeen · 24 Aralık",
+   "u": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Londra'da üçgen bir avluya kendi elleriyle ahşap ev yaptı",
+   "s": "Mimar ve marangoz Sebastian Ferrão, Londra'da eskiden avlu olan dar ve üçgen bir arsaya kendi evini yaptı. Dezeen'in 23 Aralık'ta tanıttığı Wood House'un ahşap iskeletini üç kişi 10 günde kurdu.",
+   "k": [
+    "Çapraz katmanlı ahşap (CLT) taşıyıcı içeride olduğu gibi açıkta bırakıldı.",
+    "Artan ahşap parçalar mobilyaya ve doğramaya dönüştü.",
+    "Alt cephede koyu tuğla, üst cephede ve çatıda fiber çimento paneller var.",
+    "Köşeli çatı, komşu binaların üçgen alınlıklarına gönderme yapıyor."
+   ],
+   "w": "Zor bir alan kısıtını tasarımın karakterine çevirmek, dar ekranlarda çalışırken de işine yarayacak bir bakış.",
+   "src": "Dezeen · 23 Aralık",
+   "u": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 21,
+   "t": "Gruplama (Chunking)",
+   "d": "Bilgiyi küçük parçalara bölüp anlamlı gruplar hâline getirdiğimizde taramak ve anlamak kolaylaşır. Belirgin gruplar ve net bir hiyerarşi, kullanıcının aradığını daha çabuk bulmasını sağlar. Kavram, George A. Miller'ın kısa süreli bellek üzerine 1956 tarihli makalesinden geliyor.",
+   "tr": "Bugün uzun bir formu ya da ayarlar ekranını seç, alanları üç-dört başlık altında topla ve ekranı bir de öyle tara.",
+   "u": "https://lawsofux.com/chunking/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "PHI",
+  "an": "76ers",
+  "hs": 124,
+  "as": 97,
+  "res": "Galibiyet",
+  "time": "Son maç · 23 Aralık Çarşamba (ABD) deplasman",
+  "venue": "Xfinity Mobile Arena, Philadelphia",
+  "star": "Rockets Noel gecesi oynamadı. Son maçında Alperen Şengün 27 sayı, 11 ribaund, 7 asist; Kevin Durant 26, Amen Thompson 20 sayı · sıradaki maç yarın: Thunder, Houston'da, 27 Aralık Pazar 23:30 TSİ · Warriors–Nuggets maçı bülten hazırlanırken sürüyordu",
+  "rec": "Sezon: 22 G – 8 M",
+  "u": "https://www.cbssports.com/nba/news/kevin-durant-rockets-rout-depleted-76ers-124-97/",
+  "games": [
+   [
+    "SAS",
+    "NYK",
+    93,
+    91,
+    "Victor Wembanyama 41 sayı, 13 ribaund; Jalen Brunson (NYK) 32 sayı"
+   ],
+   [
+    "BOS",
+    "MIA",
+    131,
+    85,
+    "Jayson Tatum 30 sayı, 10 asist"
+   ],
+   [
+    "PHI",
+    "LAL",
+    126,
+    104,
+    "Tyrese Maxey 29 sayı; LeBron James 24 sayı, 12 ribaund"
+   ],
+   [
+    "OKC",
+    "MIN",
+    114,
+    107,
+    "Shai Gilgeous-Alexander 38, Jared McCain 31 sayı"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "21:00",
+   "t": "Fazıl Say: İstanbul'un Sesleri",
+   "p": "Volkswagen Arena, Maslak",
+   "d": "Fazıl Say'a, Howard Griffiths yönetimindeki yeni kurulan Özyeğin Filarmoni Orkestrası eşlik ediyor. Programda Mozart'ın 21. Piyano Konçertosu ile Say'ın Kapalıçarşı Üvertürü ve ney, kanun, kudümlü İstanbul Senfonisi var.",
+   "u": "https://tr.euronews.com/2026/12/22/fazil-saydan-istanbulun-tarihini-ve-kulturunu-anlatan-ozel-konser"
+  },
+  {
+   "k": "Sergi",
+   "time": "10:00–18:00",
+   "t": "Yoko Ono: İçses ve İçyapı (yarın son gün)",
+   "p": "Sakıp Sabancı Müzesi, Emirgan",
+   "d": "Sanatçının Türkiye'deki en kapsamlı sergisi: 70 yılı aşan üretiminden 67 iş; yönerge eserleri, performans, film, yerleştirme ve katılımlı işler. Galerilerin yanında müze bahçesine de yayılıyor, 27 Aralık'ta kapanıyor.",
+   "u": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/sergi/78"
+  },
+  {
+   "k": "Konser",
+   "time": "19:30",
+   "t": "Feridun Düzağaç (ücretsiz)",
+   "p": "Beşiktaş Winter Village, Cüneyt Arkın Sanatçılar Parkı, Akat",
+   "d": "Beşiktaş Belediyesi'nin yeni yıl etkinliğinde ana sahnede Feridun Düzağaç var. Giriş ücretsiz; gitmeden kontenjan ve giriş koşullarına bak.",
+   "u": "https://konserbilet.com/etkinlikler/feridun-duzagac-konseri-besiktas-winter-village-cuneyt-arkin-sanatcilar-parki-2026-12-26-ucretsiz"
+  },
+  {
+   "k": "Sinema",
+   "time": "14:00",
+   "t": "Alice Artık Burada Oturmuyor",
+   "p": "Sinematek/Sinema Evi, Kadıköy",
+   "d": "Martin Scorsese'nin 1974 yapımı filmi: Eşini kaybeden bir kadın, küçük oğluyla yola çıkıp çocukluk hayali şarkıcılığın peşine düşüyor. 112 dakika, biletler Mobilet'te.",
+   "u": "https://sinematek.kadikoy.bel.tr/Program/Detay?slug=alice-artik-burada-oturmuyor-alice-doesnt-live-here-anymore-18-09-2026"
+  },
+  {
+   "k": "Sinema",
+   "time": "18:30",
+   "t": "Bataklık (La Ciénaga)",
+   "p": "Sinematek/Sinema Evi, Kadıköy",
+   "d": "Lucrecia Martel'in 2001 yapımı filmi, Arjantin taşrasında yaz tatili yapan varlıklı bir ailenin çözülüşünü anlatıyor. Türkçe altyazılı, 103 dakika. Gösterimden sonra Burcu Aykar ve Zeynep Dadak'la sohbet var.",
+   "u": "https://sinematek.kadikoy.bel.tr/Program/Detay?slug=bataklik-la-ci-naga-08-10-2026"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "20:30",
+   "t": "Berke Can Özcan: ses(sizlik) . ses(siz)lik",
+   "p": "Arter, Dolapdere",
+   "d": "Berke Can Özcan'ın yeni performans-konserinin ilk gösterimi. Çıkış noktası, müzik stüdyosunda kayıtla yapılan denemeler. Biletler Mobilet'te 540 TL (indirimli) ve 810 TL.",
+   "u": "https://konserbilet.com/etkinlikler/sessizlik-sessizlik-arter-istanbul-2026-12-26-mobilet"
+  },
+  {
+   "k": "Konser",
+   "time": "20:00",
+   "t": "Doğudan Batıya Çağdaş Besteciler",
+   "p": "Yeldeğirmeni Sanat, Kadıköy",
+   "d": "Kemancı Ezo Dem Sarıcı ile piyanist Deniz Cengiz'in ikilisi Duo Ekes, Saygun, Rózsa ve Elgar'ın eserlerini çalıyor. Biletler öğrenciye 275 TL, tam 352 TL.",
+   "u": "https://konserbilet.com/etkinlikler/dogudan-batiya-cagdas-besteciler-yeldegirmeni-sanat-kadikoy-belediyesi-2026-12-26-mobilet"
+  }
+ ],
+ "mz": [
+  {
+   "id": "strange-fruit-billie-holiday-tek-isik",
+   "konu": "Billie Holiday · Strange Fruit",
+   "t": "Şarkı başlayınca garsonlar bile dururdu",
+   "s": "Billie Holiday, ırkçı linçleri anlatan bu şarkıyı 1939'da New York'taki Café Society'de söylemeye başladı. Şarkı geceyi kapatırdı: servis durur, yalnızca yüzü aydınlatılır, bis yapılmazdı. Columbia kaydetmek istemeyince plağı küçük Commodore şirketi çıkardı; yaklaşık bir milyon sattı.",
+   "u": "https://en.wikipedia.org/wiki/Strange_Fruit",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "rem-losing-my-religion-mandolin",
+   "konu": "R.E.M. · Losing My Religion",
+   "t": "Mandolin çalmayı öğrenirken çıkan hit",
+   "s": "Gitarist Peter Buck, 1991 tarihli şarkının ana melodisini yeni aldığı mandolini öğrenmeye çalışırken buldu. Adının dinle ilgisi yok: ABD'nin güneyinde 'sabrı taşmak, kendini kaybetmek' anlamında bir deyim. ABD'de 4 numaraya çıktı ve iki Grammy kazandı.",
+   "u": "https://en.wikipedia.org/wiki/Losing_My_Religion",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "eurythmics-sweet-dreams-5000-sterlin-kredi",
+   "konu": "Eurythmics · Sweet Dreams",
+   "t": "Banka kredisiyle, çatı katında kaydedildi",
+   "s": "Annie Lennox ve Dave Stewart, 5.000 sterlinlik banka kredisiyle ikinci el kayıt cihazları aldı. Şarkıyı Londra'da eski bir deponun çatı katındaki küçük stüdyoda, sekiz kanallı bir teyple yaptılar. 1983'te İngiltere'de 2, ABD'de 1 numaraya çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Sweet_Dreams_(Are_Made_of_This)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "amy-winehouse-rehab-new-york-yuruyus",
+   "konu": "Amy Winehouse · Rehab",
+   "t": "Yolda yürürken söylediği cümle şarkı oldu",
+   "s": "Amy Winehouse, New York'ta yürürken yapımcı Mark Ronson'a babasının onu rehabilitasyona göndermeye çalıştığını, kendisinin de 'no no no' dediğini anlattı. Ronson bunu şarkı yapmayı önerdi. 'Rehab' 2008'de Yılın Kaydı ve Yılın Şarkısı dahil üç Grammy aldı.",
+   "u": "https://en.wikipedia.org/wiki/Rehab_(Amy_Winehouse_song)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "sezen-aksu-sezen-seley-asteroit",
+   "konu": "Sezen Aksu",
+   "t": "İlk plağında adı Sezen Seley'di",
+   "s": "Asıl adı Fatma Sezen Yıldırım olan Sezen Aksu, 1975'teki ilk plağı 'Haydi Şansım / Gel Bana'yı Sezen Seley adıyla çıkardı. İlk albümü Allahaısmarladık 1977'de geldi. Tarkan'la 'Şımarık' ve 'Şıkıdım'da çalıştı; 266854 numaralı asteroit de onun adını taşıyor.",
+   "u": "https://en.wikipedia.org/wiki/Sezen_Aksu",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "seytan-exorcist-26-aralik-buz-gibi-set",
+   "konu": "Şeytan / The Exorcist (1973)",
+   "t": "53 yıl önce bugün vizyona girdi, seti buz gibiydi",
+   "s": "Şeytan, 26 Aralık 1973'te gösterime girdi. Yatak odası dekoru, 50 bin dolarlık soğutma sistemiyle eksi 29 dereceye indirildi; ışıklar havayı ısıttığı için bir seferde ancak üç dakika kadar çekim yapılabiliyordu. En İyi Film Oscar'ına aday olan ilk korku filmi oldu.",
+   "u": "https://en.wikipedia.org/wiki/The_Exorcist",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bugun-aslinda-dundu-murray-dag-sicani",
+   "konu": "Bugün Aslında Dündü / Groundhog Day (1993)",
+   "t": "Dağ sıçanı Bill Murray'yi iki kez ısırdı",
+   "s": "Araba sahnesinde dağ sıçanı Bill Murray'nin parmağını eldivenin üzerinden ısırdı, sonraki bir çekimde aynı yerden yine ısırdı. Yönetmen Harold Ramis zaman döngüsünün önce 10 yıl sürdüğünü söylemişti; sonradan 30-40 yıl olması gerektiğini savundu.",
+   "u": "https://en.wikipedia.org/wiki/Groundhog_Day_(film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "inception-donen-koridor-30-metre",
+   "konu": "Başlangıç / Inception (2010)",
+   "t": "Dönen koridor gerçekten dönüyordu",
+   "s": "Yerçekimsiz görünen kavga için 30 metrelik bir koridor yapıldı ve sekiz dev halkaya asılıp 360 derece döndürüldü. Joseph Gordon-Levitt içinde dövüşmeyi haftalarca çalıştı. Hans Zimmer, filmde duyulan Edith Piaf şarkısının parçalarını film müziğine de işledi.",
+   "u": "https://en.wikipedia.org/wiki/Inception",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "bandersnatch-trilyon-yol-twine",
+   "konu": "Black Mirror: Bandersnatch (2018)",
+   "t": "Bir trilyondan fazla izleme yolu var",
+   "s": "Netflix'in 28 Aralık 2018'de yayımladığı filmde kararları izleyici veriyor. 150 dakikalık görüntü 250 parçaya bölündü; bunlar bir trilyondan fazla farklı sırayla izlenebiliyor. Charlie Brooker 170 sayfalık senaryoyu, etkileşimli hikâye aracı Twine'da yazdı. Film iki Emmy kazandı.",
+   "u": "https://en.wikipedia.org/wiki/Black_Mirror:_Bandersnatch",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "selvi-boylum-aytmatov-antalya-odul",
+   "konu": "Selvi Boylum Al Yazmalım (1978)",
+   "t": "Kaynağı Cengiz Aytmatov'un bir öyküsü",
+   "s": "Atıf Yılmaz'ın yönettiği film, Kırgız yazar Cengiz Aytmatov'un öyküsünden uyarlandı. Başrollerde Türkan Şoray, Kadir İnanır ve Ahmet Mekin var, müzikler Cahit Berkay'ın. Antalya'da En İyi Yönetmen dahil üç ödül aldı; Şoray da Taşkent'te En İyi Kadın Oyuncu seçildi.",
+   "u": "https://en.wikipedia.org/wiki/The_Girl_with_the_Red_Scarf",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "marie-curie-defterleri-kursun-kutu",
+   "q": "Marie Curie'nin 1890'lardan kalan notları neden kurşun kaplı kutularda saklanıyor?",
+   "c": [
+    "Çok değerli oldukları için",
+    "Hâlâ radyoaktif oldukları için",
+    "Işıktan solmasın diye",
+    "Küflendikleri için"
+   ],
+   "a": "Hâlâ radyoaktif oldukları için",
+   "s": "Kâğıtlara bulaşan radyum-226'nın yarı ömrü yaklaşık 1.600 yıl; incelemek isteyen koruyucu giysi giymek zorunda. Yemek kitapları bile radyoaktif. Curie'ler radyumu bundan tam 128 yıl önce bugün, 26 Aralık 1898'de duyurmuştu.",
+   "u": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kola-sondaj-kuyusu-12262-metre",
+   "q": "Rusya'daki Kola kuyusu 12 kilometreyi aşan derinliğe iniyor. Peki kuyunun çapı ne kadar?",
+   "c": [
+    "23 santimetre",
+    "2 metre",
+    "10 metre",
+    "50 metre"
+   ],
+   "a": "23 santimetre",
+   "s": "Sovyetler kazıya 1970'te başladı, 1989'da 12.262 metreye ulaştı. 1992'de açılan yeni kolda sıcaklık beklenenden yüksek çıkıp 180 dereceyi bulunca kazı durdu. Yaklaşık 6 kilometre derinde mikroskobik plankton fosilleri bulundu; proje 1995'te parasızlıktan kapandı.",
+   "u": "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "pisa-kulesi-yumusak-zemin-deprem",
+   "q": "Pisa Kulesi depremlere karşı neden bu kadar dayanıklı?",
+   "c": [
+    "Temeli çok derin olduğu için",
+    "İçi boş olduğu için",
+    "Zemini yumuşak olduğu için",
+    "Çelikle desteklendiği için"
+   ],
+   "a": "Zemini yumuşak olduğu için",
+   "s": "Kuleyi eğen yumuşak zemin, sarsıntıyla aynı ritimde sallanmasını da önlüyor. 2018 tarihli bir araştırma, 1280'den beri en az dört güçlü depremi böyle atlattığını gösterdi. 5,5 dereceye varan eğim, 2001'de biten çalışmayla 3,97 dereceye indirildi.",
+   "u": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "hayabusa-gokdogan-motosiklet",
+   "q": "Suzuki'nin ünlü Hayabusa motosikleti adını hangi kuştan alıyor?",
+   "c": [
+    "Kartal",
+    "Gökdoğan",
+    "Kırlangıç",
+    "Baykuş"
+   ],
+   "a": "Gökdoğan",
+   "s": "Avına dalarken saatte 320 kilometreyi aştığı söylenen gökdoğan, birçok kaynakta en hızlı hayvan sayılıyor. 2005'te 389 kilometrelik bir dalış kaydedildiği bildirildi; ama radar bu hızları hiç doğrulamadı, güvenilir ölçümlerin en yükseği saatte 184 kilometre.",
+   "u": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "gobeklitepe-mo-9500-kazi-yuzde-10",
+   "q": "Şanlıurfa'daki Göbeklitepe yaklaşık ne zaman yapıldı?",
+   "c": [
+    "MÖ 500",
+    "MÖ 2500",
+    "MÖ 5000",
+    "MÖ 9500"
+   ],
+   "a": "MÖ 9500",
+   "s": "Yani en eski yapıları yaklaşık 11.500 yaşında. Alan 1963'te bir yüzey araştırmasında kayda geçti; önemini 1994'te Klaus Schmidt fark etti ve ertesi yıl kazılar başladı. 2018'de UNESCO Dünya Mirası Listesi'ne girdi; 2021'e kadar yalnızca yüzde 10 kadarı kazılmıştı.",
+   "u": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "drexler-1995-takas-olajuwon-universite",
+   "konu": "Clyde Drexler · Rockets",
+   "t": "Üniversite takım arkadaşıyla Houston'da şampiyon oldu",
+   "s": "Clyde Drexler, Houston Üniversitesi'nde Hakeem Olajuwon'la smaçlarıyla ünlü Phi Slama Jama takımında oynamıştı. Rockets onu 14 Şubat 1995'te Portland'dan takasla aldı. Aynı yıl finalde Orlando'yu 4-0 geçtiler; Drexler seride 21,5 sayı, 9,5 ribaund ortalaması tutturdu.",
+   "u": "https://en.wikipedia.org/wiki/Clyde_Drexler",
+   "src": "Wikipedia (EN)",
+   "tip": "Oyuncu"
+  },
+  {
+   "id": "pistons-nuggets-186-184-uc-uzatma",
+   "konu": "Detroit Pistons · Denver Nuggets",
+   "t": "Üç uzatmada toplam 370 sayı",
+   "s": "Pistons, 13 Aralık 1983'te Denver'da Nuggets'ı üç uzatma sonunda 186-184 yendi. Kiki Vandeweghe 51, Alex English ve Isiah Thomas 47'şer, John Long 41 sayı attı. Üstelik neredeyse hiç üçlük yoktu: iki takım da ikişer deneme yapıp birer isabet buldu.",
+   "u": "https://www.nba.com/news/week-history-denver-nuggets-detroit-pistons-highest-scoring-game",
+   "src": "NBA.com",
+   "tip": "Takım"
+  },
+  {
+   "id": "oscar-robertson-1962-sezonluk-triple-double",
+   "konu": "Oscar Robertson",
+   "t": "Bütün sezonu triple-double ortalamasıyla bitiren ilk oyuncu",
+   "s": "Oscar Robertson 1961-62 sezonunda maç başına 30,8 sayı, 12,5 ribaund ve 11,4 asist ortalaması yakaladı; bunu Russell Westbrook 2016-17'de tekrarlayana kadar kimse başaramadı. 1970'te NBA'e açtığı dava da oyuncuların serbest kalmasının önünü açtı.",
+   "u": "https://en.wikipedia.org/wiki/Oscar_Robertson",
+   "src": "Wikipedia (EN)",
+   "tip": "Oyuncu"
+  }
+ ]
+}

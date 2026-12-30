@@ -201,16 +201,16 @@
  "nba": {
   "home": "HOU",
   "hn": "Rockets",
-  "away": "OKC",
-  "an": "Thunder",
-  "hs": 102,
-  "as": 119,
+  "away": "LAL",
+  "an": "Lakers",
+  "hs": 113,
+  "as": 131,
   "res": "Mağlubiyet",
-  "time": "Son tamamlanan maç · 27 Aralık Pazar, iç saha",
-  "venue": "Toyota Center, Houston",
-  "star": "Rockets bu sabah 06:30'da başlayan maçta Lakers deplasmanındaydı; bülten hazırlanırken karşılaşma sürüyordu, sonucu maç bitince sitede. Pazar günkü Thunder yenilgisinde Alperen Şengün 36 sayı, 18 ribaundla oynamıştı",
-  "rec": "Lakers maçı öncesi: 22 G – 9 M",
-  "u": "https://www.espn.co.uk/nba/recap?gameId=401910195",
+  "time": "Bu sabah, deplasman",
+  "venue": "Crypto.com Arena, Los Angeles",
+  "star": "Alperen Şengün 30 sayı, 8 ribaund; Reed Sheppard 23 sayıyla sezon rekorunu kırdı. Sakatlıktan dönen Luka Dončić, Lakers'ta 40 sayı, 10 asistle oynadı · Sıradaki maç: Warriors deplasmanı, 31 Aralık Perşembe 06:00 TSİ",
+  "rec": "Sezon: 22 G – 10 M",
+  "u": "https://www.wsls.com/sports/2026/12/30/luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131-113/",
   "games": [
    [
     "DAL",
@@ -253,6 +253,13 @@
     102,
     79,
     "Naz Reid 20 sayı, 10 ribaund; Hornets son 10 maçının 9'unu kazandı"
+   ],
+   [
+    "PHI",
+    "SAC",
+    128,
+    85,
+    "LeBron James 23 dakikada 16 sayı, 10 ribaund, 11 asist"
    ]
   ]
  },

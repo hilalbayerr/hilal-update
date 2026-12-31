@@ -205,16 +205,16 @@
  "nba": {
   "home": "HOU",
   "hn": "Rockets",
-  "away": "LAL",
-  "an": "Lakers",
-  "hs": 113,
-  "as": 131,
+  "away": "GSW",
+  "an": "Warriors",
+  "hs": 105,
+  "as": 106,
   "res": "Mağlubiyet",
-  "time": "Son biten maç · 30 Aralık Çarşamba, deplasman",
-  "venue": "Crypto.com Arena, Los Angeles",
-  "star": "Rockets-Warriors maçı 06:00'da başladı; bu bülten hazırlanırken henüz bitmemişti. Lakers yenilgisinde Alperen Şengün 30 sayı, 8 ribaundla oynadı · Sıradaki maç: Mavericks, iç saha, 2 Ocak Cumartesi 04:30 TSİ",
-  "rec": "Sezon: 22 G – 10 M",
-  "u": "https://www.wsls.com/sports/2026/12/30/luka-doncic-drops-40-in-his-return-from-injury-leading-lakers-past-rockets-131-113/",
+  "time": "Bu sabah, deplasman",
+  "venue": "Chase Center, San Francisco",
+  "star": "Rockets tek sayıyla kaybetti. Jabari Smith Jr. 28 sayıyla maçın en skorer ismiydi; Alperen Şengün 17 sayı, 10 ribaund, 9 asistle triple-double'ı bir asistle kaçırdı. Warriors'ta Brandin Podziemski 26 sayı attı · Sıradaki maç: Mavericks, iç saha, 2 Ocak Cumartesi 04:30 TSİ",
+  "rec": "Sezon: 22 G – 11 M",
+  "u": "https://nerdsports.com/2026/12/30/warriors-rockets-recap-podziemski/",
   "games": [
    [
     "BOS",
@@ -222,6 +222,13 @@
     115,
     100,
     "Payton Pritchard yedekten 27 sayı; Celtics üst üste 13. maçını kazandı"
+   ],
+   [
+    "NYK",
+    "UTA",
+    115,
+    111,
+    "OG Anunoby 25 sayı"
    ],
    [
     "TOR",

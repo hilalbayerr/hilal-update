@@ -1,0 +1,511 @@
+{
+ "edition": "2027-01-01",
+ "saat": "09:00",
+ "ai": [
+  {
+   "lab": "Claude",
+   "t": "Claude sohbet başlıkları iki yılı aşkın süre başka bir şirkete gitmiş",
+   "s": "Anthropic, sohbet, proje ve artifact başlıklarını yanlışlıkla Sift adlı şirkete gönderdiğini açıkladı. Sift, sahte hesap ve dolandırıcılık tespiti yapıyor. Sorun Haziran 2024'ten Aralık 2026'ya kadar sürdü ve web ile masaüstünde tüm planları kapsıyor; şirketin teknoloji direktörü Rahul Patil özür diledi.",
+   "k": [
+    "Sohbetlerin tamamı paylaşılmadı, ama sayfa adreslerinin içinde bazı promptlar da gitmiş olabilir.",
+    "Telefonda konum izni verenlerin bir bölümünün konum bilgisi de paylaşıldı; bu, Eylül 2025-Temmuz 2026 arasındaki sürümleri ilgilendiriyor.",
+    "Anthropic, Sift'le birlikte verileri sildirmeye çalıştığını söylüyor; silme işleminin ne zaman biteceği belli değil.",
+    "Kaç kişinin etkilendiği açıklanmadı.",
+    "Şirket gizlilik ilkelerini yayımlayacağını ve birlikte çalıştığı bütün firmaları denetleyeceğini duyurdu."
+   ],
+   "w": "Açık Claude sekmelerini yenile, masaüstü uygulamasını yeniden başlat, telefondakini güncelle; başlığında müşteri adı geçen sohbetleri de gözden geçir.",
+   "src": "Sulat · 1 Ocak",
+   "u": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/"
+  },
+  {
+   "lab": "Claude",
+   "t": "Anthropic'in yeni yıl önceliği güvenlik: Saldırganlar içeri giremedi",
+   "s": "Anthropic'in CEO'su Dario Amodei, şirkete sızmaya çalışan saldırganların başarısız olduğunu X'te doğruladı. The Decoder'ın 31 Aralık tarihli haberine göre Amodei, 2027'de güvenliği şirketin 'en büyük önceliği' yapacağını söyledi; çalışmalar ocakta hızlanacak.",
+   "k": [
+    "Şirket son aylarda en iyi geliştiricilerinden bazılarını güvenlik ekiplerine kaydırdı.",
+    "Google'a yönelik saldırıda ise iki Gemini 4 modelinin kodu çalınmıştı.",
+    "Amodei'ye göre bir saldırıyı kimin atlatacağında şansın da payı büyük.",
+    "Modellerin gelişimi yavaşlasa bile bütün sektörün güvenliğe çok daha fazla yatırım yapmasını istiyor."
+   ],
+   "w": "AI araçlarına müşteri dosyası yüklüyorsan, sağlayıcının güvenlik geçmişi de araç seçerken bakman gereken bir ölçüt.",
+   "src": "The Decoder · 31 Aralık",
+   "u": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+  },
+  {
+   "lab": "Claude",
+   "t": "Uzmanlar: Claude basit bir biyoloji sorusunu gereksiz yere karmaşıklaştırdı",
+   "s": "Anthropic'in AI ajanlarının ürettiği yüzlerce biyoloji hipotezinden biri, 163 numaralı olan, uzmanların eleştirisine uğradı. The Decoder'ın 31 Aralık'ta aktardığına göre Claude, iki proteinin hücrenin neresinde bulunduğu gibi temel bir bilgiyi göz ardı etti.",
+   "k": [
+    "Hipotez, YgiC adlı küçük bir bakteri enziminin YgiB proteinine tek başına uzun bir kimyasal zincir ekleyebileceğini öne sürüyordu.",
+    "Eleştirenlere göre Claude, tartışmalı benzetmeleri art arda ekleyerek fazla varsayıma dayanan bir sonuca vardı.",
+    "Hipotezler bilimsel makaleler, genom verileri ve 3D protein yapıları taranarak üretilmişti.",
+    "Haberin tamamı abonelere açık; özet, herkese açık bölüme dayanıyor."
+   ],
+   "w": "Claude'dan araştırma özeti ya da kullanıcı içgörüsü aldığında, ikna edici görünse de dayandığı varsayımları tek tek sorgula.",
+   "src": "The Decoder · 31 Aralık",
+   "u": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Kaliforniya'da bugünden itibaren bottan insana geçmek yasal hak",
+   "s": "Kaliforniya'nın AB 1609 yasası bugün, 1 Ocak 2027'de yürürlüğe girdi. Yıllık cirosu 500 milyon doları aşan şirketler, mesai saatlerinde müşteriye bottan çıkıp gerçek bir temsilciye ulaşmanın kolay bir yolunu sunmak zorunda.",
+   "k": [
+    "Şirket, müşteriyi 15 dakika içinde temsilciye bağlamaya çalışacak ya da bir iş günü içinde geri arama randevusu verecek.",
+    "Aktarma ve bekleme süresi toplamda bir saati geçmemeli.",
+    "Müşteri botu insan sanabilecekse şirket bunun bir bot olduğunu açıkça belirtmek zorunda.",
+    "Ceza ilk ihlalde 5.000, sonrakilerde 10.000 dolara kadar çıkıyor.",
+    "E-posta, web formu ve sesli mesaj 15 dakika kuralının dışında."
+   ],
+   "w": "Sohbet botu tasarlarken 'Temsilciye bağlan' seçeneğini ve bekleme süresini en baştan görünür bir adım olarak çiz.",
+   "src": "Hunton",
+   "u": "https://www.hunton.com/hunton-retail-law-resource/californias-new-chatbot-law-requires-human-customer-service-access"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Tıp dergisi NEJM AI, makaleleri AI yardımıyla da denetleyecek",
+   "s": "Klinik yapay zekâ dergisi NEJM AI, 2027'den itibaren AI destekli kontrolü hakem sürecinin standart parçası yapıyor. The Decoder'ın 30 Aralık tarihli haberine göre dergi, artan başvurulara yetecek kadar uzman bulamıyor.",
+   "k": [
+    "Zorunlu dış hakem sayısı ikiden bire iniyor.",
+    "AI istatistik hatalarını ve gözden kaçan etkenleri işaretliyor, ama kabul ya da ret önerisinde bulunamıyor.",
+    "Editör, makaleyi önce kendisi değerlendirmek, sonra birden fazla AI aracına danışmak zorunda.",
+    "Kullanılan araçların makaleleri saklaması ve eğitimde kullanması sözleşmeyle yasak."
+   ],
+   "w": "Önce kendi değerlendirmeni yazıp sonra AI'a danışmak, tasarım eleştirisinde de önyargıyı azaltan iyi bir sıra.",
+   "src": "The Decoder · 30 Aralık",
+   "u": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+  },
+  {
+   "lab": "AI duyurusu",
+   "t": "Tencent'ten ofis işleri için ucuz model: Hy4.1 Flash",
+   "s": "Tencent, ofis işleri ve bilgisayar kullanımı için geliştirdiği Hy4.1 Flash modelini tanıttı. The Decoder'ın 26 Aralık tarihli haberine göre şirketin kendi testinde görev başına maliyet yaklaşık 5 sent; DeepSeek'te bu rakam 40 sente yaklaşıyor.",
+   "k": [
+    "Model metin ve görsel okuyor, tek seferde 1 milyon token'a kadar içerik işleyebiliyor.",
+    "Gerçek kullanıcı görevleriyle yapılan Agent Arena sıralamasında 82 model arasında 39'uncu, DeepSeek ise 30'uncu.",
+    "Bilgisayar kullanma testinde görevlerin yüzde 74,9'unu tamamladı; DeepSeek kendi sonucunu yüzde 83,3 olarak açıklıyor.",
+    "Model Hugging Face'ten indirilebiliyor; büyük API sağlayıcılarının ayrıca lisans alması gerekiyor."
+   ],
+   "w": "Bu tür modeller ucuzladıkça tablo doldurma ve dosya düzenleme gibi işleri ajana bırakan ürünlerle daha sık karşılaşacaksın.",
+   "src": "The Decoder · 26 Aralık",
+   "u": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+  }
+ ],
+ "ds": [
+  {
+   "lab": "Okumalık",
+   "t": "Duolingo'da bir yıl: Oyunlaştırma ne zaman suçluluğa dönüşüyor?",
+   "s": "18 yılı aşkın deneyimi olan UX tasarımcısı M. Scott, Duolingo'yla geçirdiği yılı UX Collective'de anlattı. 1 Ocak tarihli yazıya göre süreli puan artışları hatırlamayı değil, hızlı tahmini ödüllendiriyor; maskotun üzgün hâlleri de kullanıcıda suçluluk yaratıyor.",
+   "k": [
+    "Ders sonunda bazen bir düzineye yakın ekran üst üste geliyor ve animasyonları kapatmak bunları durdurmuyor.",
+    "'Üç kusursuz ders' gibi görevler denemeyi cezalandırıp baskı yaratıyor.",
+    "Sürekli çıkan kutlama ekranları, kullanıcıyı yararlı ipuçlarını bile okumadan geçmeye alıştırıyor.",
+    "Lider tablosunu gizlemenin tek yolu profili kapatmak; o zaman arkadaş serileri de gidiyor.",
+    "Yazar, uygulamanın alışkanlık kazandırma gücünü ve 'Cevabımı açıkla' özelliğini ise övüyor."
+   ],
+   "w": "Bir ayarı kapatma düğmesi koyuyorsan gerçekten her yerde çalıştığını test et; çalışmayan düğme güveni zedeliyor.",
+   "src": "UX Collective · 1 Ocak",
+   "u": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Ekran artık tek durak değil: Arayüz sonrası dönem için tasarım",
+   "s": "Ürün tasarımcısı Aurélie Radom, UX Collective'de 31 Aralık'ta yeni bir yazı dizisine başladı. Ona göre 'arayüz sonrası dönem' arayüzlerin bittiği anlamına gelmiyor; yalnızca deneyim artık sadece ekranda yaşanmıyor, çünkü ajanlar yazılımları insanlar adına kullanıyor.",
+   "k": [
+    "Radom'a göre ekran; onay kartı, izin isteği, işlem kaydı ya da hata uyarısı gibi yüzeylerden yalnızca biri hâline geliyor.",
+    "Yazı, 2008'in 'Bunun için bir uygulama var' anlayışını bugünle karşılaştırıyor.",
+    "Örnek olarak Siri'nin uygulamaların içindeki işlevleri App Intents aracılığıyla çalıştırabilmesini veriyor.",
+    "Dizi, insanın kararı ile makinenin özerkliği arasındaki ilişkiye odaklanacak."
+   ],
+   "w": "Ajanlı bir özellik çizerken ana ekrandan önce onay, izin ve işlem geçmişi durumlarını listele.",
+   "src": "UX Collective · 31 Aralık",
+   "u": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "İsviçre Postası'nın yazı tipi üç yılda tamamlandı",
+   "s": "Swiss Typefaces, İsviçre Postası için hazırladığı Swiss Post Sans'ın hikâyesini 29 Aralık'ta Slanted'da anlattı. Stüdyonun bugüne kadarki en uzun projesi olan ailede beş kalınlık ve her birinin italiği var.",
+   "k": [
+    "Yeni font, eskisinin yerine dosya değiştirilerek geçebilecek şekilde çizildi; sayfa düzenlerini yeniden yapmak gerekmedi.",
+    "Rakamlar varsayılan olarak eşit genişlikte, yani tablolarda alt alta düzgün duruyor.",
+    "Kurumun isteğiyle kare noktaların yerini yuvarlak noktalar aldı.",
+    "İletişim çoğu zaman dört dilde yapıldığı için bütün harfler tek tek kontrol edildi.",
+    "Tasarım Quentin Schmerber'e, font geliştirme Benedikt Bramböck'e ait."
+   ],
+   "w": "Bir üründe font değiştirirken harf genişliklerini eskisine yakın tutmak, yüzlerce ekranı yeniden düzenlemekten kurtarır.",
+   "src": "Slanted · 29 Aralık",
+   "u": "https://www.slanted.de/swiss-post-sans/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Yavaş içmen için tasarlanan şarap kadehi: Entkatert",
+   "s": "Berlin Sanat Üniversitesi öğrencisi Toni Müller, insanı yavaşlatan bir kadeh ve sürahi tasarladı. Dezeen'in 31 Aralık'ta tanıttığı kadehin içindeki küre, küçük bir yudumdan sonra dar ağzı kapatıp kısa bir mola verdiriyor.",
+   "k": [
+    "Küre gıdaya uygun esnek plastikten; kadehi sallayınca şarabı havalandırıyor.",
+    "Sürahinin dış bölmesindeki su, içteki şarabı büyütüp olduğundan fazla gösteriyor ve soğuk tutuyor.",
+    "İki yandaki ağızlar, sırayla bir su bir şarap içmeye davet ediyor.",
+    "Müller amacını 'nazik ve oyuncu bir dürtme' diye anlatıyor."
+   ],
+   "w": "Kullanıcıyı yasakla değil, küçük ve hoş bir engelle yavaşlatmak; ödeme ya da silme onayı için de düşünülebilecek bir fikir.",
+   "src": "Dezeen · 31 Aralık",
+   "u": "https://www.dezeen.com/2026/12/31/toni-muller-entkatert-glassware/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Bakü'de oturup manzara izlenen yaya köprüsü",
+   "s": "Hollandalı stüdyo UNS, Bakü'nün White City bölgesinde 230 metrelik bir yaya köprüsü tasarladı. Dezeen'in 31 Aralık'ta yayımladığı köprü, 8 Kasım Caddesi'nın üzerinden geçerken genişliyor, oturma yerleri ve seyir noktaları sunuyor.",
+   "k": [
+    "Genişlik 7 ile 13 metre arasında değişiyor; durup dinlenilecek yerlerde köprü açılıyor.",
+    "Çelik taşıyıcıları, lades kemiğini andıran büyük bir orta ayak ve kablolar tutuyor.",
+    "Bazı bölümlerde cam zeminden aşağıdaki yol görünüyor.",
+    "Güney ucundaki platform Hazar Denizi'ne bakıyor.",
+    "Bölge, eski petrol rafinerilerinin yerinde kurulan 220 hektarlık bir gelişim alanı."
+   ],
+   "w": "Bir geçiş adımını sadece A'dan B'ye götüren yol gibi değil, durup nefes alınan bir yer gibi düşünmek akış tasarımında da işe yarar.",
+   "src": "Dezeen · 31 Aralık",
+   "u": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/"
+  },
+  {
+   "lab": "Tasarım haberi",
+   "t": "Thames kıyısındaki eski pub, cam ekli bir eve dönüştü",
+   "s": "Will Gamble Architects, İngiltere'nin Buckinghamshire bölgesinde nehir kenarındaki eski bir pub'ı aile evine çevirdi. Dezeen'in 30 Aralık'ta yayımladığı Fisherman's Lodge'a, eski bahçe duvarının çizgisini izleyen hafif bir cam bölüm eklendi.",
+   "k": [
+    "Ekin ince çelik çerçeveleri ve boydan boya uzanan bir tavan penceresi var.",
+    "Oturma alanı, ortadaki siyah hacimden çıkan sürgülü camlarla üçe bölünebiliyor.",
+    "Mutfak adası aynı zamanda oturma bankı; kapaklar duvarın içine katlanıyor.",
+    "Çatı katına, CNC ile kesilmiş kontrplak katmanlarından yapılan döner merdivenle çıkılıyor."
+   ],
+   "w": "Tek alanı ihtiyaca göre bölen sürgülü camlar, aynı ekranda açılıp kapanan panelleri düşünürken güzel bir benzetme.",
+   "src": "Dezeen · 30 Aralık",
+   "u": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment/"
+  },
+  {
+   "lab": "Okumalık",
+   "t": "Tatil gününe izlemelik: Dezeen'in 2026'daki en iyi 10 videosu",
+   "s": "Dezeen, yılın öne çıkan 10 mimarlık ve tasarım videosunu 31 Aralık'ta tek sayfada topladı. Listede sahne tasarımcısı Es Devlin'le söyleşi, 2026 Serpentine Pavyonu ve Gaudí'nin mimarisini özel kılan şeyleri anlatan bir video var.",
+   "k": [
+    "Es Devlin, Londra'daki Design Museum'da açılan ve 30 yıllık işini kapsayan sergisini anlatıyor.",
+    "Delcy Morelos'un Barbican'daki 24 metrelik işi, 30 tondan fazla toprak ve kilden yapıldı.",
+    "Eduardo Souto de Moura, Braga Stadyumu'nu tasarlamadan önce bir ay boyunca maç izlediğini anlatıyor.",
+    "Lanza Atelier'in Serpentine Pavyonu, kıvrımlı tuğla duvarıyla bir yılanı andırıyor."
+   ],
+   "w": "Souto de Moura'nın bir ay maç izlemesi, tasarımdan önce sahada gözlem yapmanın değerini anlatan harika bir örnek.",
+   "src": "Dezeen · 31 Aralık",
+   "u": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/"
+  }
+ ],
+ "ux": [
+  {
+   "n": 27,
+   "t": "Seçenek Bolluğu (Choice Overload)",
+   "d": "İnsanlar çok fazla seçenekle karşılaşınca bunalır; karar vermek zorlaşır ve bütün deneyim daha kötü hissettirir. Terim, Alvin Toffler'ın 1970 tarihli 'Future Shock' (Gelecek Şoku) kitabından geliyor ve 'seçim paradoksu' diye de biliniyor. Çözüm seçenekleri gizlemek değil: Öne çıkanı göstermek, karşılaştırılacakları yan yana koymak, arama ve filtreyle listeyi erkenden daraltmak.",
+   "tr": "Tasarımlarından birinde en kalabalık seçim ekranını bul; bir seçeneği 'önerilen' diye öne çıkar ve karşılaştırılması gerekenleri yan yana yerleştir.",
+   "u": "https://lawsofux.com/choice-overload/"
+  }
+ ],
+ "nba": {
+  "home": "HOU",
+  "hn": "Rockets",
+  "away": "GSW",
+  "an": "Warriors",
+  "hs": 105,
+  "as": 106,
+  "res": "Mağlubiyet",
+  "time": "Son maç, 31 Aralık",
+  "venue": "Chase Center, San Francisco",
+  "star": "Rockets dün gece oynamadı. Son maçında Warriors'a tek sayıyla kaybetti ve üst üste üçüncü yenilgisini aldı; Jabari Smith Jr. 28 sayıyla maçın en skorer ismiydi · Sıradaki maç: Mavericks, iç saha, bu gece 2 Ocak Cumartesi 04:30 TSİ. Dallas beş maçtır kazanıyor",
+  "rec": "Sezon: 22 G – 11 M",
+  "u": "https://nerdsports.com/2026/12/30/warriors-rockets-recap-podziemski/",
+  "games": [
+   [
+    "OKC",
+    "MIA",
+    114,
+    109,
+    "Shai Gilgeous-Alexander 40 sayı; Thunder üst üste 5. maçını kazandı"
+   ],
+   [
+    "CLE",
+    "LAC",
+    135,
+    123,
+    "Donovan Mitchell 42 sayı"
+   ],
+   [
+    "LAL",
+    "NOP",
+    116,
+    111,
+    "Luka Dončić 36, Austin Reaves 33 sayı"
+   ],
+   [
+    "DEN",
+    "MIN",
+    123,
+    114,
+    "Jamal Murray 32 sayı"
+   ],
+   [
+    "ATL",
+    "MIL",
+    128,
+    111,
+    "Nickeil Alexander-Walker 32 sayı"
+   ],
+   [
+    "ORL",
+    "IND",
+    135,
+    110,
+    "Desmond Bane 22 sayı"
+   ],
+   [
+    "BKN",
+    "SAC",
+    129,
+    105,
+    "Trey Murphy III 23 sayı; Kings'te Zach LaVine 29 sayı"
+   ],
+   [
+    "SAS",
+    "CHA",
+    115,
+    93,
+    "Spurs 22 sayı farkla kazandı"
+   ]
+  ]
+ },
+ "ist": [
+  {
+   "k": "Konser",
+   "time": "13:15",
+   "t": "Viyana Filarmoni Yeni Yıl Konseri (canlı yayın)",
+   "p": "Evden: TRT 2",
+   "d": "Viyana'dan canlı; 12:45'te 'Konsere Doğru 2027' ile başlıyor, 19:00'da tekrarı var. Orkestrayı bu konserde ilk kez Tugan Sokhiev yönetiyor. 18 eserlik programın ağırlığı, doğumunun 200. yılındaki Josef Strauss'ta.",
+   "u": "https://www.sporx.com/viyana-yeni-yil-konseri-2027-saat-kacta-hangi-kanalda-sefi-kim-programda-hangi-eserler-var-SXHBQ1189111SXQ"
+  },
+  {
+   "k": "Sinema",
+   "time": "12:15 · 15:15 · 18:15 · 21:15",
+   "t": "Kazım: Yarım Kalan (bugün vizyonda)",
+   "p": "İstiklal AVM, Beyoğlu",
+   "d": "Özcan Alper'in Kazım Koyuncu filmi: Çernobil'in gölgesindeki çocukluğundan ilk Laz rock grubu Zuğaşi Berepe'ye uzanıyor. Koyuncu'yu Cem Yiğit Üzümoğlu oynuyor. Anadolu yakasında Palladium AVM'de de var: 13:15, 16:00, 18:45, 21:30, 23:55.",
+   "u": "https://www.radarturkiye.com/sinema/kazim-yarim-kalan"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "17:00",
+   "t": "Semazen töreni",
+   "p": "Kasımpaşa Mevlevihanesi, Beyoğlu",
+   "d": "1620'lerde kurulan mevlevihanede, canlı tasavvuf müziği eşliğinde yaklaşık bir saatlik sema. Tören sırasında fotoğraf çekilmiyor, alkışlanmıyor. Biletler 1.400 TL'den başlıyor; aldıktan sonra telefonla yer ayırtman gerekiyor.",
+   "u": "https://bilettakvimi.com/istanbul/kasimpasa-mevlevihanesi-semazen-toreni-01-ocak-2027"
+  },
+  {
+   "k": "Konser",
+   "time": "20:30",
+   "t": "Önder Focan Trio ve Lara Çetin",
+   "p": "Nardis Jazz Club, Kuledibi, Beyoğlu",
+   "d": "Caz gitaristi Önder Focan'a vokalde Lara Çetin eşlik ediyor. Focan, 1998'de Blue Note'tan albüm çıkaran ilk Türk caz müzisyeni oldu. Bilet fiyatı sayfada yok; gitmeden kulübü ara.",
+   "u": "https://heygigo.app/etkinlik/onder-focan-trio-feat-lara-cetin-nardis-jazz-club-2027-01-01/"
+  },
+  {
+   "k": "Konser",
+   "time": "22:30",
+   "t": "Hakan Başar",
+   "p": "Bova, Mis Sokak, Beyoğlu",
+   "d": "Hakan Başar ve grubundan caz gecesi. Bilet fiyatı ve kadro ayrıntısı etkinlik sayfasında yer almıyor; gitmeden mekândan teyit et.",
+   "u": "https://heygigo.app/etkinlik/hakan-basar-quartet-bova-2027-01-01/"
+  },
+  {
+   "k": "Etkinlik",
+   "time": "23:00",
+   "t": "New Year's Weekender",
+   "p": "Suma Han, Karaköy, Beyoğlu",
+   "d": "Tarihi handa elektronik müzik gecesi. Başrolde Murat Uncuoğlu var; Arian, Can Cook, Ceren ve Sagawa da çalıyor. Mekânın bir sahnesi daha çok techno, öteki melodik house'a ayrılıyor.",
+   "u": "https://heygigo.app/etkinlik/new-year-s-weekender-suma-han-2027-01-01/"
+  }
+ ],
+ "mz": [
+  {
+   "id": "beatles-decca-secmesi-1-ocak-1962-ret",
+   "konu": "The Beatles · Decca seçmesi",
+   "t": "65 yıl önce bugün: Plak şirketi Beatles'ı geri çevirdi",
+   "s": "Grup 1 Ocak 1962'de Londra'daki Decca stüdyosunda 15 şarkı kaydetti. Decca, 'gitar gruplarının modası geçiyor' diyerek onları reddetti ve Brian Poole and the Tremeloes'la anlaştı. Beatles'ı daha sonra EMI'nin plak şirketi Parlophone aldı.",
+   "u": "https://en.wikipedia.org/wiki/The_Beatles%27_Decca_audition",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "louie-louie-fbi-31-ay-sozler-anlasilmadi",
+   "konu": "The Kingsmen · Louie Louie",
+   "t": "FBI şarkının sözlerini 31 ay inceledi, çözemedi",
+   "s": "Nisan 1963'te Portland'da en fazla 50 dolara kaydedilen şarkının sözleri o kadar anlaşılmıyordu ki müstehcen olduğu söylentisi yayıldı. FBI 31 ay sonunda 'sözlerin hiçbirini çözemediğini' yazdı. Şarkı ABD listesinde iki numaraya çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Louie_Louie",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "buggles-video-killed-mtv-ilk-klip-1981",
+   "konu": "The Buggles · Video Killed the Radio Star",
+   "t": "MTV'nin yayımladığı ilk klip",
+   "s": "MTV, 1 Ağustos 1981'de gece yarısını bir dakika geçe yayına bu şarkının klibiyle başladı. 1979'da çıkan şarkı İngiltere'de bir numara olmuştu. Trevor Horn, ilhamı J.G. Ballard'ın 'The Sound-Sweep' öyküsünden ve Kraftwerk'ten aldığını söylüyor.",
+   "u": "https://en.wikipedia.org/wiki/Video_Killed_the_Radio_Star",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "katibim-uskudara-gider-iken-kimin-bu-turku",
+   "konu": "Kâtibim · Üsküdar'a Gider İken",
+   "t": "Balkanların paylaşamadığı İstanbul türküsü",
+   "s": "Aynı ezginin Yunanistan'dan Bosna'ya, Arap dünyasından Endonezya'ya kadar pek çok uyarlaması var. Eartha Kitt 1953'te 'Uska Dara' adıyla söyledi. Bulgar yönetmen Adela Peeva, 2003'te bu sahiplenme yarışını anlatan 'Whose Is This Song?' belgeselini çekti.",
+   "u": "https://en.wikipedia.org/wiki/K%C3%A2tibim",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "mike-oldfield-tubular-bells-virgin-ilk-album",
+   "konu": "Mike Oldfield · Tubular Bells",
+   "t": "Virgin'in ilk albümünü 19 yaşında bir müzisyen yaptı",
+   "s": "Oldfield enstrümanların neredeyse hepsini kendisi çaldı. Albüm 25 Mayıs 1973'te Virgin Records'ın ilk plağı olarak çıktı. Açılış teması aynı yılın aralık ayında Şeytan (The Exorcist) filminde kullanılınca satışlar fırladı; dünyada yaklaşık 15 milyon sattığı tahmin ediliyor.",
+   "u": "https://en.wikipedia.org/wiki/Tubular_Bells",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "sn": [
+  {
+   "id": "metropolis-1927-yuz-yasinda-buenos-aires-kopya",
+   "konu": "Metropolis (1927)",
+   "t": "100 yaşına giren filmin kayıp sahneleri Arjantin'den çıktı",
+   "s": "Fritz Lang'ın filmi 10 Ocak 1927'de Berlin'de gösterildi; 1,5 milyon marklık bütçesi 5,3 milyona çıkmıştı. 2008'de Buenos Aires'teki bir müzede, 1927'den beri görülmeyen 25 dakikayı içeren bir kopya bulundu. UNESCO'nun Dünya Belleği listesine giren ilk film de o.",
+   "u": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "frankenstein-1931-karloff-soru-isareti-kamu-mali",
+   "konu": "Frankenstein (1931)",
+   "t": "Canavarı oynayan kişinin yerinde '?' yazıyordu",
+   "s": "Açılış jeneriğinde Boris Karloff'un adı yerine soru işareti vardı. 262 bin dolara çekilen film 12 milyon dolar kazandı; Kansas sansür kurulu 32 sahnenin kesilmesini istemişti. Film bugün, 1 Ocak 2027'de ABD'de telif korumasından çıktı.",
+   "u": "https://en.wikipedia.org/wiki/Frankenstein_(1931_film)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "sehir-isiklari-chaplin-1931-einstein-gala",
+   "konu": "Şehir Işıkları / City Lights (1931)",
+   "t": "Sesli film çağında konuşmasız çekildi, galasına Einstein geldi",
+   "s": "Chaplin, ilk sesli filmlerden yıllar sonra yine diyalogsuz bir film yaptı; yalnızca müzik ve ses efekti kullandı. 30 Ocak 1931'deki Los Angeles galasının onur konuğu Albert Einstein'dı ve film ayakta alkışlandı. ABD'deki telif koruması bugün sona erdi.",
+   "u": "https://en.wikipedia.org/wiki/City_Lights",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "queens-gambit-senaryo-haklari-1992-satranc-satisi",
+   "konu": "The Queen's Gambit (2020)",
+   "t": "1992'de alınan haklar 28 yıl sonra dizi oldu",
+   "s": "Allan Scott romanın senaryo haklarını 1992'de yazarın eşinden aldı; dizi 23 Ekim 2020'de Netflix'te yayımlandı. Garry Kasparov danışmanlık yaptı. Dizi 11 Emmy kazandı; bir üretici satranç takımı satışının yüzde 1.000'den fazla arttığını açıkladı.",
+   "u": "https://en.wikipedia.org/wiki/The_Queen%27s_Gambit_(miniseries)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "gora-2004-arif-uc-film-ersan-kuneri",
+   "konu": "G.O.R.A. (2004)",
+   "t": "Bir halıcı uzaya kaçırıldı, ortaya koca bir evren çıktı",
+   "s": "Cem Yılmaz'ın hem Arif'i hem Komutan Logar'ı oynadığı film 5 Kasım 2004'te vizyona girdi; Star Wars, Matrix ve Beşinci Element'le dalga geçiyordu. Devamında A.R.O.G (2008) ve Arif V 216 (2018) çekildi, Erşan Kuneri karakteri 2022'de Netflix dizisi oldu.",
+   "u": "https://en.wikipedia.org/wiki/G.O.R.A.",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "gb": [
+  {
+   "id": "ingiltere-1751-yili-282-gun-yilbasi-25-mart",
+   "q": "İngiltere'de 1751 yılı neden yalnızca 282 gün sürdü?",
+   "c": [
+    "Yılbaşı 25 Mart'tan 1 Ocak'a alındı",
+    "Savaş yüzünden takvim durduruldu",
+    "Ay takvimine geçildi",
+    "Kral yılı erken bitirdi"
+   ],
+   "a": "Yılbaşı 25 Mart'tan 1 Ocak'a alındı",
+   "s": "İngiltere'de resmî yıl 25 Mart'ta başlıyordu. Yasa yılbaşını 1 Ocak'a çekince 1751, 31 Aralık'ta erkenden bitti. Ertesi yıl eylülde 11 gün daha atlandı: 2 Eylül'ün ertesi günü 14 Eylül oldu.",
+   "u": "https://en.wikipedia.org/wiki/Calendar_(New_Style)_Act_1750",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "ceres-1-ocak-1801-piazzi-palermo",
+   "q": "1801'in ilk günü, 1 Ocak'ta gökyüzünde ne keşfedildi?",
+   "c": [
+    "Neptün",
+    "Ceres",
+    "Plüton",
+    "Halley Kuyruklu Yıldızı"
+   ],
+   "a": "Ceres",
+   "s": "Giuseppe Piazzi, Ceres'i Palermo Gözlemevi'nde buldu. Önce gezegen sayıldı, sonra asteroit, 2006'da da cüce gezegen oldu. Çapı yaklaşık 939 kilometre; NASA'nın Dawn aracı 2015'ten itibaren yörüngesinde döndü.",
+   "u": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "euro-banknot-hayali-kopruler-spijkenisse",
+   "q": "Euro banknotlarının üzerindeki köprüler nerede?",
+   "c": [
+    "Hepsi Fransa'da",
+    "Her biri ayrı bir başkentte",
+    "Hiçbir yerde, hayaliydiler",
+    "Hepsi İtalya'da"
+   ],
+   "a": "Hiçbir yerde, hayaliydiler",
+   "s": "Robert Kalina'nın ilk çizimlerinde Rialto gibi gerçek köprüler vardı; sonra hiçbir ülkeye ait olmayan genel biçimlere dönüştürüldüler. 2011'de Hollanda'nın Spijkenisse kasabası, sanatçı Robin Stam'la yedisini renkli betondan gerçekten inşa etti.",
+   "u": "https://en.wikipedia.org/wiki/Euro_banknotes",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "kore-yasi-31-aralik-bebek-iki-yas-2023",
+   "q": "Geleneksel Kore yaşına göre 31 Aralık'ta doğan bir bebek ertesi gün kaç yaşındadır?",
+   "c": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "a": "2",
+   "s": "Bu hesapta bebek bir yaşında doğar ve herkes yılbaşında bir yaş alır. Yani bir günlük bebek iki yaşında sayılır. Güney Kore 28 Haziran 2023'te uluslararası yaş hesabına geçti, ama okula başlama gibi bazı konularda farklı hesap sürüyor.",
+   "u": "https://en.wikipedia.org/wiki/East_Asian_age_reckoning",
+   "src": "Wikipedia (EN)"
+  },
+  {
+   "id": "etiyopya-takvimi-13-ay-yeni-yil-11-eylul",
+   "q": "Hangi ülkenin takviminde 13 ay var?",
+   "c": [
+    "Etiyopya",
+    "Nepal",
+    "Japonya",
+    "Peru"
+   ],
+   "a": "Etiyopya",
+   "s": "On iki ay 30'ar gün, on üçüncü ay Pagumen ise beş, artık yıllarda altı gün sürer. Yeni yıl çoğunlukla 11 Eylül'de başlar. Yıl sayısı da geriden gelir: Ocaktan eylüle kadar bizim takvimimizden sekiz yıl geridedir.",
+   "u": "https://en.wikipedia.org/wiki/Ethiopian_calendar",
+   "src": "Wikipedia (EN)"
+  }
+ ],
+ "nf": [
+  {
+   "id": "rockets-eski-salonu-summit-lakewood-kilise",
+   "konu": "Houston Rockets · The Summit",
+   "t": "Şampiyonlukların salonu bugün bir kilise",
+   "s": "Rockets 1975'te açılan The Summit'te 2003'e kadar oynadı, sonra Toyota Center'a taşındı. Lakewood Kilisesi salona 95 milyon dolar harcadı, 16 Temmuz 2005'te kilise olarak açtı ve 2010'da binayı 7,5 milyon dolara satın aldı.",
+   "u": "https://en.wikipedia.org/wiki/Lakewood_Church_Central_Campus",
+   "src": "Wikipedia (EN)",
+   "tip": "Takım"
+  },
+  {
+   "id": "hidayet-turkoglu-2008-mip-2009-final-magic",
+   "konu": "Hidayet Türkoğlu",
+   "t": "NBA'in ilk Türk oyuncusu, 2009'da final oynadı",
+   "s": "Sacramento onu 2000 seçmelerinde 16. sıradan aldı. Orlando'da 2007-08'de 19,5 sayı ortalamasıyla en çok gelişme gösteren oyuncu seçildi. Ertesi sezon Magic'i finale taşıyan kadrodaydı ve final serisinde maç başına 18 sayıyla takımının en skoreriydi.",
+   "u": "https://en.wikipedia.org/wiki/Hedo_T%C3%BCrko%C4%9Flu",
+   "src": "Wikipedia (EN)",
+   "tip": "Oyuncu"
+  },
+  {
+   "id": "gervin-1978-sayi-kralligi-63-thompson-73",
+   "konu": "George Gervin",
+   "t": "Sayı krallığını 0,07 farkla kazandı",
+   "s": "1977-78'in son maçında rakibi David Thompson 73 sayı attı. Gervin de kendi son maçında 63 sayıyla karşılık verdi; 33'ünü ikinci çeyrekte buldu. Sezonu 27,22'ye 27,15 ortalamayla önde bitirdi.",
+   "u": "https://en.wikipedia.org/wiki/George_Gervin",
+   "src": "Wikipedia (EN)",
+   "tip": "Oyuncu"
+  }
+ ]
+}
